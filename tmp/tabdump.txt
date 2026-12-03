@@ -1,0 +1,512 @@
+=== T0 rows=7 cols=2 style=Normal Table
+Tên đề tài | Thiết kế hệ thống giám sát và ổn định độ pH tự động cho bể bơi ứng dụng ESP32-S3
+Giáo viên hướng dẫn | ThS. Ngô Đình Phong
+Sinh viên thực hiện | Nguyễn Trần Văn An (N22DCDT003) / Lý Hữu Bằng (N22DCDT007)
+Lớp, ngành | D22CQDTDT01-N, ngành Điện – Điện tử, hệ đại học chính quy [T0.02: ghi đúng tên ngành theo 
+Thời gian thực hiện | Từ ngày 14/09/2026 đến ngày 06/12/2026
+Nội dung lý thuyết | Tìm hiểu chỉ tiêu pH của nước bể bơi; nguyên lý đo pH bằng điện cực; hóa chất và phương ph
+Nội dung thực hành | Thiết kế, thi công mạch in và mô hình bể; lập trình đo pH, điều khiển bơm định lượng ở chế
+=== T1 rows=1 cols=2 style=Normal Table
+GIÁO VIÊN HƯỚNG DẪN / (ký, ghi rõ họ tên) | ĐẠI DIỆN NHÓM SINH VIÊN / (ký, ghi rõ họ tên)
+=== T2 rows=16 cols=4 style=Normal Table
+TT | Công việc / Nhiệm vụ | SV thực hiện | Thời hạn hoàn thành
+1 | Tìm hiểu tổng quan về pH và chất lượng nước bể bơi / Kết quả: Nắm được cơ sở lý thuyết về  | Bằng | [T0.04: thời hạn hoàn thành từng việc]
+2 | Nghiên cứu cảm biến pH và nguyên lý đo / Kết quả: Nguyên lý hoạt động, thông số kỹ thuật,  | Bằng | [T0.04]
+3 | Thiết kế mô hình bể bơi 3D / Kết quả: Khảo sát mô hình bể bơi thực tế; thiết kế 3D mô hình | Bằng | [T0.04]
+4 | Chế tạo và lắp ráp mô hình bể bơi thực tế / Kết quả: Chọn vật liệu, chế tạo và lắp ráp mô  | Bằng, An | [T0.04]
+5 | Thiết kế mạch điện và PCB / Kết quả: Chọn linh kiện dễ mua; thiết kế sơ đồ nguyên lý và PC | An | [T0.04]
+6 | Thi công, lắp ráp và kiểm tra mạch PCB / Kết quả: Chuẩn bị linh kiện, đặt gia công PCB, hà | Bằng, An | [T0.04]
+7 | Nghiên cứu hóa chất điều chỉnh pH (pH Up/Down) / Kết quả: Các hóa chất tăng, giảm pH, nguy | Bằng | [T0.04]
+8 | Lắp ráp và kiểm tra toàn bộ hệ thống phần cứng / Kết quả: Hoàn thiện mô hình bể, cảm biến, | Bằng, An | [T0.04]
+9 | Nghiên cứu ESP32-S3 và lập trình điều khiển / Kết quả: Chương trình điều khiển cảm biến, b | An | [T0.04]
+10 | Xây dựng thuật toán tự động cân bằng pH / Kết quả: Thuật toán đo, đánh giá pH, điều khiển  | An | [T0.04]
+11 | Xây dựng kết nối Wi-Fi và Web Server / Kết quả: Kết nối Wi-Fi và giao diện web để hiển thị | An | [T0.04]
+12 | Tích hợp phần cứng và phần mềm / Kết quả: Tích hợp các khối phần cứng và chương trình; kiể | Bằng, An | [T0.04]
+13 | Thực nghiệm, kiểm tra và đánh giá kết quả / Kết quả: Thực hiện các kịch bản thử nghiệm; th | Bằng, An | [T0.04]
+14 | Viết báo cáo đồ án / Kết quả: Tổng hợp cơ sở lý thuyết, thiết kế, chế tạo, lập trình, thực | Bằng, An | 04/12/2026
+15 | Chuẩn bị slide và thuyết trình bảo vệ / Kết quả: Chuẩn bị slide, nội dung trình bày, minh  | Bằng, An | [T0.04]
+=== T3 rows=3 cols=7 style=Normal Table
+TT | SV thực hiện | Thái độ tham gia | Mức hoàn thành CV | Kỹ năng giao tiếp | Kỹ năng hợp tác | Kỹ năng lãnh đạo
+1 | Nguyễn Trần Văn An |  |  |  |  | 
+2 | Lý Hữu Bằng |  |  |  |  | 
+=== T4 rows=42 cols=2 style=Normal Table
+ADC: Analog-to-Digital Converter | Bộ chuyển đổi tương tự – số
+AP: Access Point | Điểm truy cập Wi-Fi
+BNC: Bayonet Neill–Concelman | Đầu nối đồng trục kiểu khóa xoay
+CDC: Centers for Disease Control and Prevention | Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ
+CS: Chip Select | Chân chọn chip
+CSS: Cascading Style Sheets | Ngôn ngữ định dạng trang web
+DRC: Design Rule Check | Kiểm tra luật thiết kế mạch in
+ERC: Electrical Rule Check | Kiểm tra luật điện của sơ đồ nguyên lý
+ESR: Equivalent Series Resistance | Điện trở nối tiếp tương đương của tụ
+GND: Ground | Đất, điểm điện áp tham chiếu 0 V
+GPIO: General Purpose Input/Output | Chân vào/ra đa dụng
+HOCl: Hypochlorous acid | Axit hipoclorơ
+HTML: HyperText Markup Language | Ngôn ngữ đánh dấu siêu văn bản
+HTTP: Hypertext Transfer Protocol | Giao thức truyền siêu văn bản
+I²C: Inter-Integrated Circuit | Chuẩn giao tiếp nối tiếp hai dây
+IoT: Internet of Things | Internet vạn vật
+IP: Internet Protocol | Giao thức Internet
+ITU: International Telecommunication Union | Liên minh Viễn thông Quốc tế
+IUPAC: International Union of Pure and Applied Chemistry | Liên minh Quốc tế về Hóa học Thuần túy và Ứng dụng
+LDO: Low-Dropout Regulator | Ổn áp tuyến tính sụt áp thấp
+LED: Light-Emitting Diode | Điốt phát quang
+MISO: Master In Slave Out | Đường dữ liệu từ thiết bị tớ về thiết bị chủ (SPI)
+MOSFET: Metal-Oxide-Semiconductor Field-Effect Transistor | Transistor hiệu ứng trường kim loại – ôxít – bán dẫn
+MOSI: Master Out Slave In | Đường dữ liệu từ thiết bị chủ tới thiết bị tớ (SPI)
+PI: Proportional–Integral | Bộ điều khiển tỉ lệ – tích phân
+PSRAM: Pseudo-Static RAM | Bộ nhớ giả tĩnh mở rộng
+PV: Process Variable | Biến quá trình
+RC: Resistor–Capacitor | Mạch điện trở – tụ điện
+ROM: Read-Only Memory | Bộ nhớ chỉ đọc
+RTC: Real-Time Clock | Đồng hồ thời gian thực
+SAR: Successive Approximation Register | Kiểu ADC xấp xỉ liên tiếp
+SCL: Serial Clock | Đường xung nhịp của I²C
+SDA: Serial Data | Đường dữ liệu của I²C
+SP: Setpoint | Giá trị đặt
+SPI: Serial Peripheral Interface | Giao tiếp ngoại vi nối tiếp
+SRAM: Static Random-Access Memory | Bộ nhớ truy cập ngẫu nhiên tĩnh
+SSID: Service Set Identifier | Tên mạng Wi-Fi
+TA: Total Alkalinity | Độ kiềm tổng
+TFT: Thin-Film Transistor | Màn hình tinh thể lỏng dùng transistor màng mỏng
+UART: Universal Asynchronous Receiver-Transmitter | Bộ thu phát nối tiếp không đồng bộ
+=== T5 rows=4 cols=4 style=Normal Table
+Chỉ tiêu | Tối thiểu | Lý tưởng | Tối đa
+pH | 7,2 | 7,4 – 7,6 | 7,8
+Độ kiềm tổng (ppm theo CaCO3) | 60 | 80 – 100 | 180
+Độ cứng canxi (ppm theo CaCO3) | 150 | 200 – 400 | 500 – 1000
+=== T6 rows=7 cols=3 style=Normal Table
+Nguồn | Khoảng pH | Ghi chú
+WHO [1, tr. 95] | 7,2 – 7,8 | Với chất khử trùng gốc clo; 7,2 – 8,0 với chất khử trùng gốc brom và các quy trình không d
+CDC [7] | 7,0 – 7,8 | Bể gia đình và bể công cộng
+Wojtowicz [8, tr. 39] | 7,2 – 7,8 | Lý tưởng 7,4 – 7,6
+Chuẩn dùng trong khảo sát hồ bơi TP.HCM [2] | 7,2 – 7,6 | Theo hướng dẫn tạm thời năm 2007
+Thông tư 14/2014/TT-BVHTTDL [15] | 6,0 – 8,5 | Hết hiệu lực từ 10/03/2018 cùng Thông tư 02/2011/TT-BVHTTDL [16]
+Thông tư 03/2018/TT-BVHTTDL [14] (hiện hành) | Không quy định | Chỉ quy định cơ sở vật chất, trang thiết bị (Điều 3)
+=== T7 rows=8 cols=2 style=Normal Table
+Thông số | Giá trị
+Loại điện cực | Cấp công nghiệp (industrial grade), đo liên tục 24/7
+Dải đo | 0 – 14 pH
+Nhiệt độ làm việc | 0 – 60 °C
+Độ chính xác | ±0,1 pH ở 25 °C
+Thời gian đáp ứng | < 1 phút
+Tuổi thọ | > 0,5 năm khi đo liên tục 24/7, tùy chất lượng nước
+Chiều dài cáp, đầu nối | 5 m, đầu BNC
+=== T8 rows=4 cols=5 style=Normal Table
+Dung dịch chuẩn | 20 °C | 25 °C | 30 °C | 35 °C
+Kali hiđro phtalat 0,05 mol/kg | 4,000 | 4,005 | 4,011 | 4,018
+Photphat (0,025 + 0,025 mol/kg) | 6,881 | 6,865 | 6,853 | 6,844
+Natri tetraborat 0,01 mol/kg | 9,225 | 9,180 | 9,139 | 9,102
+=== T9 rows=7 cols=3 style=Normal Table
+Nhiệt độ | Độ dốc theo tài liệu (mV/pH) | Độ dốc tính theo (2.6) (mV/pH)
+0 °C | 54,2 | 54,20
+20 °C | – | 58,17
+25 °C | 59,2 | 59,16
+30 °C | – | 60,15
+35 °C | – | 61,14
+50 °C | 64,1 | 64,12
+=== T10 rows=5 cols=4 style=Normal Table
+Hóa chất | Tác dụng lên pH | Tác dụng lên độ kiềm | Tình trạng trong đề tài
+Na2CO3 | Tăng | Tăng | Đã dùng trong khảo sát; nạp vào ngăn tăng pH của mô hình
+K2CO3 | Tăng | Tăng | Đã dùng trong khảo sát
+H3PO4 | Giảm | Giảm | Đã dùng trong khảo sát; nạp vào ngăn giảm pH của mô hình
+NaHSO4 | Giảm | Giảm | Dự kiến dùng cho lần khảo sát tiếp theo
+=== T11 rows=10 cols=2 style=Normal Table
+Thông số | Giá trị
+Bộ xử lý | Xtensa LX7 hai nhân 32 bit, có khối tính số thực dấu phẩy động, đến 240 MHz
+Bộ nhớ trên chip | 384 KB ROM, 512 KB SRAM, 16 KB SRAM trong RTC
+Bộ nhớ ngoài (mã N8R2 dùng trong đề tài) | Flash 8 MB, PSRAM 2 MB
+Wi-Fi | 802.11 b/g/n, tốc độ đến 150 Mbit/s (802.11n)
+Bluetooth | Bluetooth 5 (LE) và Bluetooth mesh
+GPIO | 36 chân, trong đó 4 chân strapping
+Ngoại vi | SPI, UART, I2C, USB, ADC, cảm biến chạm, cảm biến nhiệt độ…
+Điện áp làm việc | 3,0 – 3,6 V (điển hình 3,3 V); nguồn cấp ngoài tối thiểu 0,5 A
+Kích thước | 18,0 × 25,5 × 3,1 mm
+=== T12 rows=5 cols=2 style=Normal Table
+Mức suy hao | Dải điện áp đo được
+0 dB | 0 – 950 mV
+2,5 dB | 0 – 1250 mV
+6 dB | 0 – 1750 mV
+12 dB (11 dB) | 0 – 3100 mV
+=== T13 rows=5 cols=3 style=Normal Table
+Chuẩn | Đặc điểm | Dùng cho
+SPI | Bốn dây SCLK, MOSI, MISO, CS; một thiết bị chủ, một hoặc nhiều thiết bị tớ; song công; CS  | Màn hình TFT tại chỗ
+I2C | Hai dây SDA, SCL; tốc độ 100 kbit/s, 400 kbit/s, 1 Mbit/s [28] | Đầu nối dự phòng cho ADC ngoài
+1-Wire | Một dây dữ liệu; mỗi cảm biến DS18B20 có mã 64 bit riêng nên nhiều cảm biến dùng chung một | Cảm biến nhiệt độ
+UART | Nối tiếp không đồng bộ; chip CH340 chuyển USB sang UART, tốc độ 50 bit/s – 2 Mbit/s, có cá | Nạp chương trình, gỡ lỗi
+=== T14 rows=10 cols=3 style=Normal Table
+Mã | Yêu cầu | Khối/chương thực hiện
+F1 | Đo pH của nước trong bể chính, hiệu chuẩn được bằng dung dịch chuẩn | Khối đo pH (3.4), mục 4.3, 4.4
+F2 | Bơm dung dịch giảm pH hoặc tăng pH vào ngăn trộn với thời gian bơm điều khiển được | Khối điều khiển bơm (3.6), mục 4.5
+F3 | Chế độ tự động: đưa pH về giá trị đặt theo chu trình đo, bơm, chờ hòa trộn, đo lại | Mục 4.6
+F4 | Chế độ thủ công: bật, tắt từng bơm để kiểm tra và gỡ lỗi | Mục 4.7
+F5 | Tuần hoàn nước giữa bể chính và ngăn trộn | Bơm tuần hoàn, khối điều khiển bơm
+F6 | Theo dõi mức chất lỏng ở ba ngăn của thùng ba ngăn | Cảm biến mức (3.3.3)
+F7 | Hiển thị pH và trạng thái tại chỗ; báo hiệu bằng đèn và còi | Khối hiển thị (3.8.2)
+F8 | Giám sát, điều khiển, cài giá trị đặt qua trình duyệt web | Wi-Fi, web server (3.7, 3.8.1, 4.8)
+F9 | ESP32-S3 phát mạng Wi-Fi riêng để điện thoại kết nối trực tiếp, không cần router | Mục 3.7, 4.9
+=== T15 rows=8 cols=2 style=Normal Table
+Mã | Yêu cầu
+N1 | Dùng một nguồn 12 V một chiều; các mức 5 V và 3,3 V tạo trên mạch in
+N2 | Bơm luôn ở trạng thái tắt khi vi điều khiển khởi động, khởi động lại hoặc chưa được lập tr
+N3 | Không chạy đồng thời hai bơm hóa chất; giới hạn thời gian mỗi lần bơm
+N4 | Phần điện đặt cao hơn phần nước; dây tín hiệu của đầu đo pH tách khỏi dây công suất của bơ
+N5 | Có nút cấp nguồn và nút dừng khẩn cấp trên hộp điều khiển
+N6 | Thao tác đơn giản: người vận hành chỉ cần chọn giá trị đặt và chế độ
+N7 | Mạch in tự thiết kế, có đầu nối tháo lắp được cho cảm biến, bơm và đèn
+=== T16 rows=5 cols=4 style=Normal Table
+TT | Bể | Vai trò | Thiết bị gắn vào
+1 | Bể chính (thùng nhựa 17 L, dùng khoảng 10 L nước) | Mô phỏng bể bơi; nơi đặt đầu đo pH | Đầu đo pH, ống cấp từ bơm tuần hoàn, ống hồi về ngăn trộn
+2 | Ngăn trộn | Nhận nước hồi từ bể chính và hóa chất từ hai bơm nhu động, bơm nước trở lại bể chính | Bơm tuần hoàn đặt chìm, cảm biến mức
+3 | Ngăn dung dịch giảm pH | Chứa dung dịch giảm pH đã pha loãng | Đầu hút của bơm nhu động 1, cảm biến mức
+4 | Ngăn dung dịch tăng pH | Chứa dung dịch tăng pH đã pha loãng | Đầu hút của bơm nhu động 2, cảm biến mức
+=== T17 rows=15 cols=2 style=Normal Table
+Chức năng | Chân GPIO
+Kênh bơm 1 / 2 / 3 | 15 / 16 / 17
+Đèn báo 1 / 2 / 3 | 18 / 1 / 2
+Còi | 7
+Tín hiệu pH (ADC1, kênh 3) | 4
+Cảm biến mức ngăn hóa chất 1 / 2 | 5 / 6
+Cảm biến mức ngăn trộn (bơm tuần hoàn) | 36
+Màn hình TFT: CS / MOSI / CLK / MISO / DC / RST | 10 / 11 / 12 / 13 / 14 / 21
+Cảm ứng: T_CS / T_IRQ | 41 / 42
+Cảm biến nhiệt độ DS18B20 (1-Wire) | 47
+Cảm biến lưu lượng | 40
+Đầu nối I2C dự phòng: SDA / SCL | 8 / 9
+UART0 nối CH340G: RX / TX | 44 / 43
+Nút BOOT | 0
+Không sử dụng | 3, 45, 46 (strapping); 19, 20 (USB)
+=== T18 rows=8 cols=3 style=Normal Table
+Linh kiện | Ví dụ 12 V ra 5 V của datasheet | Mạch của nhóm
+Tụ vào | 10 µF gốm X5R/X7R, 25 V | C3 10 µF
+Tụ bootstrap | 0,01 µF X7R/X5R | C2 10 nF
+Cuộn cảm | 15 µH | L1 15 µH
+Diode bắt dòng | B340A (40 V, 3 A) | D1 Schottky 5 A
+Tụ ra | 220 µF POSCAP, ESR ≤ 40 mΩ | C1 100 µF 50 V
+Điện trở hồi tiếp | R1 = 10 kΩ, R2 = 3,24 kΩ | R4 = 10 kΩ, R12 = 3,3 kΩ
+Điện áp ra | 5,0 V | ≈ 4,92 V theo (3.2)
+=== T19 rows=7 cols=3 style=Normal Table
+Đường nguồn | Tải | Dòng tiêu thụ
+12 V | Bơm tuần hoàn | [G3.01: ___ A]
+12 V | Mỗi bơm nhu động (hai bơm) | [G3.02: ___ A]
+12 V | Ba đèn báo AD16-22DS | [G3.03: ___ A]
+5 V | Cảm biến lưu lượng, còi | Nhỏ, chưa đo riêng
+3,3 V | ESP32-S3, CH340G, bo pH, DS18B20, cảm biến mức, màn hình TFT | [G3.04: ___ A]
+Tổng trên đường 12 V | Bơm tuần hoàn + một bơm nhu động + ba đèn + mạch điều khiển | Khoảng 3,1 A theo định mức, so với 5 A của nguồn
+=== T20 rows=6 cols=3 style=Normal Table
+Thông số | Bơm nhu động (2 bơm) | Bơm tuần hoàn
+Mã sản phẩm | [T3.19: mã bơm nhu động] | [T3.19: mã bơm tuần hoàn]
+Điện áp định mức | 12 V | 12 V
+Dòng định mức | [G3.02] | [G3.01]
+Lưu lượng danh định | [T3.19] | [T3.19]
+Lưu lượng đo được | [G5.20: ___ mL/s] | Không đo
+=== T21 rows=3 cols=4 style=Normal Table
+Chân GPIO | SI2300 (kênh N) | MOSFET kênh P | Bơm
+Mức 0 hoặc thả nổi | Khóa (R9 kéo cổng xuống đất) | Khóa (R1 kéo cổng lên 12 V) | Dừng
+Mức 1 (3,3 V) | Dẫn, kéo cổng MOSFET P xuống đất | Dẫn (VGS ≈ −12 V) | Chạy
+=== T22 rows=6 cols=2 style=Normal Table
+Thông số | Giá trị
+Chế độ Wi-Fi của ESP32-S3 | Điểm truy cập (AP)
+Tên mạng (SSID) | [T4.11: tên mạng, mật khẩu và địa chỉ IP khai báo trong code]
+Mật khẩu | [T4.11]
+Địa chỉ IP để mở giao diện web | [T4.11]
+Thiết bị điều khiển | Điện thoại kết nối vào mạng trên, mở trình duyệt
+=== T23 rows=6 cols=3 style=Normal Table
+Chức năng | Nội dung | Chương trình xử lý
+Hiển thị giá trị pH | pH hiện tại, thời điểm đo gần nhất | Mục 4.3, 4.8
+Hiển thị trạng thái hệ thống | Chế độ đang chạy, trạng thái từng bơm, mức các ngăn, trạng thái Wi-Fi, cảnh báo | Mục 4.8, 4.10
+Điều khiển thủ công | Bật, tắt từng bơm; chạy bơm trong số giây cho trước | Mục 4.7
+Cài đặt pH mục tiêu | Nhập giá trị đặt và các tham số của chế độ tự động | Mục 4.6
+Chế độ tự động | Bật, tắt chế độ tự động; xem tiến trình của mẻ điều chỉnh | Mục 4.6
+=== T24 rows=1 cols=1 style=Normal Table
+[H4.02: chụp màn hình giao diện web trên máy tính và điện thoại, đánh số vùng chức năng]
+=== T25 rows=6 cols=3 style=Normal Table
+Màn hình | Thông tin hiển thị | Thao tác
+Màn hình chính | pH hiện tại, chế độ, trạng thái bơm | [T4.05]
+Cài đặt | Giá trị pH đặt, tham số chế độ tự động | [T4.05]
+Điều khiển thủ công | Trạng thái từng bơm | [T4.05]
+Hiệu chuẩn | Điện áp đo, bước hiệu chuẩn | [T4.05]
+Cảnh báo, thông tin Wi-Fi | Lỗi, mức các ngăn, địa chỉ web | [T4.07]
+=== T26 rows=1 cols=1 style=Normal Table
+[H4.01: chụp từng màn hình TFT thật]
+=== T27 rows=11 cols=3 style=Normal Table
+Ký hiệu | Loại | Chức năng
+J1 | Cầu đấu 6 chân, 10 A | Ngõ ra ba kênh bơm (+MOSFET_1, 2, 3) và GND
+J2 | Cầu đấu 6 chân, 10 A | Ba đèn báo: +12V_FUSE và phía âm của từng đèn
+J3 | Cầu đấu 4 chân, 10 A | Nguồn 12 V vào
+XH1 | XH 2,54 mm | Cảm biến nhiệt độ DS18B20 (3,3 V, GND, dữ liệu, điện trở kéo lên 4,7 kΩ)
+XH2 | XH 2,54 mm | Bo chuyển đổi pH (3,3 V, GND, tín hiệu qua mạch lọc RC)
+XH3 | XH 2,54 mm | Cảm biến lưu lượng (5 V, GND, tín hiệu qua cầu chia 10 kΩ / 20 kΩ)
+XH4, XH6, XH8 | XH 2,54 mm | Ba cảm biến mức (3,3 V, GND, tín hiệu)
+XH5 | XH 2,54 mm, 8 chân | Màn hình TFT giao tiếp SPI
+XH7 | XH 2,54 mm | Đầu nối I2C dự phòng
+USB1 | USB loại B | Nạp chương trình, gỡ lỗi
+=== T28 rows=8 cols=2 style=Normal Table
+Thông số | Giá trị
+Số lớp | 2 lớp
+Kích thước | [T3.15: ___ × ___ mm]
+Khoảng cách tối thiểu | 0,2 mm
+Độ rộng đường mạch | 0,3 – 10 mm; đường nguồn bơm [T3.10: ___ mm]
+Lỗ bắt vít | 4 lỗ
+Màu phủ, chữ in | Xanh lá, chữ "pH control"
+Kết quả ERC/DRC bản gửi gia công | [G3.07: kết quả ERC/DRC xuất từ Altium]
+=== T29 rows=1 cols=1 style=Normal Table
+[H3.01: xuất ảnh lớp trên, lớp dưới, 3D từ Altium bản cuối và ảnh mạch thật sau khi hàn]
+=== T30 rows=1 cols=1 style=Normal Table
+[H3.03: bản vẽ SolidWorks, hình chiếu có kích thước]
+=== T31 rows=1 cols=1 style=Normal Table
+[H3.02: ảnh mô hình thật, đủ bốn bể và hộp điều khiển]
+=== T32 rows=8 cols=3 style=Normal Table
+Thành phần | Tên, phiên bản | Dùng cho
+Trình soạn thảo | Visual Studio Code | Viết mã
+Công cụ xây dựng | PlatformIO | Biên dịch, nạp, quản lý thư viện
+Framework | [T4.01: Arduino hay ESP-IDF, phiên bản] | Lập trình ESP32-S3
+Thư viện màn hình TFT | [T4.01] | Hiển thị, cảm ứng
+Thư viện web server | [T2.03] | Phục vụ trang web, xử lý yêu cầu HTTP
+Thư viện Wi-Fi | [T4.11] | Phát mạng Wi-Fi ở chế độ điểm truy cập
+Thư viện DS18B20 | [T4.01] | Đọc nhiệt độ qua 1-Wire
+=== T33 rows=1 cols=1 style=Normal Table
+[T4.01: chép nội dung tệp platformio.ini (board, framework, lib_deps)]
+=== T34 rows=7 cols=3 style=Normal Table
+Tham số | Giá trị | Ghi chú
+Kênh ADC | ADC1, kênh 3 (GPIO4) | Mục 3.3.3
+Độ phân giải | 12 bit | [26]
+Mức suy hao | Lớn nhất, dải 0 – 3100 mV | Bảng 2.8
+Thời gian cửa sổ đọc | 60 s | [T4.13: xác nhận trong code]
+Chu kỳ lấy mẫu Δt | [T4.13: ___ ms] | –
+Số mẫu trong một cửa sổ N | [T4.13: ___] | N = 60 s / Δt
+=== T35 rows=6 cols=2 style=Normal Table
+Vùng pH đo được | Hành động
+pH > 8,5 hoặc pH < 6,5 | Dừng điều khiển tự động, tắt bơm và phát cảnh báo để người vận hành kiểm tra
+pH > 7,6 | Châm dung dịch giảm pH theo xung ngắn, sau đó tuần hoàn, chờ và đo lại
+7,2 ≤ pH ≤ 7,4 | Không châm hóa chất
+pH < 7,0 | Khóa bơm giảm pH, châm dung dịch tăng pH theo liều nhỏ
+Gần giá trị đặt | Giảm liều mỗi lần châm để tránh vượt quá giá trị đặt
+=== T36 rows=10 cols=3 style=Normal Table
+Thành phần | Ý nghĩa | Giá trị
+Giá trị pH đặt | pH mục tiêu, cài từ web hoặc màn hình | [G4.01: ___] (thử nghiệm với 7,4)
+Độ dài xung bơm | Thời gian mỗi lần chạy bơm khi pH còn xa giá trị đặt | [G4.07: ___ s]
+Độ dài xung khi gần giá trị đặt | Xung ngắn hơn để giảm liều | [G4.11: ___ s]
+Thời gian tuần hoàn, chờ ổn định | Thời gian chờ sau mỗi lần bơm, trước khi đọc lại | [G4.09: ___ s]
+Đọc lại pH sau khi chờ | Cửa sổ đọc trung bình (mục 4.3) | 60 s
+Điều kiện dừng | Vào vùng không châm; quá số lần bơm cho phép; pH ngoài 6,5 – 8,5; lỗi | [T4.16: điều kiện dừng trong code]
+Nồng độ dung dịch c | Dung dịch tăng pH / giảm pH | [G4.05: ___ %]
+Lưu lượng bơm Q | Đo ở mục 5.5 | [G4.06: ___ mL/s]
+Giới hạn thời gian mỗi lần bơm tmax | Bảo vệ chống châm quá liều | [G4.08: ___ s]
+=== T37 rows=6 cols=3 style=Normal Table
+Lệnh | Tác dụng | Dùng khi
+Bật/tắt bơm tuần hoàn | Bắt đầu hoặc dừng tuần hoàn nước | Chuẩn bị mẻ, kiểm tra đường ống
+Bật/tắt bơm tăng pH | Chạy hoặc dừng bơm nhu động 2 | Mồi ống, kiểm tra bơm
+Bật/tắt bơm giảm pH | Chạy hoặc dừng bơm nhu động 1 | Mồi ống, kiểm tra bơm
+Chạy bơm trong t giây | Bơm tự tắt sau t giây | Đo lưu lượng (mục 5.5)
+Dừng tất cả | Tắt mọi bơm, thoát chế độ tự động | Khi có sự cố
+=== T38 rows=6 cols=3 style=Normal Table
+Địa chỉ | Phương thức | Chức năng
+[T4.12] | GET | Trả về trang giao diện
+[T4.12] | GET | Trả về pH hiện tại, trạng thái bơm, mức các ngăn, chế độ
+[T4.12] | POST | Nhận lệnh điều khiển thủ công
+[T4.12] | POST | Nhận giá trị pH đặt và tham số
+[T4.12] | POST | Bật/tắt chế độ tự động
+=== T39 rows=1 cols=1 style=Normal Table
+[T4.09: trích đoạn code xử lý một yêu cầu web, 10 – 15 dòng, kèm giải thích]
+=== T40 rows=6 cols=3 style=Normal Table
+Cơ chế | Điều kiện kích hoạt | Hành động
+Giới hạn thời gian chạy bơm | Độ dài xung hoặc lệnh thủ công vượt tmax; số lần bơm trong một mẻ vượt giới hạn | Cắt thời gian bơm về tmax; dừng chế độ tự động và báo lỗi khi quá số lần
+Không cho hai bơm hoạt động đồng thời | Có lệnh bật một bơm hóa chất trong khi bơm hóa chất kia đang chạy | Từ chối lệnh, giữ bơm đang chạy hoặc tắt cả hai
+Xử lý cảm biến lỗi | Điện áp pH nằm ngoài dải hợp lý (ví dụ sát 0 V hoặc sát 3,0 V do rút đầu nối); giá trị khô | Tắt bơm, dừng chế độ tự động, hiển thị cảnh báo, báo đèn và còi
+Giới hạn pH bất thường | pH đo được nhỏ hơn 6,5 hoặc lớn hơn 8,5 | Dừng điều khiển tự động, tắt bơm và phát cảnh báo để người vận hành kiểm tra
+Xử lý mất kết nối | Điện thoại mất kết nối với mạng Wi-Fi của ESP32-S3 trong khi đang điều khiển từ web | Không để bơm chạy vô thời hạn theo lệnh web; vẫn điều khiển được tại chỗ; điện thoại kết n
+=== T41 rows=9 cols=4 style=Normal Table
+TT | Bước | Nội dung | Hoàn thành
+1 | Nhận mạch in, kiểm tra trần | Kiểm tra đứt, chập đường mạch bằng đồng hồ vạn năng trước khi hàn | [T5.13: ngày]
+2 | Hàn linh kiện | Hàn khối nguồn trước, kiểm tra 5 V và 3,3 V rồi mới hàn vi điều khiển và các khối còn lại | [T5.13]
+3 | Lắp khung | Lắp khung nhôm định hình 20 × 20, ke góc, bánh xe | [T5.13]
+4 | Lắp các bể và bơm | Đặt thùng 17 L và thùng ba ngăn; đặt bơm tuần hoàn chìm trong ngăn trộn, gắn hai bơm nhu đ | [T5.13]
+5 | Đi ống | Nối ống mềm trong suốt và đầu nối nhanh giữa các bể và bơm | [T5.13]
+6 | Lắp hộp điều khiển | Khoan mặt hộp, lắp màn hình, đèn, nút ON, nút dừng khẩn; lắp nguồn và mạch in | [T5.13]
+7 | Đi dây cảm biến và tải | Đi dây đầu đo pH, cảm biến mức, cảm biến lưu lượng, DS18B20; nối bơm và đèn vào cầu đấu | [T5.13]
+8 | Chạy thử | Cấp nguồn, kiểm tra từng khối (mục 5.2), chạy tuần hoàn nước | [T5.13]
+=== T42 rows=1 cols=1 style=Normal Table
+[H5.12: 4 ảnh có chú thích: mạch in nhận về; mạch sau khi hàn; khung và các bể; hộp điều k
+=== T43 rows=5 cols=5 style=Normal Table
+TT | Sự cố | Nguyên nhân | Cách xử lý | Kết quả
+1 | Nguồn tổ ong nổ cầu chì sau khoảng 30 phút chạy tuần hoàn | [T5.11] | Thay nguồn 12 V, 5 A loại có mạch bảo vệ | Đo lại dòng tổng ở mục 5.2
+2 | Ba mạch kích MOSFET kênh P không điều khiển được ba bơm | Thư viện linh kiện MOSFET bị nhầm chân D và S | Đối chiếu datasheet, câu dây sửa lại các đường nối trên mạch | Ba kênh bơm bật, tắt bình thường
+3 | Bơm nhu động hỏng khi vận chuyển mô hình | Đoạn ống hoặc đoạn nối trong cụm bơm bị gãy do va đập | Tháo bơm, nối lại đoạn ống, lắp lại và chạy thử với nước | Bơm hoạt động trở lại
+4 | Cảm biến pH báo 0 khi đầu đo được cắm vào bể | Cảm biến mức nước rò điện nhẹ vào nước, làm nhiễu tín hiệu pH | Tách cảm biến mức khỏi nước đo, chuyển sang chức năng khác | pH đo bình thường
+=== T44 rows=10 cols=3 style=Normal Table
+Khối / điểm đo | Thiết kế | Kết quả
+Điện áp nguồn vào | 12 V | [G5.04: ___ V]
+Ngõ ra TPS5430 | 4,92 V theo (3.2) | [G5.05: ___ V]
+Ngõ ra AMS1117-3.3 | 3,3 V | [G5.06: ___ V]
+Ngõ ra ba kênh bơm khi chưa nạp chương trình | 0 V | [G5.07: ___ V]
+Nạp chương trình qua USB, ESP32-S3 khởi động | Thành công | [G5.43]
+Đọc ADC kênh pH khi đầu đo trong dung dịch chuẩn | Giá trị ổn định | [G5.44]
+Bật, tắt từng bơm và đèn bằng lệnh | Đúng kênh | [G5.50]
+Dòng tổng khi bơm tuần hoàn và một bơm nhu động chạy 30 phút | ≤ 4 A | [G5.08: ___ A]
+Nhiệt độ vỏ nguồn sau 30 phút | Không nóng bất thường | [G5.09: ___ °C]
+=== T45 rows=5 cols=3 style=Normal Table
+Đại lượng | Dung dịch pH 4,01 | Dung dịch pH 9,18
+Nhiệt độ dung dịch | [G5.03: ___ °C] | 
+Giá trị pH khai báo trong chương trình | 4,01 | 9,18
+Điện áp khai báo trong chương trình | 1570,5 mV | 1987,5 mV
+Độ dốc S tính theo (4.2) | −80,66 mV/pH (điện áp tăng khi pH tăng) | 
+=== T46 rows=3 cols=7 style=Normal Table
+Lần đo | 1 | 2 | 3 | 4 | 5 | Trung bình
+pH đo được | [G5.13] |  |  |  |  | 
+Sai lệch so với giá trị chuẩn |  |  |  |  |  | 
+=== T47 rows=6 cols=6 style=Normal Table
+Bước | Hóa chất bổ sung | Liều trong 10 L | pH trước | pH sau | ΔpH
+0 | Nước ban đầu, 10 L | – | – | 8,05 | –
+1 | 6 g Na2CO3 | 0,60 g/L | 8,05 | 8,33 | +0,28
+2 | 7 g dung dịch H3PO4 [T5.19: nồng độ dung dịch H3PO4 ghi trên chai] | 0,70 g/L | 8,33 | 6,07 | −2,26
+3 | 7 g Na2CO3 | 0,70 g/L | 6,07 | 6,50 | +0,43
+4 | 8 g K2CO3 | 0,80 g/L | 6,50 | 7,20 | +0,70
+=== T48 rows=8 cols=2 style=Normal Table
+Thông số | Giá trị
+Thể tích nước trong bể | 10 L
+Nguồn nước | [T5.20: nước máy, nước tinh khiết hay nguồn khác]
+pH ban đầu | [G5.02: ___]
+Độ kiềm tổng TA | [G5.62: ___ mg/L CaCO3]
+Nhiệt độ nước | [G5.03: ___ °C]
+NaHSO4: hãng, dạng, số lô | [T5.21]
+Na2CO3: hãng, dạng khan hay ngậm nước, số lô | [T5.21]
+=== T49 rows=9 cols=4 style=Normal Table
+Lần đo | Khối lượng tích lũy (g) | pH sau ổn định | Ghi chú
+1 | 0,5 | [G5.63: ___] | 
+2 | 1,0 |  | 
+3 | 1,5 |  | 
+4 | 2,0 |  | 
+5 | 2,5 |  | 
+6 | 3,0 |  | 
+7 | 3,5 |  | 
+8 | 4,0 |  | 
+=== T50 rows=9 cols=4 style=Normal Table
+Lần đo | Khối lượng tích lũy (g) | pH sau ổn định | Ghi chú
+1 | [G5.64: ___] |  | 
+2 |  |  | 
+3 |  |  | 
+4 |  |  | 
+5 |  |  | 
+6 |  |  | 
+7 |  |  | 
+8 |  |  | 
+=== T51 rows=7 cols=4 style=Normal Table
+Chỉ tiêu | Mục tiêu | Giảm pH | Tăng pH
+pH ban đầu → giá trị đặt | – | [G5.45: ___ → 7,4] | [G5.46: ___ → 7,4]
+Thời gian đưa pH vào vùng 7,2 – 7,6 | ≤ 20 phút (S4) | [G5.25] | [G5.26]
+Vọt lố lớn nhất | ≤ 0,15 pH (S5) | [G5.27] | [G5.28]
+Số lần bơm | – | [G5.29] | [G5.30]
+Tổng thể tích dung dịch đã bơm | – | [G5.31] | [G5.32]
+pH cuối mẻ | 7,2 – 7,6 | [G5.52] | [G5.53]
+=== T52 rows=1 cols=1 style=Normal Table
+[H5.10: đồ thị pH theo thời gian, đánh dấu các lần bơm và thời gian chờ]
+=== T53 rows=1 cols=1 style=Normal Table
+[H5.11: đồ thị pH theo thời gian, đánh dấu các lần bơm và thời gian chờ]
+=== T54 rows=3 cols=6 style=Normal Table
+Bơm | Lần 1 (mL) | Lần 2 (mL) | Lần 3 (mL) | Trung bình (mL) | Q (mL/s)
+Bơm giảm pH | [G5.20] |  |  |  | 
+Bơm tăng pH | [G5.20] |  |  |  | 
+=== T55 rows=4 cols=4 style=Normal Table
+Thời gian đặt (s) | Thể tích tính theo Q (mL) | Thể tích đo được (mL) | Sai lệch (%)
+5 |  | [G5.47] | 
+10 |  |  | 
+20 |  |  | 
+=== T56 rows=10 cols=4 style=Normal Table
+TT | Bước | Người vận hành làm | Hệ thống phản hồi
+1 | Khởi động | Nhấn nút ON | [T5.02: màn hình hiển thị gì, đèn nào sáng, bơm có chạy không]
+2 | Chuẩn bị bể | Đổ nước thử vào bể chính; kiểm tra dung dịch trong hai ngăn hóa chất; bật bơm tuần hoàn | [T5.03]
+3 | Kiểm tra đầu đo | Kiểm tra đầu đo đã ở trong bể chính; nếu đầu đo đang cất trong nắp bảo vệ thì tháo nắp, rử | [T5.04]
+4 | Kết nối web | Mở trình duyệt trên điện thoại hoặc máy tính, truy cập địa chỉ của thiết bị | [T5.05]
+5 | Cài đặt | Nhập pH đặt, chọn chế độ tự động | [T5.06]
+6 | Chạy tự động | Quan sát: đọc pH 60 s, bơm, chờ hòa trộn, đọc lại | [T5.07]
+7 | Kết thúc đo | Hệ thống báo đạt hoặc báo lỗi | [T5.08]
+8 | Bảo quản đầu đo | Nếu ngừng sử dụng mô hình nhiều ngày: tháo đầu đo, rửa bằng nước cất, cất vào nắp bảo vệ c | [T5.09]
+9 | Kết thúc mẻ | Tắt chế độ tự động, tắt bơm tuần hoàn, xả nước | [T5.10]
+=== T57 rows=1 cols=1 style=Normal Table
+[H5.02 – H5.09: 8 ảnh nhỏ ứng với các bước 1 – 8 của bảng quy trình]
+=== T58 rows=7 cols=3 style=Normal Table
+Thời điểm | pH | Sự kiện
+[G5.55] |  | Bắt đầu chế độ tự động, pH đặt 7,4
+ |  | Bơm … trong … s
+ |  | Chờ hòa trộn
+ |  | Đọc lại pH
+ |  | …
+ |  | Đạt giá trị đặt, kết thúc mẻ
+=== T59 rows=6 cols=4 style=Normal Table
+Mẻ | pH ban đầu | Thời gian vào vùng 7,2 – 7,6 (phút) | Vọt lố (pH)
+1 | [G5.33] |  | 
+2 |  |  | 
+3 |  |  | 
+4 |  |  | 
+5 |  |  | 
+=== T60 rows=9 cols=3 style=Normal Table
+Tình huống thử | Kỳ vọng | Kết quả
+Nhập thời gian bơm thủ công lớn hơn tmax | Bơm tự tắt sau tmax | [G5.36]
+Bật bơm thứ hai khi một bơm hóa chất đang chạy | Lệnh bị từ chối | [G5.36]
+Rút đầu nối cảm biến pH khi đang chạy tự động | Dừng bơm, báo lỗi | [G5.36]
+Nhúng đầu đo vào dung dịch chuẩn pH 4 khi đang chạy tự động (pH dưới 6,5) | Dừng tự động, tắt bơm, cảnh báo | [G5.36]
+Rút cảm biến mức của một ngăn hóa chất (giả lập cạn) | Khóa bơm tương ứng, báo đèn | [G5.36]
+Tắt Wi-Fi trên điện thoại khi bơm đang chạy theo lệnh web | Bơm tự tắt theo giới hạn thời gian | [G5.36]
+Nhấn nút dừng khẩn cấp khi bơm đang chạy | Toàn hệ thống mất nguồn, bơm dừng ngay | [G5.36]
+Nhấn nút ON sau khi dừng khẩn | Khởi động lại với bơm ở trạng thái tắt | [G5.36]
+=== T61 rows=6 cols=3 style=Normal Table
+Kịch bản | Kết quả | Thời gian
+Cấp nguồn, điện thoại tìm thấy mạng Wi-Fi của hệ thống | [G5.39] | 
+Điện thoại kết nối vào mạng bằng mật khẩu | [G5.40] | 
+Mở trình duyệt theo địa chỉ IP, tải giao diện web | [G5.41] | 
+Hai điện thoại cùng kết nối và cùng xem số liệu | [G5.42] | 
+Tắt Wi-Fi trên điện thoại rồi bật lại khi hệ thống đang chạy | Kết nối lại, giao diện hoạt động | [G5.38: ___ s]
+=== T62 rows=7 cols=4 style=Normal Table
+Chức năng | Máy tính | Điện thoại | Ghi chú
+Hiển thị giá trị pH | [G5.57] |  | 
+Hiển thị trạng thái hệ thống |  |  | 
+Điều khiển thủ công |  |  | 
+Cài đặt pH mục tiêu |  |  | 
+Chế độ tự động |  |  | 
+Độ trễ cập nhật so với màn hình TFT | [G5.37: ___ s] |  | 
+=== T63 rows=9 cols=4 style=Normal Table
+Mã | Chỉ tiêu | Kết quả (mục) | Đánh giá
+S2 | Độ chính xác ±0,1 pH | Sai số 0,1 pH (mục 5.3) | Đạt
+S3 | Giá trị đặt 7,4, vùng 7,2 – 7,6 | Mục 5.4 | 
+S4 | Thời gian vào vùng ≤ 20 phút | Khoảng 2 phút (mục 5.4) | Đạt
+S5 | Vọt lố ≤ 0,15 pH | 0,05 – 0,1 pH (mục 5.4) | Đạt
+S6 | 5 mẻ liên tiếp đạt | Mục 5.6.3 | 
+S7 | Các cơ chế bảo vệ | Mục 5.6.4 | 
+S8 | Kết nối Wi-Fi | Mục 5.7 | 
+S9 | Giám sát từ xa | Mục 5.8 | 
+=== T64 rows=1 cols=1 style=Normal Table
+[H3.01: xuất ảnh lớp trên từ Altium bản cuối]
+=== T65 rows=1 cols=1 style=Normal Table
+[H3.01: xuất ảnh lớp dưới, ảnh 3D]
+=== T66 rows=24 cols=4 style=Normal Table
+TT | Linh kiện / thiết bị | Thông số chính | Chức năng
+1 | ESP32-S3-WROOM-1-N8R2 | Hai nhân 240 MHz, Wi-Fi, BLE, 3,0 – 3,6 V | Bộ điều khiển trung tâm
+2 | Bộ đo pH DFRobot Gravity Analog V2 | Nguồn 3,3 – 5,5 V, ngõ ra 0 – 3,0 V, ±0,1 pH ở 25 °C | Đo pH
+3 | Dung dịch chuẩn pH 4,01 / 6,86 / 9,18; dung dịch bảo quản điện cực | – | Hiệu chuẩn, bảo quản đầu đo
+4 | Cảm biến nhiệt độ DS18B20 chống nước, dây 1 m | −55 đến +125 °C, 1-Wire | Đo nhiệt độ nước
+5 | Cảm biến mức nước (3 cái) | Đầu ra số | Báo mức ba ngăn
+6 | Cảm biến lưu lượng YF-S201 | Đầu ra xung, 1 – 30 L/phút theo trang sản phẩm | Giám sát dòng tuần hoàn
+7 | Bơm tuần hoàn DC không chổi than | 12 V | Tuần hoàn nước
+8 | Bơm nhu động mini (2 cái) | 12 V DC | Châm dung dịch tăng/giảm pH
+9 | Màn hình TFT 3,2 inch ILI9341, cảm ứng điện trở | 320 × 240, SPI | Hiển thị, thao tác tại chỗ
+10 | Đèn báo AD16-22DS (3 cái) | 12 V | Báo hiệu
+11 | Nút dừng khẩn LA38-11ZS; nút ON | 1NO + 1NC | Dừng khẩn, cấp nguồn
+12 | Nguồn tổ ong có bảo vệ | 12 V, 5 A, 60 W | Nguồn chính
+13 | TPS5430DDAR | Vào 5,5 – 36 V, 3 A, 500 kHz | Hạ áp 12 V → 5 V
+14 | AMS1117-3.3 | 1 A, sụt áp tối đa 1,3 V | Ổn áp 3,3 V
+15 | CH340G, thạch anh 12 MHz, cổng USB-B | USB – UART | Nạp chương trình
+16 | MOSFET kênh P TO-252 (3 cái) | APM4015PUC hoặc STD10PF06T4 | Đóng cắt bơm
+17 | MOSFET kênh N SI2300DS (7 cái) | SOT-23 | Kích cổng, khóa phía thấp đèn và còi
+18 | Diode Schottky 5 A, diode 1 A, SS110 | – | Bảo vệ tải cảm, nguồn USB
+19 | Đế cầu chì BLX-B 5 × 20 mm, varistor 33 V | – | Bảo vệ đầu vào
+20 | Cầu đấu UL-3.81, đầu nối XH 2,54 mm | – | Kết nối bơm, đèn, cảm biến
+21 | Nhôm định hình 20 × 20, ke góc, bánh xe có khóa | – | Khung mô hình
+22 | Thùng nhựa 17 L, thùng nhựa chia ba ngăn | – | Các bể của mô hình
+23 | Ống mềm trong suốt, đầu nối nhanh | – | Đường nước
+=== T67 rows=1 cols=1 style=Normal Table
+[T4.09: dán mã nguồn chính, font Courier New 9 – 10: hàm đọc pH 60 s, hàm hiệu chuẩn, hàm 
+=== T68 rows=1 cols=1 style=Normal Table
+[G6.04: bảng số liệu thô của các phép thử ở Chương 5 và nhật ký đầy đủ của một mẻ điều chỉ
+=== T69 rows=1 cols=1 style=Normal Table
+[H9.01: các ảnh quá trình làm và mô hình hoàn chỉnh]

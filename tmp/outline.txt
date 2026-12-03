@@ -1,0 +1,1077 @@
+0 P[n] BỘ KHOA HỌC VÀ CÔNG NGHỆ
+1 P[n] HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG
+2 P[n] CƠ SỞ TẠI THÀNH PHỐ HỒ CHÍ MINH
+3 P[n] KHOA KỸ THUẬT ĐIỆN TỬ 2
+4 P[n] ──────────
+5 P[n] ĐỒ ÁN
+6 P[n] TỐT NGHIỆP ĐẠI HỌC
+7 P[n] Đề tài:
+8 P[n] “THIẾT KẾ HỆ THỐNG GIÁM SÁT VÀ ỔN ĐỊNH ĐỘ pH TỰ ĐỘNG CHO BỂ BƠI ỨNG DỤ
+9 P[n] Giáo viên hướng dẫn:ThS. Ngô Đình Phong
+10 P[n] Nhóm sinh viên thực hiện:
+11 P[n] Mã SV: N22DCDT003Họ và tên: Nguyễn Trần Văn An
+12 P[n] Mã SV: N22DCDT007Họ và tên: Lý Hữu Bằng
+13 P[n] Lớp:D22CQDTDT01-N
+14 P[n] Thành phố Hồ Chí Minh – 2026
+15 P[] 
+16 P[n] BỘ KHOA HỌC VÀ CÔNG NGHỆ
+17 P[n] HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG
+18 P[n] CƠ SỞ TẠI THÀNH PHỐ HỒ CHÍ MINH
+19 P[n] KHOA KỸ THUẬT ĐIỆN TỬ 2
+20 P[n] ──────────
+21 P[n] ĐỒ ÁN
+22 P[n] TỐT NGHIỆP ĐẠI HỌC
+23 P[n] Đề tài:
+24 P[n] “THIẾT KẾ HỆ THỐNG GIÁM SÁT VÀ ỔN ĐỊNH ĐỘ pH TỰ ĐỘNG CHO BỂ BƠI ỨNG DỤ
+25 P[n] Giáo viên hướng dẫn:ThS. Ngô Đình Phong
+26 P[n] Nhóm sinh viên thực hiện:
+27 P[n] Mã SV: N22DCDT003Họ và tên: Nguyễn Trần Văn An
+28 P[n] Mã SV: N22DCDT007Họ và tên: Lý Hữu Bằng
+29 P[n] Lớp:D22CQDTDT01-N
+30 P[n] Thành phố Hồ Chí Minh – 2026
+31 P[] 
+32 P[n] PHÊ DUYỆT, GIAO NHIỆM VỤ ĐỀ TÀI
+33 P[n] Trang này là bản Phê duyệt, giao nhiệm vụ đề tài do Khoa Kỹ thuật Điện
+34 TBL rows=7
+35 P[] 
+36 TBL rows=1
+37 P[n] 
+38 P[n] PHÂN CÔNG NHIỆM VỤ NHÓM THỰC HIỆN
+39 TBL rows=16
+40 P[n] Ghi chú: An – Nguyễn Trần Văn An; Bằng – Lý Hữu Bằng. Các công việc đư
+41 P[n] NHÓM THỰC HIỆN TỰ ĐÁNH GIÁ
+42 TBL rows=3
+43 P[n] Ghi chú đánh giá:
+44 P[n] Thái độ tham gia: Đánh giá điểm thái độ tham gia công việc chung của n
+45 P[n] Mức hoàn thành CV: Đánh giá điểm mức độ hoàn thành công việc được giao
+46 P[n] Kỹ năng giao tiếp: Đánh giá điểm khả năng tương tác, giao tiếp trong n
+47 P[n] Kỹ năng hợp tác: Đánh giá điểm khả năng hợp tác, hỗ trợ lẫn nhau, giải
+48 P[n] Kỹ năng lãnh đạo: Đánh giá điểm khả năng lãnh đạo (từ 0: không có khả 
+49 P[n] Tp. Hồ Chí Minh, ngày … tháng … năm 2026
+50 P[n] ĐẠI DIỆN NHÓM SINH VIÊN
+51 P[n] (ký, họ tên)
+52 P[n] 
+53 P[n] LỜI CAM ĐOAN
+54 P[n] Chúng em xin cam đoan rằng đây là đồ án do nhóm sinh viên thực hiện, c
+55 P[n] Nếu bị phát hiện có bất kỳ sự gian lận nào, các thành viên trong nhóm 
+56 P[n] Tp. Hồ Chí Minh, ngày … tháng … năm 2026
+57 P[n] ĐẠI DIỆN NHÓM SINH VIÊN
+58 P[n] (ký, họ tên)
+59 P[] 
+60 P[n] LỜI CẢM ƠN
+61 P[n] Để hoàn thành đồ án tốt nghiệp này, nhóm chúng em đã nhận được nhiều s
+62 P[n] Trước hết, chúng em xin gửi lời cảm ơn chân thành tới thầy ThS. Ngô Đì
+63 P[n] Chúng em xin cảm ơn các thầy cô Khoa Kỹ thuật Điện tử 2, Học viện Công
+64 P[n] Cuối cùng, chúng em xin cảm ơn gia đình và bạn bè đã luôn động viên, t
+65 P[n] Do thời gian và kiến thức còn hạn chế, đồ án không tránh khỏi thiếu só
+66 P[n] Tp. Hồ Chí Minh, ngày … tháng 12 năm 2026
+67 P[n] ĐẠI DIỆN NHÓM SINH VIÊN
+68 P[n] (ký, họ tên)
+69 P[] 
+70 P[n] TÓM TẮT ĐỒ ÁN
+71 P[n] Độ pH quyết định hiệu quả khử trùng của nước bể bơi nhưng trôi dần the
+72 P[GRn] Hệ thống đo pH bằng điện cực thủy tinh qua bộ chuyển đổi DFRobot Gravi
+73 P[n] Kết quả thực nghiệm: sai số đo pH sau hiệu chuẩn 0,1 pH; thời gian đưa
+74 P[n] Từ khóa: pH, bể bơi, ESP32-S3, IoT, bơm nhu động, điều khiển tự động, 
+75 P[n] 
+76 P[n] ABSTRACT
+77 P[n] The pH of swimming pool water determines how well chlorine disinfects,
+78 P[GRn] The pH is measured with a glass electrode through a DFRobot Gravity An
+79 P[n] Experimental results: the pH error after calibration was 0.1 pH; the p
+80 P[n] Keywords: pH, swimming pool, ESP32-S3, IoT, peristaltic pump, automati
+81 P[] 
+82 P[n] MỤC LỤC
+83 sdt
+84 P[] 
+85 P[n] DANH MỤC CÁC KÝ HIỆU VÀ CHỮ VIẾT TẮT
+86 TBL rows=42
+87 P[] 
+88 P[n] DANH MỤC CÁC BẢNG
+89 sdt
+90 P[] 
+91 P[n] DANH MỤC CÁC HÌNH VẼ
+92 sdt
+93 P[] 
+94 P[n] MỞ ĐẦU
+95 P[n] Lý do chọn đề tài. Độ pH là một trong những chỉ tiêu được kiểm tra thư
+96 P[n] Mục đích nghiên cứu. Thiết kế và thi công một mô hình gồm mạch điều kh
+97 P[n] Tình hình nghiên cứu. Các hệ thống giám sát chất lượng nước bể bơi dựa
+98 P[n] Đối tượng và phạm vi nghiên cứu. Đối tượng là độ pH của nước trong mô 
+99 P[n] Phương pháp nghiên cứu. Nhóm kết hợp nghiên cứu tài liệu (hóa học nước
+100 P[n] Kết cấu của đồ án. Ngoài phần Mở đầu, Kết luận và kiến nghị, Tài liệu 
+101 P[n] Chương 1. Tổng quan đề tài: đặt vấn đề, mục tiêu, đối tượng, phạm vi, 
+102 P[n] Chương 2. Cơ sở lý thuyết: chất lượng nước bể bơi, khái niệm pH, phươn
+103 P[n] Chương 3. Thiết kế hệ thống: yêu cầu, sơ đồ khối, thiết kế từng khối p
+104 P[n] Chương 4. Xây dựng phần mềm và thuật toán điều khiển: môi trường lập t
+105 P[n] Chương 5. Thi công và thực nghiệm: lắp ráp, kiểm tra từng khối, hiệu c
+106 P[] 
+107 P[n] và phương pháp điều chỉnh pH kèm các phản ứng hóa học của chúng, nguyê
+108 P[n] Chương 3 trình bày thiết kế hệ thống: yêu cầu, sơ đồ khối, thiết kế cá
+109 P[Gn] Chương 4 trình bày phần mềm: môi trường lập trình, lưu đồ tổng thể, ch
+110 P[n] Chương 5 trình bày quá trình thi công và các thực nghiệm đánh giá hệ t
+111 P[] 
+112 P[n] CHƯƠNG 2. CƠ SỞ LÝ THUYẾT
+113 P[n] Chương này trình bày các kiến thức làm nền cho thiết kế ở Chương 3 và 
+114 P[n] 2.1. Tổng quan về chất lượng nước bể bơi
+115 P[n] 2.1.1. Các nhóm nguy cơ và chỉ tiêu cần theo dõi
+116 P[n] Hướng dẫn của WHO về môi trường nước giải trí, tập 2, dành riêng cho b
+117 P[n] Theo phần tóm tắt của hướng dẫn, những thông số dễ đo, rẻ và có ý nghĩ
+118 P[n] Ngoài chất khử trùng và pH, người vận hành bể còn phải cân bằng một số
+119 P[n] Bảng 2.1. Giới hạn khuyến nghị của một số chỉ tiêu hóa học nước bể bơi
+120 TBL rows=4
+121 P[n] Nguồn: [8, tr. 39, Bảng 1]
+122 P[n] 2.1.2. Độ kiềm và vai trò đệm pH
+123 P[n] Độ kiềm tổng (total alkalinity, TA) phản ánh khả năng của nước trung h
+124 P[n] 2.1.3. Quy định tại Việt Nam
+125 P[n] Ở Việt Nam, khảo sát tại các hồ bơi công cộng ở Thành phố Hồ Chí Minh 
+126 P[n] 2.2. Khái niệm pH và ảnh hưởng của pH
+127 P[n] 2.2.1. Định nghĩa pH
+128 P[n] Theo khuyến nghị năm 2002 của IUPAC, pH được định nghĩa qua hoạt độ củ
+129 P[n] (2.1)
+130 P[n] trong đó aH là hoạt độ tương đối của ion hiđro. IUPAC gọi đây là định 
+131 P[n] (2.2)
+132 P[n] Do pH là logarit cơ số 10 của nồng độ, mỗi đơn vị pH tương ứng với nồn
+133 P[n] 2.2.2. Thang đo pH
+134 P[n] Nước tự phân ly một phần thành ion hiđroni và ion hiđroxit. Tích nồng 
+135 P[n] (2.3)
+136 P[n] Lấy logarit âm hai vế của (2.3) được quan hệ giữa pH và pOH ở 25 °C [1
+137 P[n] (2.4)
+138 P[n] Ở 25 °C, dung dịch có pH = 7 là trung tính, pH < 7 là dung dịch axit v
+139 P[n] PIC 
+140 P[n] Hình 2.1. Thang pH ở 25 °C và vùng pH khuyến nghị cho nước bể bơi
+141 P[n] Nguồn: nhóm thực hiện, vẽ theo [17], [1], [7]
+142 P[n] 2.2.3. Ảnh hưởng của pH thấp và pH cao
+143 P[n] Ảnh hưởng của pH tới bể bơi thể hiện rõ nhất qua hiệu quả khử trùng. C
+144 P[n] Ngược lại, khi pH giảm dưới 7,0, clo diệt khuẩn tốt hơn nhưng đường ốn
+145 P[n] 2.2.4. Khoảng pH phù hợp cho nước bể bơi
+146 P[n] Các tài liệu khác nhau đưa ra khoảng pH không hoàn toàn giống nhau, nh
+147 P[n] Bảng 2.2. Khoảng pH khuyến nghị cho nước bể bơi theo một số nguồn
+148 TBL rows=7
+149 P[n] Nguồn: tổng hợp từ các tài liệu ghi trong bảng
+150 P[n] Khoảng 7,2 – 7,6 nằm trong tất cả các khoảng pH ở bảng trên. Vì vậy nh
+151 P[n] 2.3. Phương pháp đo pH
+152 P[n] Trong vận hành bể bơi, pH có thể được kiểm tra bằng bộ thử so màu hoặc
+153 P[n] 2.3.1. Nguyên lý điện hóa của điện cực pH
+154 P[n] Một hệ đo pH bằng điện cực gồm hai nửa: điện cực đo pH (điện cực thủy 
+155 P[n] Điện thế của hệ điện cực phụ thuộc tuyến tính vào pH theo phương trình
+156 P[n] (2.5)
+157 P[n] trong đó E0 là điện thế điểm không của hệ điện cực và k là độ dốc. The
+158 P[n] (2.6)
+159 P[n] với R = 8,314 J/(mol·K) là hằng số khí, T là nhiệt độ tuyệt đối (K) và
+160 P[n] Điện cực thực tế không hoàn toàn lý tưởng: điểm không và độ dốc lệch k
+161 P[n] 2.3.2. Cấu tạo đầu dò pH
+162 P[n] Điện cực thủy tinh. Điện cực đo pH có thân bằng thủy tinh, đầu dưới là
+163 P[n] Điện cực so sánh. Điện cực so sánh phải có điện thế ổn định và không p
+164 P[n] Điện cực kết hợp. Trong các đầu đo hiện nay, điện cực thủy tinh và điệ
+165 P[n] PIC 
+166 P[n] Hình 2.2. Cấu tạo điện cực pH kết hợp
+167 P[n] Nguồn: nhóm thực hiện, vẽ phỏng theo mô tả trong [11, tr. 9 – 11]
+168 P[n] Đầu đo đi kèm bộ DFRobot Gravity: Analog pH Sensor V2 (PRO), mã SEN016
+169 P[n] Bảng 2.3. Thông số đầu đo pH của bộ DFRobot SEN0169-V2
+170 TBL rows=8
+171 P[n] Nguồn: [10]
+172 P[n] Yêu cầu bảo quản đầu đo. Đặc điểm cấu tạo trên dẫn tới các yêu cầu bảo
+173 P[n] Do đầu đo SEN0169-V2 được công bố cho đo liên tục 24/7 [10], đầu đo có
+174 P[n] Thời gian đáp ứng. Thời gian để số đo ổn định tăng lên khi đo ở pH cực
+175 P[n] 2.3.3. Module khuếch đại và xử lý tín hiệu
+176 P[n] Điện áp do điện cực tạo ra chỉ cỡ vài chục đến vài trăm milivôn và có 
+177 P[n] Bo chuyển đổi tín hiệu V2 trong bộ DFRobot thực hiện chức năng trên. B
+178 P[n] 2.3.4. Hiệu chuẩn cảm biến
+179 P[n] Hiệu chuẩn là xác định độ dốc và điểm không thực tế của hệ điện cực bằ
+180 P[n] (2.7)
+181 P[n] và pH của mẫu có điện thế Ex được nội suy từ đường thẳng đi qua hai đi
+182 P[n] (2.8)
+183 P[n] Hai công thức này cũng áp dụng được khi thay điện thế điện cực bằng đi
+184 P[n] PIC 
+185 P[n] Hình 2.3. Minh họa hiệu chuẩn hai điểm: đường đặc tính lý tưởng và đườ
+186 P[n] Nguồn: nhóm thực hiện, theo (2.7) và (2.8); số liệu trên hình chỉ để m
+187 P[n] Mettler-Toledo đưa ra các nguyên tắc thực hành khi hiệu chuẩn [11, tr.
+188 P[n] Hiệu chuẩn ít nhất mỗi ngày một lần trước khi đo; hiệu chuẩn hai điểm 
+189 P[n] Chỉ đo các mẫu nằm trong vùng đã hiệu chuẩn; ra ngoài vùng này độ khôn
+190 P[n] Hiệu chuẩn lại sau khi vệ sinh, bảo trì, phục hồi hoặc bảo quản điện c
+191 P[n] Ghi ngày mở chai dung dịch chuẩn, đậy kín chai, không đổ dung dịch đã 
+192 P[n] Giá trị pH của dung dịch chuẩn thay đổi theo nhiệt độ. Bảng 2.4 trích 
+193 P[n] Bảng 2.4. Giá trị pH của một số dung dịch chuẩn theo nhiệt độ
+194 TBL rows=4
+195 P[n] Nguồn: [12, tr. 2179, Bảng 2]
+196 P[n] Thư viện phần mềm của DFRobot hiệu chuẩn hai điểm và tự nhận biết dung
+197 P[n] 2.3.5. Ảnh hưởng của nhiệt độ và bù nhiệt
+198 P[n] Theo (2.6), độ dốc của điện cực tỉ lệ thuận với nhiệt độ tuyệt đối. Tà
+199 P[n] (2.9)
+200 P[n] với T tính bằng kelvin. Bảng 2.5 so sánh độ dốc ở một số nhiệt độ: giá
+201 P[n] Bảng 2.5. Độ dốc lý thuyết của điện cực pH theo nhiệt độ
+202 TBL rows=7
+203 P[n] Nguồn: cột 2 theo [11, tr. 43]; cột 3 nhóm tính theo (2.6)
+204 P[n] Các đường đặc tính ở những nhiệt độ khác nhau lý tưởng sẽ cắt nhau tại
+205 P[n] PIC 
+206 P[n] Hình 2.4. Đường đặc tính điện thế theo pH của điện cực lý tưởng ở 0 °C
+207 P[n] Nguồn: nhóm thực hiện, vẽ theo (2.5), (2.6) và [11, tr. 43, 49]
+208 P[n] Bù nhiệt độ là dùng cảm biến nhiệt đo nhiệt độ mẫu rồi hiệu chỉnh độ d
+209 P[n] 2.4. Phương pháp điều chỉnh pH nước
+210 P[n] 2.4.1. Hệ cacbonat và độ kiềm
+211 P[n] Trong nước bể bơi, pH bị chi phối chủ yếu bởi hệ cacbonat, gồm khí CO2
+212 P[n] (2.10)
+213 P[n] (2.11)
+214 P[n] với hằng số phân ly tương ứng K1 và K2. Theo các biểu thức của Plummer
+215 P[n] PIC 
+216 P[n] Hình 2.5. Phân bố các dạng cacbonat theo pH ở 25 °C
+217 P[n] Nguồn: nhóm thực hiện, tính từ pK1, pK2 theo [19]
+218 P[n] Cặp HCO3− – CO32− cùng với các chất hòa tan khác tạo thành hệ đệm của 
+219 P[n] 2.4.2. Hóa chất làm tăng pH
+220 P[n] Trong khảo sát trên mô hình, nhóm đã dùng hai muối cacbonat để tăng pH
+221 P[n] Khi tan, natri cacbonat phân ly hoàn toàn; ion Na+ gần như không tham 
+222 P[n] (2.12)
+223 P[n] (2.13)
+224 P[n] Kali cacbonat phân ly theo cùng cách (K2CO3 → 2K+ + CO32−) rồi ion CO3
+225 P[n] 2.4.3. Hóa chất làm giảm pH
+226 P[n] Hóa chất giảm pH đã dùng trong khảo sát là axit photphoric (H3PO4). Đâ
+227 P[n] (2.14)
+228 P[n] (2.15)
+229 P[n] (2.16)
+230 P[n] Hằng số phân ly ba nấc ở 25 °C là 7,5 × 10−3, 6,2 × 10−8 và 4,2 × 10−1
+231 P[n] Hóa chất giảm pH nhóm dự kiến dùng cho các lần thử tiếp theo là natri 
+232 P[n] (2.17)
+233 P[n] (2.18)
+234 P[n] Tác dụng của bốn hóa chất được tóm tắt ở Bảng 2.6.
+235 P[n] Bảng 2.6. Các hóa chất điều chỉnh pH dùng trong đề tài
+236 TBL rows=5
+237 P[n] Nguồn: nhóm thực hiện; tác dụng theo [1, tr. 66], [8, tr. 46, 48] và c
+238 P[n] Khi chạy trên mô hình, ngăn tăng pH dùng Na2CO3 và ngăn giảm pH dùng H
+239 P[n] Mỗi lần châm 0,25 – 0,5 g cho 10 L nước, không châm 6 – 8 g một lần nh
+240 P[n] Ngừng châm khi pH vào khoảng 7,2 – 7,4.
+241 P[n] Khi pha loãng axit, cho axit vào nước, không làm ngược lại; không trộn
+242 P[n] Tỉ lệ trung hòa lý thuyết ở mục 2.4.4 (1 g Na2CO3 cần khoảng 2,27 g Na
+243 P[n] 2.4.4. Phản ứng trung hòa giữa các hóa chất
+244 P[n] Khi axit được thêm vào nước có cacbonat, ion H3O+ trước hết trung hòa 
+245 P[n] (2.19)
+246 P[n] (2.20)
+247 P[n] Cộng hai phản ứng được phản ứng tổng quát:
+248 P[n] (2.21)
+249 P[n] Viết dưới dạng phân tử, phản ứng giữa Na2CO3 và H3PO4 cho sản phẩm khá
+250 P[n] (2.22)
+251 P[n] (2.23)
+252 P[n] (2.24)
+253 P[n] Phản ứng (2.22) ứng với axit dư, (2.23) với tỉ lệ gần 1 : 1 và (2.24) 
+254 P[n] (2.25)
+255 P[n] Với NaHSO4, phản ứng trung hòa hai muối cacbonat là:
+256 P[n] (2.26)
+257 P[n] (2.27)
+258 P[n] Theo tỉ lượng, 105,99 g Na2CO3 khan cần 240,12 g NaHSO4 khan để trung 
+259 P[n] 2.4.5. Khả năng dự đoán pH sau khi châm hóa chất
+260 P[n] Quan hệ giữa khối lượng hóa chất thêm vào và độ thay đổi pH không tuyế
+261 P[n] Muốn dự đoán định lượng, cần biết thêm các thông số sau:
+262 P[n] Độ kiềm tổng TA của nước, tính theo mg/L CaCO3.
+263 P[n] Nồng độ hoặc độ tinh khiết của từng hóa chất; với Na2CO3, cần biết là 
+264 P[n] Độ cứng canxi, nhiệt độ và hàm lượng chất hòa tan.
+265 P[n] Thời gian khuấy hoặc tuần hoàn và thời điểm đọc cảm biến.
+266 P[n] Lịch sử hóa chất đã châm, đặc biệt là photphat và sunfat tích lũy tron
+267 P[n] Ngành bể bơi cũng không tính trước lượng hóa chất mà xác định bằng phé
+268 P[n] 2.4.6. Phương pháp điều chỉnh pH tự động
+269 P[n] Điều chỉnh pH tự động là thay người vận hành bằng một vòng lặp: đo pH,
+270 P[GRn] Trong đề tài, theo kết luận ở mục 2.4.5, hệ thống không tính trước lượ
+271 P[n] PIC 
+272 P[n] Hình 2.6. Chu trình điều chỉnh pH tự động: đo, châm liều nhỏ, tuần hoà
+273 P[n] Nguồn: nhóm thực hiện, theo nguyên tắc trong [5], [6]
+274 P[n] 2.5. Tổng quan hệ thống điều khiển tự động
+275 P[n] 2.5.1. Điều khiển vòng kín
+276 P[n] Một hệ điều khiển vòng kín gồm bốn thành phần: đối tượng điều khiển (q
+277 P[n] PIC 
+278 P[n] Hình 2.7. Sơ đồ khối hệ điều khiển pH vòng kín của đề tài
+279 P[n] Nguồn: nhóm thực hiện, theo thuật ngữ trong [22]
+280 P[n] 2.5.2. Điều khiển ON/OFF
+281 P[n] Điều khiển ON/OFF là dạng điều khiển đơn giản nhất: cơ cấu chấp hành c
+282 P[GRn] Bơm nhu động trong đề tài cũng chỉ có hai trạng thái chạy và dừng, nên
+283 P[n] PIC 
+284 P[n] Hình 2.8. Minh họa dáng điệu của biến quá trình trong điều khiển ON/OF
+285 P[n] Nguồn: nhóm thực hiện, minh họa theo mô tả trong [22]; số liệu trên hì
+286 P[n] 2.5.3. Độ trễ của hệ thống và hiện tượng dao động
+287 P[n] Điều khiển pH được xem là bài toán khó. Henson và Seborg chỉ ra rằng q
+288 P[n] Bên cạnh tính phi tuyến, hệ có độ trễ. Hóa chất bơm vào ngăn trộn cần 
+289 P[GRn] Từ phân tích trên, thiết kế của đề tài áp dụng bốn biện pháp: có ngưỡn
+290 P[n] 2.6. Tổng quan IoT và ESP32-S3
+291 P[n] 2.6.1. Internet vạn vật
+292 P[n] Theo khuyến nghị ITU-T Y.2060 của Liên minh Viễn thông Quốc tế (ITU), 
+293 P[n] 2.6.2. Vi điều khiển ESP32-S3
+294 P[n] ESP32-S3 là dòng hệ thống trên chip của Espressif, có bộ xử lý Xtensa 
+295 P[n] Bảng 2.7. Một số thông số của module ESP32-S3-WROOM-1
+296 TBL rows=10
+297 P[n] Nguồn: [25]
+298 P[n] Bốn chân strapping của module là GPIO0, GPIO3, GPIO45 và GPIO46; trạng
+299 P[n] 2.6.3. Bộ chuyển đổi tương tự – số của ESP32-S3
+300 P[n] ADC của ESP32-S3 mặc định cho kết quả 12 bit, tức 4096 mức. ADC1 có 10
+301 P[n] Điện áp tương ứng với kết quả thô được tính theo [26]:
+302 P[n] (2.28)
+303 P[n] trong đó Vref theo thiết kế là 1100 mV nhưng thực tế dao động 1000 – 1
+304 P[n] Bảng 2.8. Dải điện áp đo được của ADC ESP32-S3 theo mức suy hao
+305 TBL rows=5
+306 P[n] Nguồn: [26]
+307 P[n] Với ngõ ra 0 – 3,0 V của bo chuyển đổi pH, chỉ mức suy hao lớn nhất (0
+308 P[n] 2.6.4. Các chuẩn giao tiếp ngoại vi
+309 P[n] Mạch điều khiển của đề tài sử dụng bốn chuẩn giao tiếp: giao tiếp ngoạ
+310 P[n] Bảng 2.9. Các chuẩn giao tiếp ngoại vi dùng trong mạch
+311 TBL rows=5
+312 P[n] Nguồn: [27], [28], [29], [30]
+313 P[n] 2.7. Tổng quan giao tiếp Wi-Fi và Web Server
+314 P[n] 2.7.1. Chế độ điểm truy cập của ESP32-S3
+315 P[n] Driver Wi-Fi của ESP32-S3 hỗ trợ ba chế độ làm việc: chỉ trạm (station
+316 P[GRn] Đề tài dùng chế độ AP.Đề tài dùng chế độ AP kết hợp station (AP+STA), 
+317 P[n] PIC 
+318 P[n] Hình 2.9. ESP32-S3 phát Wi-Fi ở chế độ điểm truy cập, điện thoại kết n
+319 P[n] Nguồn: nhóm thực hiện, theo chế độ AP mô tả trong [31]
+320 P[n] 2.7.2. Giao thức HTTP và web server
+321 P[n] Giao thức truyền siêu văn bản (HTTP) là giao thức tầng ứng dụng, không
+322 P[GRn] Web server trên ESP32-S3 là một chương trình chạy trên vi điều khiển, 
+323 P[n] PIC 
+324 P[n] Hình 2.10. Trao đổi yêu cầu/phản hồi HTTP giữa trình duyệt và web serv
+325 P[n] Nguồn: nhóm thực hiện, theo mô hình yêu cầu/phản hồi trong [32]
+326 P[n] 2.8. Kết luận chương 2
+327 P[n] Chương 2 đã trình bày các cơ sở lý thuyết của đề tài. pH quyết định hi
+328 P[] 
+329 P[n] CHƯƠNG 3. THIẾT KẾ HỆ THỐNG
+330 P[n] Chương này trình bày thiết kế phần cứng của hệ thống, từ yêu cầu, sơ đ
+331 P[n] 3.1. Yêu cầu thiết kế hệ thống
+332 P[n] 3.1.1. Yêu cầu chức năng và phi chức năng
+333 P[n] Từ mục tiêu và chỉ tiêu kỹ thuật ở mục 1.3, nhóm xác định các yêu cầu 
+334 P[n] Bảng 3.1. Yêu cầu chức năng của hệ thống
+335 TBL rows=10
+336 P[n] Nguồn: nhóm thực hiện
+337 P[n] Bảng 3.2. Yêu cầu phi chức năng của hệ thống
+338 TBL rows=8
+339 P[n] Nguồn: nhóm thực hiện
+340 P[n] 3.1.2. Các bể của mô hình
+341 P[n] Mô hình gồm bốn bể, được tạo từ một thùng nhựa đóng vai bể bơi và một 
+342 P[n] Bảng 3.3. Các bể của mô hình
+343 TBL rows=5
+344 P[n] Nguồn: nhóm thực hiện, theo thiết kế mô hình ngày 24 – 27/10/2026
+345 P[n] Thể tích của từng ngăn: [T3.16: thể tích ngăn trộn và hai ngăn hóa chấ
+346 P[n] Đầu đo pH đặt ở bể chính, không đặt tại điểm châm hóa chất ở ngăn trộn
+347 P[n] 3.2. Sơ đồ khối tổng thể
+348 P[n] Sơ đồ khối tổng thể của hệ thống được trình bày ở Hình 3.1. Hệ thống g
+349 P[n] Khối nguồn: nhận 12 V từ nguồn tổ ong, qua cầu chì và varistor, tạo ra
+350 P[n] Khối điều khiển: module ESP32-S3-WROOM-1 cùng mạch nạp chương trình qu
+351 P[n] Khối đo pH: đầu đo pH, bo chuyển đổi tín hiệu DFRobot V2 và mạch lọc R
+352 P[n] Khối cảm biến phụ: cảm biến nhiệt độ DS18B20, ba cảm biến mức cho ba n
+353 P[n] Khối điều khiển bơm: ba kênh đóng cắt phía dương 12 V dùng transistor 
+354 P[n] Khối báo hiệu và hiển thị: ba đèn báo 12 V, còi, màn hình tinh thể lỏn
+355 P[n] Khối giao tiếp: Wi-Fi tích hợp trong ESP32-S3, web server và giao diện
+356 P[n] PIC 
+357 P[n] Hình 3.1. Sơ đồ khối tổng thể của hệ thống
+358 P[n] Nguồn: nhóm thực hiện
+359 P[n] Các mũi tên trong sơ đồ phân biệt bốn loại liên kết: đường nguồn, tín 
+360 P[n] 3.3. Thiết kế khối điều khiển
+361 P[n] 3.3.1. Vi điều khiển ESP32-S3
+362 P[n] Nhóm chọn module ESP32-S3-WROOM-1 làm bộ điều khiển trung tâm vì ba lý
+363 P[n] Trong sơ đồ nguyên lý khối vi điều khiển (Phụ lục A), chân cấp nguồn 3
+364 P[n] 3.3.2. Mạch nạp chương trình qua USB
+365 P[n] ESP32-S3 được nạp chương trình qua UART0 (GPIO43, GPIO44). Mạch dùng c
+366 P[n] Hai tín hiệu DTR và RTS được đưa qua hai transistor BC847B để điều khi
+367 P[n] 3.3.3. Phân bổ chân GPIO
+368 P[n] Bảng phân bổ chân ở Bảng 3.4 lấy theo bản thiết kế ngày 29/10/2026. Kh
+369 P[n] Không nối tải vào các chân strapping GPIO3, GPIO45, GPIO46; GPIO0 chỉ 
+370 P[n] Tín hiệu pH đưa vào ADC1 (GPIO4 là kênh 3 của ADC1), không dùng ADC2 v
+371 P[n] Không dùng GPIO19, GPIO20 (đường USB của chip) và GPIO43, GPIO44 dành 
+372 P[n] GPIO36 được dùng cho cảm biến mức, nên module không được là loại có PS
+373 P[n] Bảng 3.4. Phân bổ chân GPIO của ESP32-S3
+374 TBL rows=15
+375 P[n] Nguồn: nhóm thực hiện, theo bản thiết kế 29/10/2026
+376 P[n] 3.3.4. Các giao tiếp ngoại vi
+377 P[n] Màn hình TFT nối với ESP32-S3 qua SPI bốn dây (CLK, MOSI, MISO, CS) cù
+378 P[n] 3.4. Thiết kế khối đo pH
+379 P[n] 3.4.1. Đầu dò pH
+380 P[n] Khối đo pH dùng bộ DFRobot Gravity: Analog pH Sensor V2 (PRO), mã SEN0
+381 P[n] 3.4.2. Mạch chuyển đổi tín hiệu
+382 P[n] Chuỗi đo pH được thể hiện ở Hình 3.2. Bo chuyển đổi V2 nhận điện cực q
+383 P[n] PIC 
+384 P[n] Hình 3.2. Chuỗi đo pH từ đầu đo đến giá trị pH trong chương trình
+385 P[n] Nguồn: nhóm thực hiện
+386 P[n] 3.4.3. Đọc tín hiệu bằng ADC
+387 P[n] Tín hiệu pH đưa vào GPIO4, là kênh 3 của ADC1 [26]. ADC được đặt ở mức
+388 P[n] 3.4.4. Lọc nhiễu và hiệu chuẩn
+389 P[n] Giữa ngõ ra bo chuyển đổi và chân ADC có mạch lọc thông thấp RC gồm đi
+390 P[n] (3.1)
+391 P[n] Biểu thức (3.1) tương đương với công thức chọn tụ C = 1/(2πf R) dùng t
+392 P[n] Nhiễu còn lại được xử lý bằng phần mềm: đọc nhiều mẫu trong một khoảng
+393 P[n] 3.5. Thiết kế khối nguồn
+394 P[n] 3.5.1. Nguồn đầu vào 12 V
+395 P[n] Toàn hệ thống dùng một nguồn xung tổ ong 12 V – 5 A – 60 W, loại có mạ
+396 P[n] Dòng lớn nhất trên đường 12 V được ước tính theo thông số định mức của
+397 P[n] PIC 
+398 P[n] Hình 3.3. Sơ đồ phân phối nguồn của hệ thống
+399 P[n] Nguồn: nhóm thực hiện, theo sơ đồ nguyên lý bản 24/10/2026
+400 P[n] 3.5.2. Bộ chuyển đổi TPS5430 hạ 12 V xuống 5 V
+401 P[n] Từ 12 V xuống 5 V, chênh lệch điện áp lớn nên nhóm dùng bộ chuyển đổi 
+402 P[n] Điện áp ra. Datasheet cho công thức chọn điện trở hồi tiếp R2 = R1 × 1
+403 P[n] (3.2)
+404 P[n] Trong mạch, R1 = R4 = 10 kΩ và R2 = R12 = 3,3 kΩ, nhóm tính được VOUT 
+405 P[n] Cuộn cảm. Datasheet đưa ra giá trị cuộn cảm nhỏ nhất:
+406 P[n] (3.3)
+407 P[n] trong đó KIND là tỉ số giữa dòng gợn của cuộn cảm và dòng ra lớn nhất,
+408 P[n] (3.4)
+409 P[n] thay số được ΔIL ≈ 0,39 A, khoảng 13 % dòng định mức 3 A.
+410 P[n] Các linh kiện còn lại. Bảng 3.5 so sánh linh kiện trong mạch của nhóm 
+411 P[n] Bảng 3.5. Linh kiện của bộ chuyển đổi TPS5430 so với ví dụ ứng dụng củ
+412 TBL rows=8
+413 P[n] Nguồn: cột 2 theo [34]; cột 3 theo sơ đồ nguyên lý của nhóm
+414 P[n] Ngoài ra, TPS5430 có ngưỡng khóa khi điện áp vào thấp khoảng 5,3 V, gi
+415 P[n] 3.5.3. Ổn áp AMS1117-3.3 hạ 5 V xuống 3,3 V
+416 P[n] Đường 3,3 V cấp cho ESP32-S3, CH340G, bo chuyển đổi pH và các cảm biến
+417 P[n] Công suất tỏa nhiệt của ổn áp tuyến tính được tính theo:
+418 P[n] (3.5)
+419 P[n] Datasheet của module ESP32-S3-WROOM-1 yêu cầu nguồn cấp ngoài có khả n
+420 P[n] 3.5.4. Phân phối nguồn cho từng khối
+421 P[n] Bảng 3.6 liệt kê các tải trên từng đường nguồn và dòng tiêu thụ. Dòng 
+422 P[n] Bảng 3.6. Phân phối nguồn và dòng tiêu thụ của các tải
+423 TBL rows=7
+424 P[n] Nguồn: nhóm thực hiện
+425 P[GRn] Do chương trình không cho hai bơm hóa chất chạy cùng lúcDo ở chế độ tự
+426 P[n] 3.6. Thiết kế khối điều khiển bơm
+427 P[n] 3.6.1. Bơm nhu động và bơm tuần hoàn
+428 P[n] Bơm nhu động (peristaltic pump) là loại bơm thể tích: các con lăn ép ố
+429 P[n] Bảng 3.7. Thông số các bơm của hệ thống
+430 TBL rows=6
+431 P[n] Nguồn: nhãn thiết bị và đo thực tế (mục 5.5)
+432 P[n] 3.6.2. Mạch MOSFET đóng/ngắt
+433 P[n] Ba kênh bơm dùng cùng một mạch (sơ đồ toàn mạch ở Phụ lục A). Mỗi kênh
+434 P[n] MOSFET kênh P được dùng làm khóa phía cao vì cách điều khiển cổng đơn 
+435 P[n] Bảng 3.8. Trạng thái của một kênh điều khiển bơm
+436 TBL rows=3
+437 P[n] Nguồn: nhóm thực hiện, theo sơ đồ nguyên lý
+438 P[n] Điện trở R9 = 10 kΩ kéo cổng SI2300 xuống đất bảo đảm khi ESP32-S3 đan
+439 P[n] 3.6.3. Bảo vệ mạch
+440 P[n] Bơm là tải cảm. Khi khóa phía cao ngắt dòng qua tải cảm, trên ngõ ra x
+441 P[n] Các đèn báo và còi dùng khóa phía thấp: một SI2300 nối tiếp phía âm củ
+442 P[n] 3.6.4. Điều khiển bơm định lượng
+443 P[n] Bơm nhu động được điều khiển theo thời gian: chương trình bật kênh bơm
+444 P[n] (3.6)
+445 P[GRn] Độ phân giải định lượng phụ thuộc vào lưu lượng của bơm và độ loãng củ
+446 P[n] 3.7. Thiết kế hệ thống kết nối Wi-Fi
+447 P[GRn] Theo yêu cầu F8 và F9, người dùng giám sát và điều khiển hệ thống từ đ
+448 P[n] Bảng 3.9. Thông số điểm truy cập Wi-Fi của hệ thống
+449 TBL rows=6
+450 P[n] Nguồn: nhóm thực hiện, theo mã nguồn
+451 P[n] Các chức năng đo và điều khiển chạy hoàn toàn trên ESP32-S3, không phụ
+452 P[n] 3.8. Thiết kế giao diện
+453 P[n] 3.8.1. Giao diện Web
+454 P[n] Giao diện web là kênh chính để người dùng theo dõi và điều khiển từ xa
+455 P[n] Bảng 3.10. Các chức năng của giao diện web
+456 TBL rows=6
+457 P[n] Nguồn: nhóm thực hiện
+458 P[n] PIC 
+459 P[n] Hình 3.4. Cấu trúc chức năng của giao diện web
+460 P[n] Nguồn: nhóm thực hiện
+461 P[n] Ảnh chụp giao diện web thật trên máy tính và điện thoại, có đánh số cá
+462 P[] 
+463 TBL rows=1
+464 P[n] Hình 3.5. Giao diện web trên máy tính và điện thoại
+465 P[n] Nguồn: nhóm thực hiện
+466 P[n] 3.8.2. Màn hình tại chỗ, đèn báo và nút nhấn
+467 P[n] Hộp điều khiển có một màn hình TFT 3,2 inch độ phân giải 320 × 240, cả
+468 P[GRn] Màn hình tại chỗ hiển thị thông tin theo thời gian thực, trong khi tra
+469 P[n] Bảng 3.11. Các màn hình chức năng của màn hình TFT
+470 TBL rows=7
+471 P[n] Nguồn: nhóm thực hiện, ghi theo màn hình thật [T4.05: liệt kê đúng các
+472 P[] 
+473 TBL rows=1
+474 P[n] Hình 3.6. Các màn hình chức năng chính trên màn hình TFT
+475 P[n] Nguồn: nhóm thực hiện
+476 P[GRn] Ba đèn báo 12 V loại AD16-22DS gắn trên mặt hộp điều khiển, được điều 
+477 P[n] 3.9. Sơ đồ nguyên lý mạch điện và mạch in
+478 P[n] 3.9.1. Sơ đồ nguyên lý
+479 P[n] Sơ đồ nguyên lý được vẽ trên Altium Designer, chia thành năm khối: ngu
+480 P[n] Bảng 3.12. Các đầu nối trên mạch in
+481 TBL rows=11
+482 P[n] Nguồn: nhóm thực hiện, theo sơ đồ nguyên lý
+483 P[n] 3.9.2. Thiết kế mạch in
+484 P[n] Mạch in được thiết kế theo trình tự: vẽ sơ đồ nguyên lý, kiểm tra luật
+485 P[n] Các thông số chính của mạch in được tổng hợp ở Bảng 3.13. Ở lần rà soá
+486 P[n] Bảng 3.13. Thông số mạch in
+487 TBL rows=8
+488 P[n] Nguồn: nhóm thực hiện
+489 P[] 
+490 TBL rows=1
+491 P[n] Hình 3.7. Mạch in: lớp trên, lớp dưới và hình 3D
+492 P[n] Nguồn: nhóm thực hiện
+493 P[n] 3.10. Thiết kế mô hình phần cứng
+494 P[n] Mô hình được thiết kế dạng xe đẩy hai tầng, khung bằng nhôm định hình 
+495 P[n] Bản vẽ 3D của mô hình được thiết kế trên SolidWorks 2022 và trình bày 
+496 P[] 
+497 TBL rows=1
+498 P[n] Hình 3.8. Bản vẽ 3D mô hình hệ thống
+499 P[n] Nguồn: nhóm thực hiện
+500 P[] 
+501 TBL rows=1
+502 P[n] Hình 3.9. Mô hình thật sau khi lắp ráp
+503 P[n] Nguồn: nhóm thực hiện
+504 P[n] 3.11. Kết luận chương 3
+505 P[n] Chương 3 đã trình bày thiết kế phần cứng của hệ thống. Khối điều khiển
+506 P[] 
+507 P[n] CHƯƠNG 4. XÂY DỰNG PHẦN MỀM VÀ THUẬT TOÁN ĐIỀU KHIỂN
+508 P[GRn] Chương này trình bày phần mềm chạy trên ESP32-S3: môi trường lập trình
+509 P[n] 4.1. Môi trường lập trình
+510 P[n] Chương trình được viết trên Visual Studio Code với phần mở rộng Platfo
+511 P[n] Quy trình làm việc trong PlatformIO gồm bốn bước lặp lại (Hình 4.1): v
+512 P[n] PIC 
+513 P[n] Hình 4.1. Quy trình phát triển chương trình với VS Code và PlatformIO
+514 P[n] Nguồn: nhóm thực hiện
+515 P[GRn] Cấu hình dự án được khai báo trong tệp platformio.ini, gồm loại bo mạc
+516 P[n] Bảng 4.1. Công cụ và thư viện phần mềm
+517 TBL rows=10
+518 P[n] Nguồn: nhóm thực hiện, theo tệp platformio.ini của dự án
+519 TBL rows=1
+520 P[G] Tệp partitions.csv chia bộ nhớ flash 8 MB thành ba phân vùng: nvs (địa
+521 P[n] 4.2. Lưu đồ chương trình tổng thể
+522 P[GRn] Lưu đồ tổng thể của chương trình được trình bày ở Hình 4.2. Khi được c
+523 P[R] Vòng lặp chính lần lượt thực hiện: xử lý các yêu cầu từ web và thao tá
+524 P[G] Sau khi khởi tạo, chương trình chạy vòng lặp chính trong tác vụ app_ma
+525 P[G] Chương trình gồm một tác vụ chính và ba thành phần chạy nền: tác vụ má
+526 P[n] PIC 
+527 P[R] Hình 4.2. Lưu đồ chương trình tổng thể
+528 P[R] Nguồn: nhóm thực hiện [T4.02: đối chiếu với code]
+529 P[n] PIC 
+530 P[G] Hình 4.2. Lưu đồ chương trình tổng thể: khởi tạo và vòng lặp chính
+531 P[G] Nguồn: nhóm thực hiện
+532 P[n] 4.3. Chương trình đọc cảm biến pH
+533 P[R] Mỗi lần đo pH, chương trình đọc ADC liên tục trong một cửa sổ thời gia
+534 P[G] Trong mã nguồn, giá trị pH được tính trong hàm ph_sensor_read_full() (
+535 P[GRn] Trong cửa sổ đọc, chương trình lấy mẫu ADC theo chu kỳ Δt.Mỗi lần đọc,
+536 P[n] Bảng 4.2. Tham số đọc cảm biến pH
+537 TBL rows=12
+538 P[n] Nguồn: nhóm thực hiện, theo mã nguồn
+539 P[n] PIC 
+540 P[R] Hình 4.3. Lưu đồ đọc cảm biến pH trong cửa sổ 60 giây
+541 P[R] Nguồn: nhóm thực hiện [T4.13: đối chiếu với code]
+542 P[n] PIC 
+543 P[G] Hình 4.3. Lưu đồ đọc và xử lý tín hiệu cảm biến pH (hàm ph_sensor_read
+544 P[G] Nguồn: nhóm thực hiện
+545 P[R] Mã giả của chương trình đọc pH như sau:
+546 P[R] ham doc_pH():
+547 P[R]     tong = 0;  n = 0
+548 P[R]     t0 = thoi_gian_hien_tai()
+549 P[R]     trong khi thoi_gian_hien_tai() - t0 < 60 s:
+550 P[R]         mV = doc_ADC_da_hieu_chuan(GPIO4)
+551 P[R]         tong = tong + mV;  n = n + 1
+552 P[R]         cho Δt  (trong luc cho van xu ly web, nut nhan)
+553 P[R]     V_tb = tong / n
+554 P[R]     tra ve doi_sang_pH(V_tb)          // muc 4.4
+555 P[G] Đoạn mã chính của hàm đọc pH trong sensors.c (đã rút gọn phần chú thíc
+556 P[G] static float ph_sensor_read_full(int *out_adc_mv, float *out_sensor_mv
+557 P[G] {
+558 P[G]     if (sensors_pumps_busy())            /* bơm đang chạy hoặc vừa dừn
+559 P[G]         return s_last_stable_ph;         /* bỏ qua ADC, giữ giá trị cũ
+560 P[G] 
+561 P[G]     int samples[64];
+562 P[G]     for (int i = 0; i < 64; i++) {       /* 64 mẫu x 400 us = 25,6 ms 
+563 P[G]         adc_oneshot_read(s_adc1_handle, ADC_CHANNEL_3, &samples[i]);
+564 P[G]         esp_rom_delay_us(400);
+565 P[G]     }
+566 P[G]     /* sắp xếp chèn: samples[] tăng dần */
+567 P[G]     for (int i = 1; i < 64; i++) {
+568 P[G]         int key = samples[i], j = i - 1;
+569 P[G]         while (j >= 0 && samples[j] > key) { samples[j + 1] = samples[
+570 P[G]         samples[j + 1] = key;
+571 P[G]     }
+572 P[G]     int sum = 0;
+573 P[G]     for (int i = 14; i < 50; i++) sum += samples[i];   /* bỏ 14 thấp, 
+574 P[G]     int raw_val = sum / 36;
+575 P[G] 
+576 P[G]     adc_cali_raw_to_voltage(s_adc1_cali_handle, raw_val, &voltage_mv);
+577 P[G]     float v = (float)voltage_mv * PH_DIVIDER_RATIO;    /* x 1,5 */
+578 P[G] 
+579 P[G]     float diff = fabsf(v - s_ema_sensor_mv), alpha;
+580 P[G]     if      (diff > 120.0f) alpha = 0.80f;
+581 P[G]     else if (diff >  50.0f) alpha = 0.50f;
+582 P[G]     else if (diff >  20.0f) alpha = 0.20f;
+583 P[G]     else if (diff >   8.0f) alpha = 0.08f;
+584 P[G]     else                    alpha = 0.035f;
+585 P[G]     s_ema_sensor_mv += alpha * (v - s_ema_sensor_mv);
+586 P[G] 
+587 P[G]     float ph = PH_CALI_POINT1_PH +
+588 P[G]                PH_CALI_SLOPE * (s_ema_sensor_mv - PH_CALI_POINT1_MV) +
+589 P[G]     if (ph < 0.0f)  ph = 0.0f;
+590 P[G]     if (ph > 14.0f) ph = 14.0f;
+591 P[G]     if (fabsf(ph - s_last_stable_ph) < 0.02f) ph = s_last_stable_ph;
+592 P[G]     else                                      s_last_stable_ph = ph;
+593 P[G]     return ph;
+594 P[G] }
+595 P[n] 4.4. Thuật toán lọc và hiệu chuẩn dữ liệu
+596 P[GRn] 4.4.1. Lọc bằng giá trị trung bìnhLọc trung bình cắt tỉa và lọc EMA th
+597 P[GR] Kết quả của mỗi cửa sổ đọc là trung bình cộng của N mẫu điện áp:Với 64
+598 P[Rn] (4.1)
+599 P[Gn] (4.1)
+600 P[R] Lấy trung bình nhiều mẫu là cách giảm nhiễu được Espressif gợi ý cho A
+601 P[G] Cắt bỏ các mẫu ở hai đầu giúp loại các xung gai nhiễu mà trung bình th
+602 P[G] Sau cầu phân áp, điện áp V (mV) được đưa qua bộ lọc trung bình mũ (EMA
+603 P[Gn] (4.2)
+604 P[G] trong đó Vf(k) là điện áp sau lọc ở lần đọc thứ k và hệ số α phụ thuộc
+605 P[n] 4.4.2. Hiệu chuẩn hai điểm
+606 P[GRn] Điện áp trung bìnhĐiện áp sau lọc EMA được đổi sang pH theo đường thẳn
+607 P[Rn] (4.2)
+608 P[Gn] (4.3)
+609 P[Gn] (4.4)
+610 P[GRn] trong đó V1, V2trong đó V là điện áp sau lọc EMA, V1, V2 là điện áp đo
+611 P[n] 1) Rửa đầu đo bằng nước cất, thấm khô, đặt vào dung dịch chuẩn thứ nhấ
+612 P[n] 2) Rửa đầu đo, thấm khô, đặt vào dung dịch chuẩn thứ hai (pH 9,18), ch
+613 P[GRn] 3) Tính độ dốc S theo (4.2)(4.3); kiểm tra S nằm trong khoảng hợp lý t
+614 P[GRn] 4) Khai báo hai cặp giá trị pH – điện áp vào mã nguồn và nạp lại chươn
+615 P[GRn] Trong chương trình hiện tại, điểm chuẩn thứ nhất là pH 4,01 ứng với đi
+616 P[n] PIC 
+617 P[R] Hình 4.4. Lưu đồ hiệu chuẩn cảm biến pH bằng hai dung dịch chuẩn
+618 P[R] Nguồn: nhóm thực hiện, theo [12], [11]
+619 P[n] PIC 
+620 P[G] Hình 4.4. Lưu đồ hiệu chuẩn hai điểm và quy đổi điện áp sang pH
+621 P[G] Nguồn: nhóm thực hiện
+622 P[n] 4.5. Thuật toán điều khiển bơm
+623 P[R] Bơm được điều khiển theo thời gian: mỗi lần châm, chương trình bật bơm
+624 P[G] Trong chế độ tự động, mỗi lần châm hóa chất là một liều có thời gian c
+625 P[GRn] Liều mỗi xungLiều mỗi lần châm nên nhỏ so với lượng hóa chất đã thấy c
+626 P[R] Lưu đồ điều khiển một lần bơm được trình bày ở Hình 4.5. Trước khi bật
+627 P[G] Lưu đồ một chu kỳ châm được trình bày ở Hình 4.5. Trước khi bật bơm, c
+628 P[n] PIC 
+629 P[R] Hình 4.5. Lưu đồ điều khiển một lần bơm theo thời gian
+630 P[R] Nguồn: nhóm thực hiện [T4.03: đối chiếu với code]
+631 P[n] PIC 
+632 P[G] Hình 4.5. Lưu đồ một chu kỳ châm hóa chất (trạng thái DOSING)
+633 P[G] Nguồn: nhóm thực hiện
+634 P[n] 4.6. Xây dựng chế độ điều khiển tự động
+635 P[n] Chế độ tự động hiện thực vòng phản hồi ở Hình 2.6: đo pH, châm một liề
+636 P[n] Bảng 4.3. Hành động của chế độ tự động theo vùng pH
+637 TBL rows=6
+638 P[GRn] Nguồn: nhóm thực hiện [T4.17: đối chiếu các ngưỡng với code]theo mã ng
+639 P[R] Hai khoảng 7,0 – 7,2 và 7,4 – 7,6 chưa được gán hành động trong bảng t
+640 P[G] Vùng không châm rộng ±0,20 pH quanh giá trị đặt (AUTO_PH_STOP_DEADBAND
+641 P[n] Bảng 4.4. Các tham số của chế độ tự động
+642 TBL rows=12
+643 P[n] Nguồn: nhóm thực hiện, giá trị theo mã nguồn
+644 P[R] Giữa thời gian chờ và cửa sổ đọc 60 giây, mỗi vòng điều chỉnh kéo dài 
+645 P[G] Một chu kỳ điều chỉnh gồm DOSING 4 s, MIXING 120 s và SETTLING 5 s, tứ
+646 P[R] Chế độ tự động cũng có thể được biểu diễn dưới dạng máy trạng thái (Hì
+647 P[G] Chế độ tự động được cài đặt dưới dạng máy trạng thái (Hình 4.6) với bả
+648 P[G] Khi bật chế độ tự động (auto_ph_enable(true)), hệ thống vào COUNTDOWN;
+649 P[n] PIC 
+650 P[R] Hình 4.6. Máy trạng thái của chế độ điều khiển tự động
+651 P[R] Nguồn: nhóm thực hiện
+652 P[n] PIC 
+653 P[G] Hình 4.6. Máy trạng thái của chế độ điều khiển tự động
+654 P[G] Nguồn: nhóm thực hiện
+655 P[GRn] Lưu đồ chi tiết của chế độ tự động ở Hình 4.7; mã giả tương ứng như sa
+656 P[R] ham che_do_tu_dong():
+657 P[R]     so_lan_bom = 0
+658 P[R]     lap:
+659 P[R]         pH = doc_pH()                         // 60 s, muc 4.3
+660 P[R]         neu loi_cam_bien(pH) hoac pH < 6,5 hoac pH > 8,5:
+661 P[R]             dung_va_canh_bao();  thoat
+662 P[R]         neu trong_vung_khong_cham(pH): bao_dat();  thoat
+663 P[R]         neu so_lan_bom >= so_lan_toi_da: dung_va_canh_bao();  thoat
+664 P[R]         neu pH > NGUONG_TREN: bom = BOM_GIAM_PH
+665 P[R]         neu pH < NGUONG_DUOI: bom = BOM_TANG_PH;  khoa(BOM_GIAM_PH)
+666 P[R]         t = gan_gia_tri_dat(pH) ? T_XUNG_NGAN : T_XUNG
+667 P[R]         neu khong_du_dieu_kien_bao_ve(bom, t): dung_va_canh_bao();  th
+668 P[R]         chay_bom(bom, t)                      // muc 4.5
+669 P[R]         so_lan_bom = so_lan_bom + 1
+670 P[R]         tuan_hoan_va_cho(thoi_gian_cho)
+671 P[G] void auto_ph_loop(void)
+672 P[G] {
+673 P[G]     if (!s_enabled) return;
+674 P[G]     sensors_get_cached(&s);
+675 P[G]     if (s.ph < 0.0f || s.ph > 14.0f) {            /* cảm biến lỗi */
+676 P[G]         stop_all_pumps();
+677 P[G]         app_toggle_set(UI_TOG_LIGHT_RED, true);
+678 P[G]         s_err_msg = "pH Sensor Error";
+679 P[G]         s_state = AUTO_PH_STATE_ERROR;  return;
+680 P[G]     }
+681 P[G]     float sp = (float)app_get_setpoint() / 100.0f;
+682 P[G]     float stop_upper = sp + AUTO_PH_STOP_DEADBAND;   /* 0,20 */
+683 P[G]     float stop_lower = sp - AUTO_PH_STOP_DEADBAND;
+684 P[G] 
+685 P[G]     switch (s_state) {
+686 P[G]     case AUTO_PH_STATE_COUNTDOWN:                 /* và SETTLING (gộp 
+687 P[G]         if (elapsed_sec >= s_state_duration_sec) {
+688 P[G]             /* SETTLING: trước đó kiểm tra s_cycle_count >= AUTO_PH_MA
+689 P[G]                hoặc s_total_dose_sec >= AUTO_PH_MAX_TOTAL_DOSE_SEC -> 
+690 P[G]             if (s.ph > stop_upper) {              /* pH cao: châm -pH 
+691 P[G]                 if (s.ph_dec_empty) { /* ERROR "Can -pH Rong!" */ retu
+692 P[G]                 app_toggle_set(UI_TOG_PUMP_CIRC, true);
+693 P[G]                 app_toggle_set(UI_TOG_PUMP_DEC,  true);
+694 P[G]                 app_toggle_set(UI_TOG_PUMP_INC,  false);
+695 P[G]                 switch_state(AUTO_PH_STATE_DOSING, AUTO_PH_MIN_DOSE_SE
+696 P[G]             } else if (s.ph < stop_lower) {       /* pH thấp: châm +pH
+697 P[G]                 /* đối xứng: ph_inc_empty, UI_TOG_PUMP_INC */
+698 P[G]             } else {                              /* trong vùng dừng: 
+699 P[G]                 stop_all_pumps();
+700 P[G]                 app_toggle_set(UI_TOG_LIGHT_GREEN, true);
+701 P[G]                 switch_state(AUTO_PH_STATE_COMPLETED, 0);
+702 P[G]                 app_go_home();
+703 P[G]             }
+704 P[G]         }
+705 P[G]         break;
+706 P[G]     case AUTO_PH_STATE_DOSING:
+707 P[G]         if (elapsed_sec >= s_state_duration_sec) {
+708 P[G]             stop_chemical_pumps();                /* bơm tuần hoàn vẫn
+709 P[G]             s_total_dose_sec += AUTO_PH_MIN_DOSE_SEC;
+710 P[G]             s_cycle_count++;
+711 P[G]             switch_state(AUTO_PH_STATE_MIXING, AUTO_PH_MIX_SEC);
+712 P[G]         }
+713 P[G]         break;
+714 P[G]     case AUTO_PH_STATE_MIXING:
+715 P[G]         if (elapsed_sec >= s_state_duration_sec) {
+716 P[G]             stop_all_pumps();
+717 P[G]             switch_state(AUTO_PH_STATE_SETTLING, AUTO_PH_SETTLE_SEC);
+718 P[G]         }
+719 P[G]         break;
+720 P[G]     case AUTO_PH_STATE_COMPLETED:                 /* lệch quá ±0,30 ->
+721 P[G]         if (s.ph > sp + AUTO_PH_RESTART_DEADBAND ||
+722 P[G]             s.ph < sp - AUTO_PH_RESTART_DEADBAND) {
+723 P[G]             s_cycle_count = 0;
+724 P[G]             switch_state(AUTO_PH_STATE_COUNTDOWN, AUTO_PH_COUNTDOWN_SE
+725 P[G]         }
+726 P[G]         break;
+727 P[G]     }
+728 P[G] }
+729 P[n] PIC 
+730 P[R] Hình 4.7. Lưu đồ chế độ điều khiển tự động
+731 P[R] Nguồn: nhóm thực hiện [T4.16: đối chiếu với code]
+732 P[n] PIC 
+733 P[G] Hình 4.7. Lưu đồ đánh giá pH và quyết định hành động của chế độ tự độn
+734 P[G] Nguồn: nhóm thực hiện
+735 P[n] 4.7. Chế độ điều khiển thủ công
+736 P[R] Chế độ thủ công cho phép người vận hành điều khiển trực tiếp từng bơm,
+737 P[G] Chế độ thủ công cho phép người vận hành bật, tắt trực tiếp từng thiết 
+738 P[n] Bảng 4.5. Các lệnh của chế độ thủ công
+739 TBL rows=8
+740 P[GRn] Nguồn: nhóm thực hiện [T4.15: đối chiếu với code]theo mã nguồn main.c
+741 P[R] Khi chuyển sang chế độ thủ công, chế độ tự động phải dừng hẳn để hai n
+742 P[G] Khi chuyển sang chế độ thủ công, chế độ tự động bị dừng (auto_ph_enabl
+743 P[n] 4.8. Xây dựng Web Server
+744 P[Gn] Web server chạy ngay trên ESP32-S3 và giao tiếp với trình duyệt theo m
+745 P[n] Bảng 4.6. Các địa chỉ web server xử lý
+746 TBL rows=9
+747 P[GRn] Nguồn: nhóm thực hiện, theo mã nguồn [T4.12: liệt kê đúng endpoint tro
+748 P[R] Cách trang web cập nhật số liệu (trình duyệt định kỳ gửi yêu cầu hỏi s
+749 P[G] Trang web cập nhật số liệu theo kiểu hỏi vòng (polling): JavaScript dù
+750 TBL rows=1
+751 P[G] Hàm h_set không điều khiển bơm trực tiếp: sau khi kiểm tra tham số, nó
+752 P[n] PIC 
+753 P[G] Hình 4.8. Luồng xử lý lệnh từ web tới tác vụ chính
+754 P[G] Nguồn: nhóm thực hiện
+755 P[n] 4.9. Cấu hình Wi-Fi và quản lý kết nối
+756 P[R] Khi khởi động, chương trình cấu hình ESP32-S3 ở chế độ điểm truy cập v
+757 P[G] Wi-Fi hoạt động ở chế độ APSTA (tệp wifi_mgr.c). Phần AP luôn phát mạn
+758 P[R] Khi điện thoại ra khỏi vùng phủ sóng hoặc tắt Wi-Fi, các chức năng đo 
+759 P[G] Phần STA dùng thông tin lưu trong NVS (namespace wifi); ở lần khởi độn
+760 P[n] PIC 
+761 P[G] Hình 4.9. Khởi tạo Wi-Fi AP+STA và xử lý sự kiện kết nối
+762 P[G] Nguồn: nhóm thực hiện
+763 P[n] 4.10. Cơ chế bảo vệ hệ thống
+764 P[n] Phần mềm có năm cơ chế bảo vệ chính, bổ sung cho các biện pháp phần cứ
+765 P[n] Bảng 4.7. Các cơ chế bảo vệ của phần mềm
+766 TBL rows=7
+767 P[GRn] Nguồn: nhóm thực hiện [T4.15: đối chiếu với code]theo mã nguồn
+768 P[R] Giới hạn thời gian chạy bơm. Đây là lớp bảo vệ cuối cùng trước việc ch
+769 P[G] Giới hạn số chu kỳ và tổng thời gian châm. Đây là lớp bảo vệ cuối cùng
+770 P[R] Không cho hai bơm hóa chất hoạt động đồng thời. Bơm đồng thời dung dịc
+771 P[G] Mỗi liều chỉ dùng một bơm hóa chất. Ở chế độ tự động, chương trình luô
+772 P[R] Xử lý cảm biến lỗi. Theo thiết kế, ngõ ra của bo chuyển đổi nằm trong 
+773 P[G] Xử lý cạn hóa chất và cảm biến lỗi. Cảm biến mức của các ngăn là cảm b
+774 P[R] Xử lý mất kết nối. Nếu người dùng bật bơm thủ công từ web rồi mất kết 
+775 P[G] Xử lý mất kết nối. Toàn bộ thuật toán tự động chạy trên ESP32-S3 nên v
+776 P[n] PIC 
+777 P[R] Hình 4.8. Lưu đồ kiểm tra điều kiện bảo vệ trước khi bật bơm
+778 P[R] Nguồn: nhóm thực hiện [T4.15: đối chiếu với code]
+779 P[n] PIC 
+780 P[G] Hình 4.10. Lưu đồ các điều kiện bảo vệ trong auto_ph_loop
+781 P[G] Nguồn: nhóm thực hiện
+782 P[G] 4.11. Tổ chức mã nguồn, giao diện cảm ứng TFT và lưu trữ NVS
+783 P[G] 4.11.1. Tổ chức mã nguồn
+784 P[G] Mã nguồn nằm trong thư mục src, viết bằng C (riêng bộ điều khiển tự độ
+785 P[G] Bảng 4.8. Các mô-đun của mã nguồn
+786 TBL rows=11
+787 P[G] Nguồn: nhóm thực hiện, theo mã nguồn
+788 P[G] 4.11.2. Giao diện cảm ứng TFT
+789 P[G] Màn hình TFT hiển thị 16 trang ảnh dựng sẵn lưu trong flash (Bảng 4.9)
+790 P[n] PIC 
+791 P[G] Hình 4.11. Lưu đồ đọc và xử lý thao tác cảm ứng
+792 P[G] Nguồn: nhóm thực hiện
+793 P[G] Sau khi khởi động, màn hình vào trang SETUP; khi sẵn sàng, chương trìn
+794 P[G] Bảng 4.9. Các trang của giao diện cảm ứng TFT
+795 TBL rows=8
+796 P[G] Nguồn: nhóm thực hiện, theo mã nguồn
+797 P[G] 4.11.3. Cảnh báo
+798 P[G] Hàm alert_active() kiểm tra sáu điều kiện ở Bảng 4.10 trên số liệu cảm
+799 P[G] Bảng 4.10. Các cảnh báo trên giao diện
+800 TBL rows=7
+801 P[G] Nguồn: nhóm thực hiện, theo mã nguồn
+802 P[G] 4.11.4. Lưu trữ cấu hình trong NVS
+803 P[G] Các thông tin cần giữ lại khi mất điện được lưu trong phân vùng nvs củ
+804 P[G] Bảng 4.11. Dữ liệu lưu trong NVS
+805 TBL rows=5
+806 P[G] Nguồn: nhóm thực hiện, theo mã nguồn
+807 P[GRn] 4.11.4.12. Kết luận chương 4
+808 P[R] Chương 4 đã trình bày phần mềm của hệ thống, được phát triển trên VS C
+809 P[G] Chương 4 đã trình bày phần mềm của hệ thống, được viết bằng C/C++ trên
+810 P[] 
+811 P[n] CHƯƠNG 5. THI CÔNG VÀ THỰC NGHIỆM
+812 P[n] Chương này trình bày quá trình thi công mô hình và các thực nghiệm đán
+813 P[n] 5.1. Quá trình lắp ráp phần cứng
+814 P[n] 5.1.1. Các bước lắp ráp
+815 P[n] Quá trình lắp ráp được thực hiện theo các bước ở Bảng 5.1. Mạch in đượ
+816 P[n] Bảng 5.1. Các bước thi công mô hình
+817 TBL rows=9
+818 P[n] Nguồn: nhóm thực hiện
+819 P[n] Hình ảnh các bước thi công được trình bày ở Hình 5.1.
+820 P[] 
+821 TBL rows=1
+822 P[n] Hình 5.1. Hình ảnh quá trình thi công: mạch in, hàn linh kiện, lắp khu
+823 P[n] Nguồn: nhóm thực hiện
+824 P[n] 5.1.2. Các sự cố trong quá trình thi công
+825 P[n] Các sự cố được xử lý theo cùng một trình tự: ghi nhận hiện tượng, khoa
+826 P[n] Bảng 5.2. Các sự cố trong quá trình thi công và cách xử lý
+827 TBL rows=5
+828 P[n] Nguồn: nhóm thực hiện
+829 P[n] Sự cố nguồn tổ ong. Trong một lần chạy thử tuần hoàn nước, sau khoảng 
+830 P[n] Mạch kích MOSFET kênh P không điều khiển được bơm. Sau khi lắp ráp và 
+831 P[n] Bơm nhu động hỏng khi vận chuyển. Trong lúc vận chuyển mô hình, một bơ
+832 P[n] Cảm biến pH báo 0 khi đo trong bể. Cảm biến pH đo được khi thử riêng, 
+833 P[n] Các lỗi khác: [T5.12: các lỗi khác đã gặp khi lắp ráp, lập trình và cá
+834 P[n] 5.2. Kiểm tra từng khối chức năng
+835 P[n] Mục đích. Xác nhận từng khối của mạch hoạt động đúng thiết kế trước kh
+836 P[n] Dụng cụ và cách làm. Dùng đồng hồ vạn năng đo điện áp tại các điểm đo 
+837 P[n] Bảng 5.3. Kết quả kiểm tra từng khối
+838 TBL rows=10
+839 P[n] Nguồn: nhóm thực hiện
+840 P[n] Nhận xét. [G5.51: nhận xét: các mức điện áp có đúng thiết kế không; đi
+841 P[n] 5.3. Thực nghiệm hiệu chuẩn cảm biến pH
+842 P[n] 5.3.1. Hiệu chuẩn bằng dung dịch chuẩn pH 4 và pH 7
+843 P[GRn] Mục đích. Xác định đường đặc tính của chuỗi đo pH theo (4.2)theo (4.4)
+844 P[n] Dụng cụ. Dung dịch chuẩn pH 4,01, 6,86 và 9,18 (gói pha sẵn), nước cất
+845 P[n] Cách làm. Thực hiện theo lưu đồ Hình 4.4: rửa và thấm khô đầu đo, nhún
+846 P[n] Bảng 5.4. Kết quả hiệu chuẩn hai điểm
+847 TBL rows=5
+848 P[n] Nguồn: nhóm thực hiện
+849 P[n] 5.3.2. Đánh giá sai số
+850 P[n] Mục đích. Đánh giá độ chính xác của phép đo sau hiệu chuẩn, so với chỉ
+851 P[n] Cách làm. Sau khi hiệu chuẩn, đo dung dịch chuẩn [T5.23: dung dịch dùn
+852 P[n] Bảng 5.5. Kết quả đo dung dịch chuẩn sau hiệu chuẩn
+853 TBL rows=3
+854 P[n] Nguồn: nhóm thực hiện
+855 P[n] Theo tổng hợp của nhóm, sai số đo sau hiệu chuẩn là 0,1 pH, bằng độ ch
+856 P[n] 5.3.3. Độ trôi và ảnh hưởng nhiệt độ
+857 P[n] Đo lại dung dịch chuẩn pH 6,86 ở đầu và cuối mỗi buổi thực nghiệm để đ
+858 P[n] 5.4. Thực nghiệm điều chỉnh pH
+859 P[n] 5.4.1. Khảo sát ban đầu đáp ứng pH của bể 10 L
+860 P[n] Trước khi chạy chế độ tự động, nhóm khảo sát đáp ứng pH của bể 10 L kh
+861 P[n] Bảng 5.6. Kết quả khảo sát ban đầu trên bể 10 L
+862 TBL rows=6
+863 P[n] Nguồn: nhóm thực hiện
+864 P[n] Nhận xét. Bảng cho thấy bốn điểm.
+865 P[n] Thêm 7 g dung dịch H3PO4 làm pH giảm 2,26 đơn vị, từ 8,33 xuống 6,07. 
+866 P[n] Sau khi đã có H3PO4, 7 g Na2CO3 chỉ nâng pH thêm 0,43, từ 6,07 lên 6,5
+867 P[n] 8 g K2CO3 nâng pH thêm 0,70, đưa nước về 7,20. Từ dữ liệu này không th
+868 P[n] Ở bước 1, 6 g Na2CO3 làm pH tăng 0,28, tức trung bình 0,047 pH/g, còn 
+869 P[n] Liều 6 – 8 g mỗi lần là quá lớn so với bể 10 L: chỉ một lần thêm H3PO4
+870 P[n] 5.4.2. Khảo sát NaHSO4 và Na2CO3 theo liều nhỏ
+871 P[GRn] Mục đích. Xây dựng đường cong thực nghiệm pH theo khối lượng hóa chất 
+872 P[n] Chuẩn bị. Mỗi lần khảo sát dùng 10 L nước cùng một nguồn; đo pH ban đầ
+873 P[n] Bảng 5.7. Thông số nước dùng cho khảo sát
+874 TBL rows=8
+875 P[n] Nguồn: nhóm thực hiện
+876 P[n] Khảo sát chất giảm pH. Thêm 0,5 g NaHSO4 vào bể, bật bơm tuần hoàn hoặ
+877 P[n] Bảng 5.8. Khảo sát pH theo khối lượng NaHSO4 tích lũy, bể 10 L
+878 TBL rows=9
+879 P[n] Nguồn: nhóm thực hiện
+880 P[n] Khảo sát chất tăng pH. Dùng Na2CO3 và một mẫu nước 10 L khác có pH ban
+881 P[n] Bảng 5.9. Khảo sát pH theo khối lượng Na2CO3 tích lũy, bể 10 L
+882 TBL rows=9
+883 P[n] Nguồn: nhóm thực hiện
+884 P[GRn] Nhận xét. [G5.65: từ hai bảng, nêu khối lượng hóa chất cần để đưa pH v
+885 P[n] 5.4.3. Điều chỉnh giảm pH từ môi trường pH cao
+886 P[GRn] Cách làm. Đổ 10 L nước cùng nguồn (pH ban đầu cao hơn vùng không châm)
+887 P[n] 5.4.4. Điều chỉnh tăng pH từ môi trường pH thấp
+888 P[n] Cách làm. Tạo môi trường pH thấp bằng cách đổ từ từ dung dịch giảm pH 
+889 P[n] 5.4.5. Kết quả
+890 P[n] Kết quả hai thí nghiệm được tổng hợp ở Bảng 5.10; diễn biến pH theo th
+891 P[n] Bảng 5.10. Kết quả điều chỉnh pH ở chế độ tự động
+892 TBL rows=7
+893 P[n] Nguồn: nhóm thực hiện
+894 P[] 
+895 TBL rows=1
+896 P[n] Hình 5.2. Diễn biến pH khi điều chỉnh giảm từ môi trường pH cao
+897 P[n] Nguồn: nhóm thực hiện
+898 P[] 
+899 TBL rows=1
+900 P[n] Hình 5.3. Diễn biến pH khi điều chỉnh tăng từ môi trường pH thấp
+901 P[n] Nguồn: nhóm thực hiện
+902 P[n] Nhận xét. [G5.54: nhận xét dáng điệu đáp ứng: số vòng điều chỉnh, có v
+903 P[n] 5.5. Thực nghiệm điều khiển bơm
+904 P[n] 5.5.1. Đo lưu lượng bơm nhu động
+905 P[n] Mục đích. Xác định lưu lượng Q của từng bơm nhu động để quy đổi thời g
+906 P[GRn] Cách làm. Dùng lệnh chạy bơm trong 60 giây ở chế độ thủ côngỞ chế độ t
+907 P[n] Bảng 5.11. Kết quả đo lưu lượng bơm nhu động trong 60 giây
+908 TBL rows=3
+909 P[n] Nguồn: nhóm thực hiện
+910 P[GRn] Độ lệch giữa các lần đo của cùng một bơm là [G5.20: ___ %]; giá trị Q 
+911 P[n] 5.5.2. Độ chính xác của thời gian bơm
+912 P[GRn] Cho bơm chạy lần lượtBật bơm thủ công (bấm giờ) lần lượt 5 s, 10 s và 
+913 P[n] Bảng 5.12. So sánh thể tích theo thời gian bơm
+914 TBL rows=4
+915 P[n] Nguồn: nhóm thực hiện
+916 P[GRn] 5.5.3. Thử lệnh thủ công và khóa liên động và kiểm tra khóa liên động
+917 P[Gn] Thử bật, tắt từng bơm từ giao diện web và màn hình; thử bật bơm tăng p
+918 P[n] 5.6. Thực nghiệm chế độ tự động và vận hành thực tế
+919 P[n] 5.6.1. Quy trình vận hành thực tế
+920 P[n] Một lần vận hành hoàn chỉnh của hệ thống (một mẻ) gồm các bước ở Bảng 
+921 P[n] Bảng 5.13. Quy trình vận hành một mẻ
+922 TBL rows=10
+923 P[n] Nguồn: nhóm thực hiện
+924 P[n] Hình ảnh các bước vận hành được trình bày ở Hình 5.4.
+925 P[] 
+926 TBL rows=1
+927 P[n] Hình 5.4. Các bước vận hành thực tế của hệ thống
+928 P[n] Nguồn: nhóm thực hiện
+929 P[n] 5.6.2. Nhật ký một lần chạy
+930 P[n] Nhật ký một mẻ điều chỉnh được trích từ dữ liệu hệ thống ghi lại (Bảng
+931 P[n] Bảng 5.14. Trích nhật ký một mẻ điều chỉnh pH
+932 TBL rows=7
+933 P[n] Nguồn: nhóm thực hiện
+934 P[n] 5.6.3. Độ lặp lại qua nhiều mẻ
+935 P[n] Lặp lại thí nghiệm giảm pH năm mẻ liên tiếp, mỗi mẻ thay nước thử mới,
+936 P[n] Bảng 5.15. Kết quả năm mẻ điều chỉnh liên tiếp
+937 TBL rows=6
+938 P[n] Nguồn: nhóm thực hiện
+939 P[n] 5.6.4. Thử các cơ chế bảo vệ
+940 P[n] Mỗi cơ chế bảo vệ ở Bảng 4.7 được thử bằng cách tạo ra đúng tình huống
+941 P[n] Bảng 5.16. Kết quả thử các cơ chế bảo vệ
+942 TBL rows=9
+943 P[n] Nguồn: nhóm thực hiện
+944 P[n] 5.7. Thực nghiệm kết nối Wi-Fi
+945 P[n] Mục đích. Kiểm tra điện thoại kết nối được vào mạng Wi-Fi do ESP32-S3 
+946 P[n] Cách làm và kết quả. Thực hiện lần lượt các kịch bản ở Bảng 5.17; thời
+947 P[n] Bảng 5.17. Kết quả thử kết nối Wi-Fi
+948 TBL rows=6
+949 P[n] Nguồn: nhóm thực hiện
+950 P[n] Nhận xét. [G5.56: nhận xét: kết nối có ổn định không, khoảng cách dùng
+951 P[n] 5.8. Thực nghiệm giao diện Web
+952 P[n] Mục đích. Kiểm tra năm chức năng của giao diện web (Bảng 3.10) trên má
+953 P[n] Cách làm. Mở giao diện web trên [T5.14: tên thiết bị và trình duyệt đã
+954 P[n] Bảng 5.18. Kết quả thử giao diện web
+955 TBL rows=7
+956 P[n] Nguồn: nhóm thực hiện
+957 P[n] 5.9. Đánh giá kết quả
+958 P[n] Bảng 5.19 tổng hợp kết quả so với các chỉ tiêu kỹ thuật đã đặt ra ở Bả
+959 P[n] Bảng 5.19. Đánh giá kết quả so với chỉ tiêu kỹ thuật
+960 TBL rows=9
+961 P[n] Nguồn: nhóm thực hiện
+962 P[n] Độ chính xác đo. Sau hiệu chuẩn hai điểm pH 4,01 và 9,18, sai số đo là
+963 P[GRn] Thời gian đáp ứng. Thời gian điều chỉnh của hệ thống bị chi phối bởi b
+964 P[n] Độ ổn định. [G5.33: viết từ kết quả năm mẻ ở mục 5.6.3 và độ trôi ở mụ
+965 P[n] Khả năng tự động điều chỉnh. [G5.54: hệ thống có tự đưa pH về giá trị 
+966 P[n] Các hạn chế của mô hình. Từ quá trình thực nghiệm, nhóm nhận thấy các 
+967 P[n] Đầu đo pH vẫn cần người vận hành bảo dưỡng: hiệu chuẩn lại định kỳ, hã
+968 P[n] Mô hình có thể tích nhỏ và chạy theo mẻ, chưa thử trên bể bơi thật có 
+969 P[n] Hệ thống chỉ đo và điều chỉnh pH; không đo clo, nên chưa xét được tươn
+970 P[n] Hệ thống chưa dự đoán được lượng hóa chất cần châm: quan hệ giữa khối 
+971 P[n] Khối đo pH chưa được cách ly điện; thiết bị khác cùng tiếp xúc với nướ
+972 P[n] Chương trình chưa bù nhiệt cho phép đo pH dù mô hình đã lắp DS18B20 (m
+973 P[n] Điện thoại chỉ điều khiển được hệ thống khi ở trong vùng phủ sóng Wi-F
+974 P[n] [G5.59: bổ sung các hạn chế phát hiện khi thực nghiệm].
+975 P[n] 5.10. Kết luận chương 5
+976 P[n] Chương 5 đã trình bày quá trình thi công mô hình và các thực nghiệm đá
+977 P[] 
+978 P[n] KẾT LUẬN VÀ KIẾN NGHỊ
+979 P[n] 1. Kết quả đạt được
+980 P[n] Đề tài "Thiết kế hệ thống giám sát và ổn định độ pH tự động cho bể bơi
+981 P[n] Về cơ sở lý thuyết, nhóm đã tổng hợp các khuyến nghị về pH nước bể bơi
+982 P[n] Về phần cứng, nhóm đã thiết kế sơ đồ nguyên lý và mạch in hai lớp trên
+983 P[GRn] Về phần mềm, chương trình trên ESP32-S3 thực hiện đọc pH trong cửa sổ 
+984 P[n] Về kết quả thực nghiệm: [G6.01: tóm tắt bằng số liệu thật: sai số đo p
+985 P[n] 2. Những hạn chế
+986 P[n] Hạn chế lớn nhất của hệ thống là đầu đo pH vẫn cần người vận hành bảo 
+987 P[n] Mô hình cũng có thể tích nhỏ, chạy theo mẻ và chưa được thử trên bể bơ
+988 P[n] 3. Hướng phát triển
+989 P[n] Giám sát tình trạng đầu đo. Sau mỗi lần hiệu chuẩn, chương trình lưu đ
+990 P[n] Lưu dữ liệu lịch sử. Lưu pH, thời điểm đo và lượng hóa chất đã bơm của
+991 P[n] Nâng cấp thuật toán điều khiển. Dùng đường cong thực nghiệm và dữ liệu
+992 P[n] Hoàn thiện phần cứng. Ở phiên bản mạch tiếp theo, toàn bộ thư viện lin
+993 P[n] Ngoài bốn hướng trên, chương trình nên bổ sung bù nhiệt cho phép đo pH
+994 P[n] 4. Kiến nghị
+995 P[n] Nhóm kiến nghị đề tài được tiếp tục phát triển theo hướng tự động hóa 
+996 P[] 
+997 P[n] TÀI LIỆU THAM KHẢO
+998 P[n] [1]World Health Organization, Guidelines for Safe Recreational Water E
+999 P[n] [2]Vũ Hoài Nam và Tô Thị Hiền, "Khảo sát chất lượng nước tại các hồ bơ
+1000 P[n] [3]M. K. Ali Hassan et al., "IoT based water quality monitoring system
+1001 P[n] [4]G. Simões, C. Dionísio, A. Glória, P. Sebastião, and N. Souto, "Sma
+1002 P[n] [5]Yokogawa Corporation of America, "Batch neutralization," Applicatio
+1003 P[n] [6]Emerson, "Application note: pH measurement in industrial waste neut
+1004 P[n] [7]Centers for Disease Control and Prevention, "Home pool and hot tub 
+1005 P[n] [8]J. A. Wojtowicz, "Swimming pool and spa water chemical adjustments,
+1006 P[n] [9]Espressif Systems, ESP32-S3 Series Datasheet. [Online]. Available: 
+1007 P[n] [10]DFRobot, "Gravity: Analog pH Sensor V2 (PRO), SKU: SEN0169-V2," DF
+1008 P[n] [11]Mettler-Toledo, A Guide to pH Measurement – The Theory and Practic
+1009 P[n] [12]R. P. Buck et al., "Measurement of pH. Definition, standards, and 
+1010 P[n] [13]PlatformIO, "What is PlatformIO?," PlatformIO Documentation. [Onli
+1011 P[n] [14]Bộ Văn hóa, Thể thao và Du lịch, "Thông tư số 03/2018/TT-BVHTTDL q
+1012 P[n] [15]Bộ Văn hóa, Thể thao và Du lịch, "Thông tư số 14/2014/TT-BVHTTDL s
+1013 P[n] [16]Bộ Văn hóa, Thể thao và Du lịch, "Thông tư số 02/2011/TT-BVHTTDL q
+1014 P[n] [17]P. Flowers, K. Theopold, R. Langley, W. R. Robinson et al., Chemis
+1015 P[n] [18]J. A. Wojtowicz, "The carbonate system in swimming pool water," Jo
+1016 P[n] [19]L. N. Plummer and E. Busenberg, "The solubilities of calcite, arag
+1017 P[n] [20]P. Flowers, K. Theopold, R. Langley, W. R. Robinson et al., Chemis
+1018 P[n] [21]A. White, "Intro to neutralization process control," Control.com T
+1019 P[n] [22]"On/off control," Control.com Textbook – Closed-loop Control. [Onl
+1020 P[n] [23]M. A. Henson and D. E. Seborg, "Adaptive nonlinear control of a pH
+1021 P[n] [24]International Telecommunication Union, "Overview of the Internet o
+1022 P[n] [25]Espressif Systems, ESP32-S3-WROOM-1 & ESP32-S3-WROOM-1U Datasheet,
+1023 P[n] [26]Espressif Systems, "Analog to Digital Converter (ADC) – ESP32-S3,"
+1024 P[n] [27]P. Dhaker, "Introduction to SPI interface," Analog Dialogue, vol. 
+1025 P[n] [28]NXP Semiconductors, I²C-bus Specification and User Manual, UM10204
+1026 P[n] [29]Analog Devices (Maxim Integrated), DS18B20 Programmable Resolution
+1027 P[n] [30]WCH, USB to Serial Port Chip CH340 Datasheet, Ver. 3D. [Online]. A
+1028 P[n] [31]Espressif Systems, "Wi-Fi Driver," ESP-IDF Programming Guide v5.5.
+1029 P[n] [32]R. Fielding, M. Nottingham, and J. Reschke, Eds., "HTTP Semantics,
+1030 P[n] [33]C. Sosa, "Reducing effects of external RC filter circuit on gain a
+1031 P[n] [34]Texas Instruments, TPS543x 3A, Wide Input Range, Step-Down Convert
+1032 P[n] [35]B. Hauke, "Basic calculation of a buck converter's power stage," T
+1033 P[n] [36]Advanced Monolithic Systems, AMS1117 1A Low Dropout Voltage Regula
+1034 P[n] [37]Watson-Marlow Fluid Technology Solutions, "Peristaltic pumps – how
+1035 P[n] [38]J. Wallace, "Avoid common mistakes when selecting and designing wi
+1036 P[n] [39]Texas Instruments, "Using the half-bridge DRV89xx-Q1 as high-side 
+1037 P[n] [40]STMicroelectronics, "AN319 – Relay drive protection," Application 
+1038 P[n] [41]ILI Technology Corp., ILI9341 a-Si TFT LCD Single Chip Driver 240R
+1039 P[] 
+1040 P[n] PHỤ LỤC
+1041 P[n] Phụ lục A. Sơ đồ nguyên lý toàn mạch
+1042 P[n] Sơ đồ nguyên lý toàn mạch bản thiết kế ngày 24/10/2026 được trình bày 
+1043 P[n] PIC 
+1044 P[n] Hình A.1. Sơ đồ nguyên lý toàn mạch (bản 24/10/2026, xoay ngang để dễ 
+1045 P[n] Nguồn: nhóm thực hiện
+1046 P[n] Phụ lục B. Mạch in
+1047 P[] 
+1048 TBL rows=1
+1049 P[n] Hình B.1. Mạch in lớp trên
+1050 P[n] Nguồn: nhóm thực hiện
+1051 P[] 
+1052 TBL rows=1
+1053 P[n] Hình B.2. Mạch in lớp dưới và hình 3D
+1054 P[n] Nguồn: nhóm thực hiện
+1055 P[n] Phụ lục C. Danh sách linh kiện và thiết bị
+1056 P[n] Danh sách dưới đây lấy theo bảng tổng hợp linh kiện của nhóm; cột thôn
+1057 P[n] Bảng C.1. Danh sách linh kiện và thiết bị chính
+1058 TBL rows=24
+1059 P[n] Nguồn: bảng tổng hợp linh kiện của nhóm
+1060 P[n] Phụ lục D. Trích đoạn mã nguồn
+1061 TBL rows=1
+1062 P[n] Phụ lục E. Số liệu thô và nhật ký vận hành
+1063 TBL rows=1
+1064 P[n] Phụ lục F. Hình ảnh quá trình thực hiện
+1065 P[] 
+1066 TBL rows=1
+1067 P[n] Hình F.1. Hình ảnh quá trình thực hiện đề tài
+1068 P[n] Nguồn: nhóm thực hiện
+1069 P[n] Phụ lục G. Hướng dẫn vận hành nhanh và bảo quản đầu đo
+1070 P[n] Trước khi vận hành: kiểm tra hai ngăn dung dịch còn đủ; kiểm tra ống k
+1071 P[n] Vận hành một mẻ: thực hiện theo chín bước ở Bảng 5.13. Chỉ bật chế độ 
+1072 P[n] Bảo quản đầu đo: khi ngừng dùng mô hình nhiều ngày, tháo đầu đo, tráng
+1073 P[n] Hiệu chuẩn: hiệu chuẩn lại sau mỗi lần vệ sinh đầu đo hoặc sau thời gi
+1074 P[n] An toàn hóa chất: đeo kính và găng tay chống hóa chất khi pha và nạp d
+1075 P[n] Khi có sự cố: nhấn nút dừng khẩn cấp; kiểm tra cảnh báo trên màn hình;
+1076 sectPr

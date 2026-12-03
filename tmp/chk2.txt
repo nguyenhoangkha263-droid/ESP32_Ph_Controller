@@ -1,0 +1,445 @@
+481
+<w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+  <w:pPr>
+    <w:pStyle w:val="CapTable"/>
+    <w:keepNext/>
+  </w:pPr>
+  <w:bookmarkStart w:id="123" w:name="_Toc247049699"/>
+  <w:r>
+    <w:rPr>
+      <w:b/>
+      <w:bCs/>
+    </w:rPr>
+    <w:t xml:space="preserve">B&#7843;ng 4.1. </w:t>
+  </w:r>
+  <w:r>
+    <w:t>C&#244;ng c&#7909; v&#224; th&#432; vi&#7879;n ph&#7847;n m&#7873;m</w:t>
+  </w:r>
+  <w:bookmarkEnd w:id="123"/>
+</w:p>
+
+-----
+482
+<w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+  <w:pPr>
+    <w:spacing w:before="0" w:after="120" w:line="240" w:lineRule="auto"/>
+    <w:jc w:val="center"/>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:i/>
+      <w:iCs/>
+      <w:sz w:val="22"/>
+      <w:szCs w:val="22"/>
+    </w:rPr>
+    <w:t>Ngu&#7891;n: nh&#243;m th&#7921;c hi&#7879;n, theo t&#7879;p platformio.ini c&#7911;a d&#7921; &#225;n</w:t>
+  </w:r>
+</w:p>
+
+-----
+487
+<w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+  <w:pPr>
+    <w:pStyle w:val="CapFig"/>
+  </w:pPr>
+  <w:bookmarkStart w:id="125" w:name="_Toc247049747"/>
+  <w:r>
+    <w:rPr>
+      <w:b/>
+      <w:bCs/>
+    </w:rPr>
+    <w:t xml:space="preserve">H&#236;nh 4.2. </w:t>
+  </w:r>
+  <w:r>
+    <w:t>L&#432;u &#273;&#7891; ch&#432;&#417;ng tr&#236;nh t&#7893;ng th&#7875;</w:t>
+  </w:r>
+  <w:bookmarkEnd w:id="125"/>
+</w:p>
+
+-----
+498
+<w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+  <w:pPr>
+    <w:keepNext/>
+    <w:keepLines/>
+    <w:shd w:val="clear" w:color="auto" w:fill="F2F2F2"/>
+    <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+    <w:ind w:left="284"/>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:rFonts w:ascii="Courier New" w:eastAsia="Courier New" w:hAnsi="Courier New" w:cs="Courier New"/>
+      <w:sz w:val="19"/>
+      <w:szCs w:val="19"/>
+    </w:rPr>
+    <w:t>ham doc_pH():</w:t>
+  </w:r>
+</w:p>
+
+-----
+508
+<w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+  <w:pPr>
+    <w:pStyle w:val="Heading3"/>
+  </w:pPr>
+  <w:bookmarkStart w:id="130" w:name="_Toc247049623"/>
+  <w:r>
+    <w:t>4.4.1. L&#7885;c</w:t>
+  </w:r>
+  <w:r>
+    <w:t xml:space="preserve"> b&#7857;ng gi&#225; tr&#7883; trung b&#236;nh</w:t>
+  </w:r>
+  <w:bookmarkEnd w:id="130"/>
+</w:p>
+
+-----
+510
+<w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+  <w:pPr>
+    <w:keepLines/>
+    <w:tabs>
+      <w:tab w:val="center" w:pos="4536"/>
+      <w:tab w:val="right" w:pos="9072"/>
+    </w:tabs>
+    <w:spacing w:before="80" w:after="80"/>
+  </w:pPr>
+  <w:r>
+    <w:tab/>
+  </w:r>
+  <m:oMath>
+    <m:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+      </w:rPr>
+      <m:t>V&#772;</m:t>
+    </m:r>
+    <m:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+      </w:rPr>
+      <m:t>=</m:t>
+    </m:r>
+    <m:f>
+      <m:fPr>
+        <m:ctrlPr>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+          </w:rPr>
+        </m:ctrlPr>
+      </m:fPr>
+      <m:num>
+        <m:r>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+          </w:rPr>
+          <m:t>1</m:t>
+        </m:r>
+      </m:num>
+      <m:den>
+        <m:r>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+          </w:rPr>
+          <m:t>N</m:t>
+        </m:r>
+      </m:den>
+    </m:f>
+    <m:sSubSup>
+      <m:sSubSupPr>
+        <m:ctrlPr>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+          </w:rPr>
+        </m:ctrlPr>
+      </m:sSubSupPr>
+      <m:e>
+        <m:r>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+          </w:rPr>
+          <m:t>&#8721;</m:t>
+        </m:r>
+      </m:e>
+      <m:sub>
+        <m:r>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+          </w:rPr>
+          <m:t>i</m:t>
+        </m:r>
+        <m:r>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+          </w:rPr>
+          <m:t>=1</m:t>
+        </m:r>
+      </m:sub>
+      <m:sup>
+        <m:r>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+          </w:rPr>
+          <m:t>N</m:t>
+        </m:r>
+      </m:sup>
+    </m:sSubSup>
+    <m:sSub>
+      <m:sSubPr>
+        <m:ctrlPr>
+          <w:rPr>
+            <w:rFonts w:ascii="Cambria Math" w:hAn
+-----
+525
+<w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+  <w:pPr>
+    <w:ind w:firstLine="567"/>
+    <w:jc w:val="both"/>
+  </w:pPr>
+  <w:r>
+    <w:t>B&#417;m &#273;&#432;&#7907;c &#273;i&#7873;u kh</w:t>
+  </w:r>
+  <w:r>
+    <w:t>i&#7875;n theo th&#7901;i gian: m&#7895;i l&#7847;n ch&#226;m, ch&#432;&#417;ng tr&#236;nh b&#7853;t b&#417;m trong m&#7897;t xung d&#224;i t gi&#226;y r&#7891;i t&#7855;t; th&#7875; t&#237;ch dung d&#7883;ch v&#224; kh&#7889;i l&#432;&#7907;ng h&#243;a ch&#7845;t &#273;&#432;a v&#224;o &#273;&#432;&#7907;c t&#237;nh theo (3.6). Nh&#432; &#273;&#227; ph&#226;n t&#237;ch &#7903; m&#7909;c 2.4.5, ch&#432;&#417;ng tr&#236;nh kh&#244;ng t&#237;nh tr&#432;&#7899;c l&#432;&#7907;ng h&#243;a ch&#7845;t c&#7847;n ch&#226;m t&#7915; sai l&#7879;c</w:t>
+  </w:r>
+  <w:r>
+    <w:t>h pH, m&#224; d&#249;ng c&#225;c xung c&#243; &#273;&#7897; d&#224;i c&#7889; &#273;&#7883;nh trong code. Khi pH &#273;&#227; g&#7847;n gi&#225; tr&#7883; &#273;&#7863;t, ch&#432;&#417;ng tr&#236;nh d&#249;ng xung ng&#7855;n h&#417;n &#273;&#7875; gi&#7843;m li&#7873;u m&#7895;i l&#7847;n v&#224; tr&#225;nh v&#432;&#7907;t qu&#225; gi&#225; tr&#7883; &#273;&#7863;t. &#272;&#7897; d&#224;i xung b&#7883; ch&#7863;n d&#432;&#7899;i b&#7903;i t</w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:vertAlign w:val="subscript"/>
+    </w:rPr>
+    <w:t>min</w:t>
+  </w:r>
+  <w:r>
+    <w:t xml:space="preserve"> &#273;&#7875; b&#417;m k&#7883;p kh&#7903;i &#273;&#7897;ng v&#224; ch&#7863;n tr&#234;n b&#7903;i t</w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:vertAlign w:val="subscript"/>
+    </w:rPr>
+    <w:t>max</w:t>
+  </w:r>
+  <w:r>
+    <w:t xml:space="preserve"> &#273;&#7875; m&#7897;t l&#7847;n b&#417;m </w:t>
+  </w:r>
+  <w:r>
+    <w:t xml:space="preserve">kh&#244;ng th&#7875; &#273;&#432;a v&#224;o qu&#225; nhi&#7873;u h&#243;a ch&#7845;t. C&#225;c gi&#225; tr&#7883; n&#224;y &#273;&#432;&#7907;c ghi &#7903; B&#7843;ng 4.4 </w:t>
+  </w:r>
+  <w:r>
+    <w:rPr>
+      <w:highlight w:val="cyan"/>
+    </w:rPr>
+    <w:t>[T4.03: c&#225;ch code ch&#7885;n &#273;&#7897; d&#224;i xung b&#417;m]</w:t>
+  </w:r>
+  <w:r>
+    <w:t>.</w:t>
+  </w:r>
+</w:p>
+
+-----
+486
+<w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+  <w:pPr>
+    <w:keepNext/>
+    <w:spacing w:before="120" w:line="240" w:lineRule="auto"/>
+    <w:jc w:val="center"/>
+  </w:pPr>
+  <w:r>
+    <w:rPr>
+      <w:noProof/>
+    </w:rPr>
+    <w:lastRenderedPageBreak/>
+    <w:drawing>
+      <wp:inline distT="0" distB="0" distL="0" distR="0">
+        <wp:extent cx="3962400" cy="4286250"/>
+        <wp:effectExtent l="0" t="0" r="0" b="0"/>
+        <wp:docPr id="17" name="Picture 17"/>
+        <wp:cNvGraphicFramePr>
+          <a:graphicFrameLocks noChangeAspect="1"/>
+        </wp:cNvGraphicFramePr>
+        <a:graphic>
+          <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+            <pic:pic>
+              <pic:nvPicPr>
+                <pic:cNvPr id="0" name=""/>
+                <pic:cNvPicPr>
+                  <a:picLocks noChangeAspect="1" noChangeArrowheads="1"/>
+                </pic:cNvPicPr>
+              </pic:nvPicPr>
+              <pic:blipFill>
+                <a:blip r:embed="rId42"/>
+                <a:srcRect/>
+                <a:stretch>
+                  <a:fillRect/>
+                </a:stretch>
+              </pic:blipFill>
+              <pic:spPr bwMode="auto">
+                <a:xfrm>
+                  <a:off x="0" y="0"/>
+                  <a:ext cx="3962400" cy="4286250"/>
+                </a:xfrm>
+                <a:prstGeom prst="rect">
+                  <a:avLst/>
+                </a:prstGeom>
+              </pic:spPr>
+            </pic:pic>
+          </a:graphicData>
+        </a:graphic>
+      </wp:inline>
+    </w:drawing>
+  </w:r>
+</w:p>
+
+-----
+TABLE T37
+<w:tbl>
+  <w:tblPr>
+    <w:tblW w:w="9072" w:type="dxa"/>
+    <w:jc w:val="center"/>
+    <w:tblBorders>
+      <w:top w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+      <w:left w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+      <w:bottom w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+      <w:right w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+      <w:insideH w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+      <w:insideV w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+    </w:tblBorders>
+    <w:tblLayout w:type="fixed"/>
+    <w:tblCellMar>
+      <w:left w:w="10" w:type="dxa"/>
+      <w:right w:w="10" w:type="dxa"/>
+    </w:tblCellMar>
+    <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+  </w:tblPr>
+  <w:tblGrid>
+    <w:gridCol w:w="3084"/>
+    <w:gridCol w:w="3629"/>
+    <w:gridCol w:w="2359"/>
+  </w:tblGrid>
+  <w:tr w:rsidR="005D43C9">
+    <w:tblPrEx>
+      <w:tblCellMar>
+        <w:top w:w="0" w:type="dxa"/>
+        <w:bottom w:w="0" w:type="dxa"/>
+      </w:tblCellMar>
+    </w:tblPrEx>
+    <w:trPr>
+      <w:cantSplit/>
+      <w:tblHeader/>
+      <w:jc w:val="center"/>
+    </w:trPr>
+    <w:tc>
+      <w:tcPr>
+        <w:tcW w:w="3084" w:type="dxa"/>
+        <w:shd w:val="clear" w:color="auto" w:fill="D9D9D9"/>
+        <w:tcMar>
+          <w:top w:w="40" w:type="dxa"/>
+          <w:left w:w="80" w:type="dxa"/>
+          <w:bottom w:w="40" w:type="dxa"/>
+          <w:right w:w="80" w:type="dxa"/>
+        </w:tcMar>
+        <w:vAlign w:val="center"/>
+      </w:tcPr>
+      <w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+        <w:pPr>
+          <w:spacing w:before="30" w:after="30" w:line="252" w:lineRule="auto"/>
+          <w:jc w:val="center"/>
+        </w:pPr>
+        <w:r>
+          <w:rPr>
+            <w:b/>
+            <w:bCs/>
+            <w:sz w:val="24"/>
+            <w:szCs w:val="24"/>
+          </w:rPr>
+          <w:t>L&#7879;nh</w:t>
+        </w:r>
+      </w:p>
+    </w:tc>
+    <w:tc>
+      <w:tcPr>
+        <w:tcW w:w="3628" w:type="dxa"/>
+        <w:shd w:val="clear" w:color="auto" w:fill="D9D9D9"/>
+        <w:tcMar>
+          <w:top w:w="40" w:type="dxa"/>
+          <w:left w:w="80" w:type="dxa"/>
+          <w:bottom w:w="40" w:type="dxa"/>
+          <w:right w:w="80" w:type="dxa"/>
+        </w:tcMar>
+        <w:vAlign w:val="center"/>
+      </w:tcPr>
+      <w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+        <w:pPr>
+          <w:spacing w:before="30" w:after="30" w:line="252" w:lineRule="auto"/>
+          <w:jc w:val="center"/>
+        </w:pPr>
+        <w:r>
+          <w:rPr>
+            <w:b/>
+            <w:bCs/>
+            <w:sz w:val="24"/>
+            <w:szCs w:val="24"/>
+          </w:rPr>
+          <w:t>T&#225;c d&#7909;ng</w:t>
+        </w:r>
+      </w:p>
+    </w:tc>
+    <w:tc>
+      <w:tcPr>
+        <w:tcW w:w="2358" w:type="dxa"/>
+        <w:shd w:val="clear" w:color="auto" w:fill="D9D9D9"/>
+        <w:tcMar>
+          <w:top w:w="40" w:type="dxa"/>
+          <w:left w:w="80" w:type="dxa"/>
+          <w:bottom w:w="40" w:type="dxa"/>
+          <w:right w:w="80" w:type="dxa"/>
+        </w:tcMar>
+        <w:vAlign w:val="center"/>
+      </w:tcPr>
+      <w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+        <w:pPr>
+          <w:spacing w:before="30" w:after="30" w:line="252" w:lineRule="auto"/>
+          <w:jc w:val="center"/>
+        </w:pPr>
+        <w:r>
+          <w:rPr>
+            <w:b/>
+            <w:bCs/>
+            <w:sz w:val="24"/>
+            <w:szCs w:val="24"/>
+          </w:rPr>
+          <w:t>D&#249;ng khi</w:t>
+        </w:r>
+      </w:p>
+    </w:tc>
+  </w:tr>
+  <w:tr w:rsidR="005D43C9">
+    <w:tblPrEx>
+      <w:tblCellMar>
+        <w:top w:w="0" w:type="dxa"/>
+        <w:bottom w:w="0" w:type="dxa"/>
+      </w:tblCellMar>
+    </w:tblPrEx>
+    <w:trPr>
+      <w:cantSplit/>
+      <w:jc w:val="center"/>
+    </w:trPr>
+    <w:tc>
+      <w:tcPr>
+        <w:tcW w:w="3084" w:type="dxa"/>
+        <w:tcMar>
+          <w:top w:w="40" w:type="dxa"/>
+          <w:left w:w="80" w:type="dxa"/>
+          <w:bottom w:w="40" w:type="dxa"/>
+          <w:right w:w="80" w:type="dxa"/>
+        </w:tcMar>
+        <w:vAlign w:val="center"/>
+      </w:tcPr>
+      <w:p w:rsidR="005D43C9" w:rsidRDefault="00843D9F">
+        <w:pPr>
+          <w:spacing w:before="30" w:after="30" w:line="252" w:lineRule="auto"/>
+        </w:pPr>
+        <w:r>
+          <w:rPr>
+           
+-----

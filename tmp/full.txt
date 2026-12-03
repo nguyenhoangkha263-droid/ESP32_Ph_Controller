@@ -1,0 +1,170 @@
+[67] Độ pH quyết định hiệu quả khử trùng của nước bể bơi nhưng trôi dần theo thời gian, nên cần được đo và điều chỉnh thường xuyên. Đồ án thiết kế và thi công một hệ thống giám sát và ổn định độ pH tự động cho mô hình bể bơi, sử dụng vi điều khiển ESP32-S3.
+
+[68] Hệ thống đo pH bằng điện cực thủy tinh qua bộ chuyển đổi DFRobot Gravity Analog V2 và ADC 12 bit của ESP32-S3; tín hiệu được lọc bằng mạch RC, đọc trong cửa sổ 60 giây có lấy trung bình và hiệu chuẩn hai điểm bằng dung dịch chuẩn pH 4,01 và 9,18. Khảo sát với Na2CO3, K2CO3 và H3PO4 trên bể 10 L cho thấy hệ đệm của nước làm quan hệ giữa lượng hóa chất và pH không tuyến tính, nên hệ thống không tính trước liều mà châm từng liều nhỏ bằng bơm nhu động theo xung thời gian. Ở chế độ tự động, hệ thống lặp chu trình đo, châm, tuần hoàn, chờ và đo lại cho tới khi pH vào vùng quanh giá trị đặt 7,4. Phần cứng gồm mạch in hai lớp tự thiết kế với nguồn 12 V – 5 V – 3,3 V, ba kênh bơm dùng MOSFET kênh P, mô hình bốn bể và hộp điều khiển có màn hình cảm ứng. ESP32-S3 tự phát mạng Wi-Fi riêng; người dùng kết nối điện thoại vào mạng này để giám sát và điều khiển hệ thống qua giao diện web, không cần router hay Internet.
+
+[69] Kết quả thực nghiệm: sai số đo pH sau hiệu chuẩn 0,1 pH; thời gian đưa pH vào vùng 7,2 – 7,6 khoảng 2 phút, vọt lố 0,05 – 0,1 pH. Hạn chế chính là đầu đo vẫn cần hiệu chuẩn định kỳ và thay mới khi hết tuổi thọ; hướng phát triển là giám sát tình trạng đầu đo, lưu dữ liệu lịch sử và nâng cấp thuật toán điều khiển.
+
+[73] The pH of swimming pool water determines how well chlorine disinfects, yet it drifts over time and must be measured and corrected regularly. This project designs and builds an automatic pH monitoring and stabilization system for a model swimming pool based on the ESP32-S3 microcontroller.
+
+[74] The pH is measured with a glass electrode through a DFRobot Gravity Analog V2 signal board and the 12-bit ADC of the ESP32-S3; the signal passes an RC filter, is averaged over a 60-second window and is converted with a two-point calibration at pH 4.01 and 9.18. Tests with Na₂CO₃, K₂CO₃ and H₃PO₄ in a 10 L tank showed that the buffering of the water makes the pH response to a chemical dose non-linear, so the system does not compute the dose in advance; instead it adds small timed doses with peristaltic pumps. In automatic mode the system repeats a measure, dose, circulate, wait and re-measure cycle until the pH lies within a band around the 7.4 setpoint. The hardware includes a custom two-layer printed circuit board with 12 V, 5 V and 3.3 V rails, three P-channel MOSFET pump channels, a four-tank model and a control box with a touch display. The ESP32-S3 runs as a Wi-Fi access point, and the user connects a phone directly to it to monitor and control the system through a web page, without a router or Internet access.
+
+[75] Experimental results: the pH error after calibration was 0.1 pH; the pH reached the 7.2 – 7.6 band in about 2 minutes with an overshoot of 0.05 – 0.1 pH. The main limitation is that the electrode still needs periodic calibration and replacement at the end of its service life; future work includes monitoring the electrode condition, logging historical data and improving the control algorithm.
+
+[88] Mục đích nghiên cứu. Thiết kế và thi công một mô hình gồm mạch điều khiển dùng vi điều khiển ESP32-S3, cảm biến pH và hai bơm định lượng, có khả năng đo pH của nước trong bể, tự động đưa pH về giá trị đặt bằng cách bơm dung dịch tăng hoặc giảm pH theo thời gian, và cho phép giám sát, điều khiển qua giao diện web. Các mục tiêu cụ thể và chỉ tiêu kỹ thuật được trình bày ở mục 1.3.
+
+[99] và phương pháp điều chỉnh pH kèm các phản ứng hóa học của chúng, nguyên lý điều khiển tự động, tổng quan IoT, ESP32-S3, Wi-Fi và web server.
+
+[101] Chương 4 trình bày phần mềm: môi trường lập trình, lưu đồ tổng thể, chương trình đọc cảm biến, lọc và hiệu chuẩn, thuật toán điều khiển bơm, chế độ tự động, chế độ thủ công, web server, quản lý Wi-Fi và các cơ chế bảo vệ.
+
+[195] Bù nhiệt độ là dùng cảm biến nhiệt đo nhiệt độ mẫu rồi hiệu chỉnh độ dốc theo (2.9). Cần lưu ý bù nhiệt chỉ sửa ảnh hưởng của nhiệt độ lên điện cực; nó không sửa được sự thay đổi pH thật của mẫu theo nhiệt độ do bản chất hóa học của dung dịch [11, tr. 51]. Mô hình của đề tài có lắp cảm biến nhiệt độ DS18B20 để đo và hiển thị nhiệt độ nước, nhưng chương trình hiện chưa bù nhiệt cho phép đo pH (mục 4.4.2)..
+
+[256] Trong đề tài, theo kết luận ở mục 2.4.5, hệ thống không tính trước lượng hóa chất mà lặp lại chu trình: đo pH, châm một liều nhỏ, tuần hoàn, chờ số đo ổn định rồi đo lại; khi pH đã gần giá trị đặt thì giảm liều để tránh vượt quá. Chu trình được minh họa ở Hình 2.6; thuật toán cụ thể được trình bày ở Chương 4.
+
+[268] Bơm nhu động trong đề tài cũng chỉ có hai trạng thái chạy và dừng, nên về bản chất hệ thống là một bộ điều khiển ON/OFF. Khác ở chỗ, thay vì bật bơm cho tới khi pH vượt ngưỡng, hệ thống bật bơm theo một xung ngắn rồi tắt và chờ. Vùng giữa hai ngưỡng ứng với vùng chết (ngưỡng điều khiển) của chế độ tự động: khi sai lệch nhỏ hơn ngưỡng, bơm không chạy. Hình 2.8 minh họa dáng điệu dao động của biến quá trình trong điều khiển ON/OFF có hai ngưỡng.
+
+[274] Bên cạnh tính phi tuyến, hệ có độ trễ. Hóa chất bơm vào ngăn trộn cần thời gian để lan ra toàn bộ thể tích nước; đầu đo cần thời gian để số đo ổn định, với đầu đo của đề tài là dưới 1 phút [10]. Nếu bộ điều khiển tiếp tục bơm trong lúc chưa thấy kết quả của lần bơm trước, lượng hóa chất sẽ vượt quá nhu cầu và pH vọt lố sang phía bên kia giá trị đặt. Yokogawa xác định nguyên nhân của vọt lố là không đủ thời gian cho hóa chất hòa trộn trước khi chấp nhận kết quả đo; kích thước bể, mức độ khuấy trộn và vị trí đầu đo so với điểm châm hóa chất đều góp phần [5]. Emerson cũng lưu ý nếu đầu đo đặt xa điểm châm, máy đo có thể tiếp tục yêu cầu châm dù lượng hóa chất đã đủ [6]. Khi pH vọt lố, muốn sửa phải châm hóa chất ngược chiều, vừa tốn hóa chất vừa làm hệ dao động.
+
+[275] Từ phân tích trên, thiết kế của đề tài áp dụng bốn biện pháp: có ngưỡng điều khiển để không bơm khi sai lệch nhỏ; châm theo xung ngắn và giảm liều khi gần giá trị đặt thay vì bơm liên tục; sau mỗi lần bơm có thời gian chờ hòa trộn; đọc pH trong một khoảng thời gian đủ dài và lấy trung bình. Các tham số này được trình bày ở Chương 4.
+
+[285] ADC của ESP32-S3 mặc định cho kết quả 12 bit, tức 4096 mức. ADC1 có 10 kênh trên GPIO1 – GPIO10, ADC2 có 10 kênh trên GPIO11 – GPIO20; GPIO4 là kênh 3 của ADC1 [26]. ADC2 dùng chung tài nguyên với Wi-Fi, việc đọc ADC2 có thể thất bại trong lúc Wi-Fi đang hoạt động [26]. Vì hệ thống của đề tài luôn bật Wi-Fi, tín hiệu pH được đưa vào một kênh của ADC1.
+
+[298] Driver Wi-Fi của ESP32-S3 hỗ trợ ba chế độ làm việc: chỉ trạm (station), chỉ điểm truy cập (access point, AP), và trạm cùng điểm truy cập [31]. Ở chế độ station, ESP32-S3 kết nối vào một bộ phát Wi-Fi có sẵn như một thiết bị bình thường. Ở chế độ AP thì ngược lại: ESP32-S3 tự phát một mạng Wi-Fi riêng và các thiết bị khác kết nối vào nó [31].
+
+[299] Đề tài dùng chế độ AP. ESP32-S3 phát mạng Wi-Fi của hệ thống, điện thoại kết nối thẳng vào mạng này rồi mở giao diện web để giám sát và điều khiển, không cần router hay mạng Internet (Hình 2.9). Khi cấu hình điểm truy cập, chương trình khai báo tên mạng (SSID), mật khẩu, kênh, kiểu xác thực và số thiết bị được phép kết nối; với ESP-IDF, số kết nối mặc định là 10 và tối đa 15 [31]. Vì mạng này không nối ra Internet, điện thoại chỉ điều khiển được hệ thống khi ở trong vùng phủ sóng Wi-Fi của ESP32-S3.
+
+[305] Web server trên ESP32-S3 là một chương trình chạy trên vi điều khiển, lắng nghe các yêu cầu HTTP trên mạng Wi-Fi do chính ESP32-S3 phát. Khi trình duyệt trên điện thoại yêu cầu trang chính, server gửi về nội dung trang web; khi trang web cần số liệu pH hoặc gửi lệnh điều khiển, nó tạo các yêu cầu HTTP tới các địa chỉ tương ứng của server (Hình 2.10). Các địa chỉ mà web server xử lý được trình bày ở mục 4.8.
+
+[325] Thể tích của từng ngăn: [T3.16: thể tích ngăn trộn và hai ngăn hóa chất]. Dung dịch hóa chất được pha loãng trước khi đổ vào ngăn, vì dung dịch càng loãng thì mỗi giây bơm đưa vào càng ít hóa chất, việc định lượng càng mịn. Khi pha loãng axit, luôn cho axit vào nước, không làm ngược lại; các hóa chất đậm đặc không được trộn trực tiếp với nhau mà phải pha và châm riêng vào nước đang tuần hoàn.
+
+[420] Độ phân giải định lượng phụ thuộc vào lưu lượng của bơm và độ loãng của dung dịch: ví dụ với dung dịch 1 %, mỗi mililit dung dịch chỉ chứa 10 mg hóa chất. Nồng độ c phải được quy đổi theo khối lượng hóa chất đã cân và thể tích dung dịch pha thật [G4.05]. Các giới hạn an toàn như thời gian tối đa mỗi lần bơm và không cho hai bơm hóa chất chạy đồng thời được thực hiện trong phần mềm (mục 4.10).
+
+[422] Theo yêu cầu F8 và F9, người dùng giám sát và điều khiển hệ thống từ điện thoại qua trình duyệt. Nhóm chọn chế độ điểm truy cập của ESP32-S3 [31]: ESP32-S3 tự phát một mạng Wi-Fi riêng, điện thoại kết nối thẳng vào mạng này rồi mở giao diện web theo địa chỉ IP của ESP32-S3 (Hình 2.9). Cách này không cần router hay mạng Internet, nên mô hình dùng được ở bất cứ đâu, kể cả khi mang lên trường để trình diễn. Đổi lại, điện thoại chỉ điều khiển được khi ở trong vùng phủ sóng Wi-Fi của ESP32-S3. Các thông số của điểm truy cập được ghi ở Bảng 3.9.
+
+[425] Các chức năng đo và điều khiển chạy hoàn toàn trên ESP32-S3, không phụ thuộc vào kết nối Wi-Fi; khi điện thoại ngắt kết nối, hệ thống vẫn hoạt động và người vận hành vẫn theo dõi được trên màn hình tại chỗ. Chi tiết hiện thực trong chương trình được trình bày ở mục 4.9.
+
+[439] Hộp điều khiển có một màn hình TFT 3,2 inch độ phân giải 320 × 240, cảm ứng điện trở, giao tiếp SPI. Màn hình dùng bộ điều khiển ILI9341, hiển thị được 262 144 màu với độ phân giải 240RGB × 320, có bộ nhớ đồ họa 172 800 byte trên chip và hỗ trợ giao tiếp nối tiếp ba dây hoặc bốn dây [41]. Màn hình nối vào mạch in qua đầu nối XH5 (nguồn 3,3 V, GND, CS, RST, DC, MOSI, CLK, MISO), hai chân cảm ứng T_CS và T_IRQ được bổ sung ở bản thiết kế 29/10; chân đèn nền LED được nối chung với VCC ngay tại màn hình.
+
+[440] Màn hình tại chỗ hiển thị thông tin theo thời gian thực, trong khi trang web có độ trễ do truyền qua mạng. Các màn hình chức năng chính được liệt kê ở Bảng 3.11 và ảnh chụp ở Hình 3.6.
+
+[446] Ba đèn báo 12 V loại AD16-22DS gắn trên mặt hộp điều khiển, được điều khiển qua ba kênh khóa phía thấp (mục 3.6.3) [T3.20: ý nghĩa ba đèn: báo mức nước ba ngăn hay báo trạng thái pH]. Còi được dùng để báo các sự kiện cần người vận hành chú ý. Hộp điều khiển còn có một nút cấp nguồn (nút ON màu xanh) và một nút dừng khẩn cấp; nhấn nút dừng khẩn cấp sẽ ngắt nguồn cấp cho toàn hệ thống.
+
+[475] Chương trình được viết trên Visual Studio Code với phần mở rộng PlatformIO. PlatformIO là một công cụ phát triển cho hệ thống nhúng, chạy được trên nhiều hệ điều hành, hỗ trợ nhiều kiến trúc vi điều khiển và nhiều framework lập trình, có bản tích hợp vào VS Code [13]. So với việc dùng riêng một trình biên dịch của hãng, PlatformIO quản lý được cấu hình bo mạch, framework và thư viện của dự án trong một tệp cấu hình duy nhất, nên dự án có thể được mở và biên dịch lại giống nhau trên máy của các thành viên khác nhau.
+
+[484] Lưu đồ tổng thể của chương trình được trình bày ở Hình 4.2. Khi được cấp nguồn, chương trình trước hết cấu hình các chân điều khiển bơm ở mức tắt, để bơm không chạy trong lúc khởi động (bổ sung cho điện trở kéo xuống trên phần cứng ở mục 3.6.2). Tiếp theo, chương trình đọc các cấu hình đã lưu trong bộ nhớ không mất khi tắt nguồn, gồm giá trị pH đặt và các tham số của chế độ tự động. Sau đó chương trình khởi tạo màn hình, phát mạng Wi-Fi ở chế độ điểm truy cập (mục 4.9) và khởi động web server.
+
+[485] Vòng lặp chính lần lượt thực hiện: xử lý các yêu cầu từ web và thao tác trên màn hình; đọc cảm biến mức, cảm biến nhiệt độ; thực hiện chế độ đang chọn (tự động hoặc thủ công); kiểm tra các điều kiện bảo vệ; cập nhật màn hình, đèn báo và dữ liệu cho trang web. Các tác vụ kéo dài như cửa sổ đọc pH 60 giây hay thời gian chạy bơm cần được quản lý bằng mốc thời gian thay vì lệnh chờ chặn, để trong lúc chờ chương trình vẫn phản hồi được web và màn hình cảm ứng. Cách tổ chức cụ thể trong mã nguồn (một vòng lặp chính hay nhiều tác vụ chạy song song) được ghi ở [T4.02: xác nhận cách tổ chức trong code].
+
+[490] Mỗi lần đo pH, chương trình đọc ADC liên tục trong một cửa sổ thời gian 60 giây rồi mới tính ra một giá trị pH. Lý do chọn cửa sổ dài như vậy là đầu đo cần thời gian để số đo ổn định: đầu đo của đề tài có thời gian đáp ứng dưới 1 phút [10], dung dịch nghèo ion còn có thể cần ba đến bốn phút [11, tr. 32], và sau mỗi lần bơm hóa chất, nước trong bể cũng cần thời gian để đồng nhất. Một cửa sổ đọc dài, kết hợp với thời gian chờ hòa trộn trước đó, giúp giá trị pH dùng để ra quyết định phản ánh đúng trạng thái của nước thay vì một giá trị tức thời đang dao động.
+
+[491] Trong cửa sổ đọc, chương trình lấy mẫu ADC theo chu kỳ Δt. Mỗi mẫu thô được chuyển sang milivôn bằng cơ chế hiệu chuẩn ADC của Espressif, vốn đã bù sai lệch điện áp tham chiếu của từng chip [26]; nhờ đó không cần dùng trực tiếp công thức (2.28) với Vref danh định. Mã mẫu của DFRobot cho bộ SEN0169-V2 có bản viết cho Arduino và bản cho bo UNIHIKER K10, bản sau quy đổi số đếm ADC sang milivôn với giá trị lớn nhất 4095 và điện áp tham chiếu 3300 mV [10]; trên ESP32-S3, chương trình không dùng nguyên trạng cách quy đổi này mà dùng cơ chế hiệu chuẩn ADC của Espressif như trên. Các tham số của phép đo được ghi ở Bảng 4.2, lưu đồ ở Hình 4.3.
+
+[507] 4.4. Thuật toán lọc và hiệu chuẩn dữ liệu
+
+[511] Lấy trung bình nhiều mẫu là cách giảm nhiễu được Espressif gợi ý cho ADC của ESP32-S3 [26]. Với nhiễu ngẫu nhiên, trung bình của N mẫu dao động ít hơn từng mẫu riêng lẻ, nên giá trị pH hiển thị ổn định hơn. Bộ lọc trung bình kết hợp với mạch lọc RC phần cứng ở mục 3.4.4: mạch RC chặn nhiễu tần số cao trước khi lấy mẫu, phép lấy trung bình loại bỏ phần dao động còn lại trong cửa sổ 60 giây. Nếu chương trình có thêm bước loại bỏ mẫu bất thường trước khi lấy trung bình, bước này được mô tả tại đây [T4.13: code có loại mẫu bất thường hoặc lọc trung vị không].
+
+[513] Điện áp trung bình được đổi sang pH theo đường thẳng xác định từ hai điểm hiệu chuẩn, áp dụng (2.7) và (2.8) với điện áp ngõ ra của bo chuyển đổi:
+
+[514] 		(4.2)
+
+[515] trong đó V1, V2 là điện áp đo được khi đầu đo nằm trong hai dung dịch chuẩn có giá trị pH1, pH2. Quy trình hiệu chuẩn được thể hiện ở Hình 4.4:
+
+[520] Trong chương trình hiện tại, điểm chuẩn thứ nhất là pH 4,01 ứng với điện áp 1570,5 mV và điểm chuẩn thứ hai là pH 9,18 ứng với điện áp 1987,5 mV. Thay vào (4.2), nhóm tính được S = (1570,5 − 1987,5)/(9,18 − 4,01) ≈ −80,66 mV/pH, tức là điện áp ra của bo chuyển đổi tăng khoảng 80,66 mV khi pH tăng 1 đơn vị, và pH = 4,01 + (V̄ − 1570,5)/80,66; ví dụ, điện áp 1843,9 mV ứng với pH 7,40. Độ dốc này là độ dốc của điện áp sau bo chuyển đổi, nên khác với độ dốc 59,16 mV/pH của riêng điện cực ở mục 2.3.1. Theo khuyến nghị, phép hiệu chuẩn phải được làm lại sau mỗi lần vệ sinh đầu đo hoặc sau thời gian bảo quản dài [11, tr. 14]. Mô hình có lắp cảm biến nhiệt độ DS18B20, nhưng chương trình hiện chưa hiệu chỉnh độ dốc S theo nhiệt độ như ở (2.9); giá trị pH được tính với độ dốc xác định lúc hiệu chuẩn. Vì độ dốc của điện cực thay đổi tuyến tính theo nhiệt độ [11, tr. 48], phép đo sẽ có thêm sai số khi nhiệt độ nước khác xa nhiệt độ lúc hiệu chuẩn.
+
+[525] Bơm được điều khiển theo thời gian: mỗi lần châm, chương trình bật bơm trong một xung dài t giây rồi tắt; thể tích dung dịch và khối lượng hóa chất đưa vào được tính theo (3.6). Như đã phân tích ở mục 2.4.5, chương trình không tính trước lượng hóa chất cần châm từ sai lệch pH, mà dùng các xung có độ dài cố định trong code. Khi pH đã gần giá trị đặt, chương trình dùng xung ngắn hơn để giảm liều mỗi lần và tránh vượt quá giá trị đặt. Độ dài xung bị chặn dưới bởi tmin để bơm kịp khởi động và chặn trên bởi tmax để một lần bơm không thể đưa vào quá nhiều hóa chất. Các giá trị này được ghi ở Bảng 4.4 [T4.03: cách code chọn độ dài xung bơm].
+
+[526] Liều mỗi xung nên nhỏ so với lượng hóa chất đã thấy có tác dụng trong khảo sát. Ở khảo sát ban đầu trên bể 10 L (mục 5.4), mỗi lần nhóm thêm 6 – 8 g hóa chất và pH thay đổi từ 0,28 đến 2,26 đơn vị. Vì vậy kế hoạch khảo sát tiếp theo dùng bước 0,25 – 0,5 g, và liều mỗi xung của bơm được chọn cùng cỡ, quy đổi sang thể tích dung dịch theo nồng độ thật của dung dịch đã pha [G4.10: khối lượng hóa chất mỗi xung = c·Q·t, tính khi có Q và c].
+
+[527] Lưu đồ điều khiển một lần bơm được trình bày ở Hình 4.5. Trước khi bật bơm, chương trình kiểm tra các điều kiện bảo vệ (mục 4.10): không có bơm hóa chất nào khác đang chạy, ngăn chứa dung dịch không cạn, thời gian bơm không vượt giới hạn. Trong lúc bơm chạy, chương trình theo dõi thời gian đã chạy và tắt bơm khi đủ t giây hoặc khi có lệnh dừng.
+
+[532] Chế độ tự động hiện thực vòng phản hồi ở Hình 2.6: đo pH, châm một liều nhỏ, tuần hoàn, chờ số đo ổn định rồi đo lại, cho tới khi pH vào vùng không châm hoặc gặp điều kiện dừng. Hành động của hệ thống theo từng vùng pH được thiết kế như ở Bảng 4.3.
+
+[535] Hai khoảng 7,0 – 7,2 và 7,4 – 7,6 chưa được gán hành động trong bảng trên [T4.17: ghi hành động của code khi pH nằm trong 7,0 – 7,2 và 7,4 – 7,6]. Vùng không châm tạo ra vùng chết quanh giá trị đặt, đóng vai trò hai ngưỡng trên và dưới của bộ điều khiển ON/OFF (mục 2.5.2): khi pH đã nằm trong vùng này, hệ thống không bơm nữa, tránh việc bơm qua lại liên tục giữa hai hóa chất. Việc khóa bơm giảm pH khi pH thấp bảo đảm hai hóa chất không bị châm ngược chiều nhau. Thời gian chờ hòa trộn là biện pháp chính chống vọt lố: không chấp nhận kết quả đo khi hóa chất chưa kịp trộn đều [5]. Các tham số còn lại của chế độ tự động được tổng hợp ở Bảng 4.4.
+
+[538] Giữa thời gian chờ và cửa sổ đọc 60 giây, mỗi vòng điều chỉnh kéo dài ít nhất bằng tổng của hai khoảng này cộng thời gian bơm; số vòng cần thiết để đưa pH vào vùng không châm được đánh giá bằng thực nghiệm ở mục 5.4.
+
+[539] Chế độ tự động cũng có thể được biểu diễn dưới dạng máy trạng thái (Hình 4.6). Ở mỗi thời điểm, chế độ tự động nằm ở đúng một trạng thái: năm trạng thái hoạt động là chờ lệnh, đo, quyết định, bơm, chờ hòa trộn, và hai trạng thái kết thúc là đạt hoặc lỗi. Cách biểu diễn này cho thấy rõ hai điểm thiết kế. Thứ nhất, không có đường đi trực tiếp từ trạng thái bơm về trạng thái đo: sau mỗi lần bơm bắt buộc phải qua trạng thái chờ hòa trộn. Thứ hai, từ bất kỳ trạng thái nào, khi có lỗi cảm biến, pH ra ngoài 6,5 – 8,5 hoặc có lệnh dừng, hệ thống đều chuyển về trạng thái lỗi hoặc chờ lệnh với các bơm ở trạng thái tắt. Trong lúc ở trạng thái đo, bơm và chờ hòa trộn, chương trình vẫn phục vụ web và màn hình như các bước khác của vòng lặp chính.
+
+[563] Chế độ thủ công cho phép người vận hành điều khiển trực tiếp từng bơm, chủ yếu phục vụ việc kiểm tra và gỡ lỗi chương trình. Các lệnh thủ công được liệt kê ở Bảng 4.5. Lệnh chạy bơm trong một số giây cho trước cũng là công cụ để đo lưu lượng bơm ở mục 5.5: cho bơm chạy đúng 60 giây vào ống đong rồi đọc thể tích.
+
+[566] Khi chuyển sang chế độ thủ công, chế độ tự động phải dừng hẳn để hai nguồn lệnh không cùng điều khiển một bơm. Các giới hạn an toàn có áp dụng cho lệnh thủ công hay không được ghi ở [T4.15: lớp bảo vệ có áp dụng cho lệnh thủ công không]; về nguyên tắc, nhóm cho rằng giới hạn thời gian bơm và việc không cho hai bơm hóa chất chạy cùng lúc nên áp dụng cho cả lệnh thủ công.
+
+[568] Web server chạy ngay trên ESP32-S3 và giao tiếp với trình duyệt theo mô hình yêu cầu/phản hồi của HTTP [32] (Hình 2.10). Trang giao diện, gồm mã HTML, CSS và JavaScript, được lưu trong bộ nhớ flash của ESP32-S3 và gửi về khi trình duyệt truy cập địa chỉ của thiết bị. Sau khi trang được tải, trình duyệt gửi các yêu cầu riêng để lấy số liệu và gửi lệnh điều khiển. Các địa chỉ (endpoint) mà web server xử lý được liệt kê ở Bảng 4.6.
+
+[571] Cách trang web cập nhật số liệu (trình duyệt định kỳ gửi yêu cầu hỏi số liệu, hay server chủ động đẩy dữ liệu xuống) được ghi ở [T4.18: cơ chế cập nhật số liệu trong code]. Vì số liệu đi qua mạng Wi-Fi và trình duyệt, giá trị trên web có độ trễ so với màn hình TFT tại chỗ; độ trễ này được đo ở mục 5.8.
+
+[573] Khi khởi động, chương trình cấu hình ESP32-S3 ở chế độ điểm truy cập và phát mạng Wi-Fi riêng với tên mạng và mật khẩu khai báo trong mã nguồn (Bảng 3.9), sau đó khởi động web server (mục 4.8). Người dùng bật Wi-Fi trên điện thoại, chọn mạng của hệ thống, nhập mật khẩu, rồi mở trình duyệt tới địa chỉ IP của ESP32-S3 để vào giao diện giám sát và điều khiển. Hệ thống không cần router hay Internet nên dùng được ở mọi nơi.
+
+[574] Khi điện thoại ra khỏi vùng phủ sóng hoặc tắt Wi-Fi, các chức năng đo và điều khiển vẫn chạy bình thường vì không phụ thuộc vào Wi-Fi; người vận hành theo dõi trên màn hình tại chỗ, và chỉ cần kết nối lại vào mạng của ESP32-S3 để tiếp tục điều khiển từ điện thoại. Bơm đang chạy theo lệnh web vẫn tự tắt theo giới hạn thời gian (mục 4.10). Tên thư viện Wi-Fi dùng trong chương trình được ghi ở Bảng 4.1 [T4.11].
+
+[576] Phần mềm có năm cơ chế bảo vệ chính, bổ sung cho các biện pháp phần cứng ở mục 3.6 (điện trở kéo giữ bơm tắt khi khởi động, diode bảo vệ tải cảm, cầu chì, nút dừng khẩn cấp). Các cơ chế được tóm tắt ở Bảng 4.7 và được kiểm tra ở mục 5.6.
+
+[579] Giới hạn thời gian chạy bơm. Đây là lớp bảo vệ cuối cùng trước việc châm quá liều. Dù độ dài xung bị cài sai hoặc cảm biến đo sai, một lần bơm cũng không thể đưa vào nhiều hơn Q·tmax mililit dung dịch.
+
+[580] Không cho hai bơm hóa chất hoạt động đồng thời. Bơm đồng thời dung dịch tăng pH và giảm pH vào ngăn trộn không có ý nghĩa điều khiển, chỉ làm hai hóa chất trung hòa nhau và tích lũy muối trong nước. Ràng buộc này cũng làm giảm dòng lớn nhất trên đường 12 V (mục 3.5.4).
+
+[581] Xử lý cảm biến lỗi. Theo thiết kế, ngõ ra của bo chuyển đổi nằm trong khoảng 0 – 3,0 V [10]; khi đầu nối bị rút hoặc đứt dây, điện áp đọc được thường dồn về một đầu của dải đo. Một giá trị pH đứng yên tuyệt đối trong thời gian dài cũng là dấu hiệu bất thường. Khi ngăn chứa dung dịch báo cạn qua cảm biến mức, bơm tương ứng bị khóa vì bơm khô vừa không đưa được hóa chất vào vừa làm mòn ống bơm. Ngưỡng cụ thể dùng để phát hiện lỗi được ghi ở [T4.15: các ngưỡng phát hiện lỗi trong code].
+
+[582] Xử lý mất kết nối. Nếu người dùng bật bơm thủ công từ web rồi mất kết nối, bơm không được phép chạy mãi chờ lệnh tắt; giới hạn thời gian bơm bảo đảm bơm tự tắt. Việc điện thoại ngắt kết nối không ảnh hưởng tới chế độ tự động đang chạy vì toàn bộ thuật toán nằm trên ESP32-S3.
+
+[587] Chương 4 đã trình bày phần mềm của hệ thống, được phát triển trên VS Code với PlatformIO. pH được đọc trong cửa sổ 60 giây, lấy trung bình rồi đổi sang pH theo đường hiệu chuẩn hai điểm. Bơm được điều khiển theo xung thời gian, liều mỗi xung được giữ nhỏ và giảm khi pH gần giá trị đặt. Chế độ tự động lặp chu trình đo, châm liều nhỏ, tuần hoàn, chờ và đo lại cho tới khi pH vào vùng không châm, và dừng kèm cảnh báo khi pH ra ngoài 6,5 – 8,5; chế độ thủ công phục vụ kiểm tra, gỡ lỗi và đo lưu lượng. Web server trên ESP32-S3 cho phép giám sát và điều khiển qua trình duyệt, ESP32-S3 tự phát mạng Wi-Fi để điện thoại kết nối trực tiếp. Năm cơ chế bảo vệ giới hạn rủi ro châm quá liều. Các tham số ở Bảng 4.4 sẽ được kiểm chứng bằng thực nghiệm ở Chương 5.
+
+[611] Dụng cụ và cách làm. Dùng đồng hồ vạn năng đo điện áp tại các điểm đo và dòng tổng từ nguồn; dùng nhiệt kế đo nhiệt độ vỏ nguồn. Thứ tự kiểm tra: cấp nguồn khi chưa nạp chương trình để đo các mức điện áp và trạng thái ngõ ra bơm; nạp chương trình thử; đọc ADC kênh pH qua cổng nối tiếp; cuối cùng cho các bơm chạy đồng thời 30 phút để đo dòng tổng và nhiệt độ nguồn. Kết quả ghi ở Bảng 5.3.
+
+[629] Đo lại dung dịch chuẩn pH 6,86 ở đầu và cuối mỗi buổi thực nghiệm để đánh giá độ trôi: chênh lệch [G5.18: ___ pH]. Mô hình có cảm biến nhiệt độ DS18B20 nhưng chương trình chưa bù nhiệt (mục 4.4.2), nên có thể đo dung dịch chuẩn ở hai nhiệt độ khác nhau (ngâm lọ dung dịch trong nước lạnh, nước ấm) để ghi nhận sai lệch khi nhiệt độ khác nhiệt độ lúc hiệu chuẩn [G5.15: kết quả, hoặc ghi không thực hiện].
+
+[632] Trước khi chạy chế độ tự động, nhóm khảo sát đáp ứng pH của bể 10 L khi thêm lần lượt từng loại hóa chất bằng tay. Kết quả được ghi ở Bảng 5.6. Các giá trị pH là kết quả đo của toàn bộ nước trong bể sau mỗi lần thêm [T5.17: ngày đo; đo bằng cảm biến của hệ thống hay máy đo khác, đã hiệu chuẩn chưa; thời gian khuấy hoặc tuần hoàn và thời gian chờ trước khi đọc; nhiệt độ nước; nguồn nước].
+
+[643] Chuẩn bị. Mỗi lần khảo sát dùng 10 L nước cùng một nguồn; đo pH ban đầu và độ kiềm tổng trước khi thêm hóa chất (Bảng 5.7). Ghi rõ nồng độ, hãng, dạng khan hay ngậm nước và số lô của từng hóa chất. Khi thao tác, đeo kính và găng tay chống hóa chất, tránh hít bụi NaHSO4 hoặc Na2CO3. Cảm biến pH được hiệu chuẩn bằng dung dịch chuẩn trước chuỗi khảo sát (mục 5.3).
+
+[654] Cách làm. Đổ 10 L nước cùng nguồn (pH ban đầu cao hơn vùng không châm) vào bể chính, bật bơm tuần hoàn, cắm đầu đo, đặt giá trị pH đặt 7,4 và bật chế độ tự động. Ghi pH sau mỗi cửa sổ đọc và các lần bơm từ nhật ký của hệ thống, cho tới khi hệ thống báo đạt.
+
+[656] Cách làm. Tạo môi trường pH thấp bằng cách đổ từ từ dung dịch giảm pH vào nước cho tới khi pH khoảng 6,9, chờ nước ổn định. Sau đó đặt giá trị đặt 7,4 và bật chế độ tự động như trên.
+
+[671] Cách làm. Dùng lệnh chạy bơm trong 60 giây ở chế độ thủ công, đầu ra của bơm xả vào ống đong; đọc thể tích; lặp lại ba lần cho mỗi bơm. Lưu lượng Q bằng thể tích trung bình chia 60 giây.
+
+[674] Độ lệch giữa các lần đo của cùng một bơm là [G5.20: ___ %]; giá trị Q được nhập vào chương trình ở Bảng 4.4 [G4.06].
+
+[676] Cho bơm chạy lần lượt 5 s, 10 s và 20 s, đo thể tích thực tế và so với thể tích tính theo Q (Bảng 5.12). Thời gian bơm ngắn có thể bị ảnh hưởng bởi thời gian khởi động của động cơ, nên phép thử này cho biết thời gian bơm tối thiểu tmin hợp lý.
+
+[680] Thử bật, tắt từng bơm từ giao diện web và màn hình; thử bật bơm tăng pH trong khi bơm giảm pH đang chạy để kiểm tra hệ thống có chặn hay không. Kết quả: [G5.48: bơm thứ hai có bị chặn không, hệ thống báo gì].
+
+[683] Một lần vận hành hoàn chỉnh của hệ thống (một mẻ) gồm các bước ở Bảng 5.13. Các bước 3 và 8 liên quan tới việc giữ đầu đo luôn ẩm và được hiệu chuẩn, theo yêu cầu bảo quản điện cực ở mục 2.3.2.
+
+[717] Độ chính xác đo. Sau hiệu chuẩn hai điểm pH 4,01 và 9,18, sai số đo là 0,1 pH, bằng độ chính xác công bố ±0,1 pH của bộ đo [10]; chỉ tiêu S2 đạt. Hai điểm hiệu chuẩn bao quanh vùng pH của nước bể bơi nên các phép đo trong vùng làm việc không phải ngoại suy. Chương trình chưa bù nhiệt, nên sai số có thể lớn hơn khi nhiệt độ nước khác xa nhiệt độ lúc hiệu chuẩn.
+
+[718] Thời gian đáp ứng. Thời gian điều chỉnh của hệ thống bị chi phối bởi ba khoảng: cửa sổ đọc pH 60 giây, thời gian chờ hòa trộn và thời gian bơm. [G5.25: viết từ kết quả mục 5.4, so với chỉ tiêu 20 phút].
+
+[722] Đầu đo pH vẫn cần người vận hành bảo dưỡng: hiệu chuẩn lại định kỳ, hãng khuyến nghị hằng tháng, và thay mới khi hết tuổi thọ, khoảng hơn nửa năm nếu đo liên tục [10] (mục 2.3.2, 2.3.4).
+
+[725] Hệ thống chưa dự đoán được lượng hóa chất cần châm: quan hệ giữa khối lượng hóa chất và pH không tuyến tính và phụ thuộc độ kiềm của nước (mục 2.4.5), nên phải châm từng liều nhỏ rồi đo lại, làm thời gian điều chỉnh dài hơn.
+
+[726] Khối đo pH chưa được cách ly điện; thiết bị khác cùng tiếp xúc với nước có thể làm sai phép đo pH (mục 5.1.2).
+
+[727] Chương trình chưa bù nhiệt cho phép đo pH dù mô hình đã lắp DS18B20 (mục 4.4.2).
+
+[728] Điện thoại chỉ điều khiển được hệ thống khi ở trong vùng phủ sóng Wi-Fi của ESP32-S3 (mục 3.7).
+
+[731] Chương 5 đã trình bày quá trình thi công mô hình và các thực nghiệm đánh giá hệ thống: kiểm tra từng khối, hiệu chuẩn và đánh giá sai số cảm biến pH, khảo sát đáp ứng pH khi thêm từng loại hóa chất, điều chỉnh pH tự động từ hai phía, đo lưu lượng bơm, thử quy trình vận hành và các cơ chế bảo vệ, thử kết nối Wi-Fi và giao diện web. [G5.60: tóm tắt 3 – 4 câu các kết quả chính bằng số liệu thật sau khi có kết quả].
+
+[738] Về phần mềm, chương trình trên ESP32-S3 thực hiện đọc pH trong cửa sổ 60 giây có lấy trung bình, hiệu chuẩn hai điểm tại pH 4,01 và 9,18, điều khiển bơm theo thời gian, chế độ tự động theo chu trình đo – bơm – chờ hòa trộn – đo lại, chế độ thủ công để kiểm tra và gỡ lỗi, web server cho giám sát và điều khiển từ điện thoại kết nối trực tiếp vào mạng Wi-Fi do ESP32-S3 phát, cùng năm cơ chế bảo vệ. Kết quả thực nghiệm cho sai số đo sau hiệu chuẩn 0,1 pH, thời gian đưa pH vào vùng 7,2 – 7,6 khoảng 2 phút và vọt lố 0,05 – 0,1 pH.
+
+[741] Hạn chế lớn nhất của hệ thống là đầu đo pH vẫn cần người vận hành bảo dưỡng. Đầu đo SEN0169-V2 đo được liên tục trong bể, nhưng phải được hiệu chuẩn lại định kỳ, hãng khuyến nghị hằng tháng, và có tuổi thọ chỉ khoảng hơn nửa năm khi đo liên tục [10]; điện cực cũng phải được giữ ẩm và hiệu chuẩn lại sau khi vệ sinh hay cất giữ lâu [11, tr. 14, 28 – 29]. Vì vậy hệ thống tự động hóa được khâu đo và châm hóa chất, nhưng chưa tự đánh giá được tình trạng của đầu đo.
+
+[742] Mô hình cũng có thể tích nhỏ, chạy theo mẻ và chưa được thử trên bể bơi thật. Hệ thống chỉ đo pH, không đo clo, nên chưa xét tương tác giữa pH và hiệu quả khử trùng. Lượng hóa chất chưa dự đoán được trước, nên hệ thống phải châm từng liều nhỏ và đo lại, làm thời gian điều chỉnh dài hơn. Khối đo pH chưa được cách ly điện, nên thiết bị khác tiếp xúc với nước có thể làm sai phép đo, như sự cố với cảm biến mức nước ở mục 5.1.2. [G6.02: bổ sung hạn chế rút ra từ thực nghiệm, ví dụ chỉ tiêu nào chưa đạt]. Chương trình chưa bù nhiệt cho phép đo pH, và điện thoại chỉ điều khiển được hệ thống khi ở trong vùng phủ sóng Wi-Fi của ESP32-S3.
+
+[744] Giám sát tình trạng đầu đo. Sau mỗi lần hiệu chuẩn, chương trình lưu độ dốc và điểm không của điện cực, so với ngưỡng thay thế do nhà sản xuất điện cực khuyến nghị, rồi cảnh báo khi đầu đo cần vệ sinh hoặc thay mới. Hệ thống cũng có thể nhắc lịch hiệu chuẩn trên giao diện web theo số ngày sử dụng.
+
+[745] Lưu dữ liệu lịch sử. Lưu pH, thời điểm đo và lượng hóa chất đã bơm của từng mẻ vào bộ nhớ trong, thẻ nhớ hoặc gửi lên một máy chủ, để người vận hành xem lại diễn biến theo ngày, tuần và xuất báo cáo. Dữ liệu lịch sử cũng là đầu vào để ước lượng độ kiềm thực tế của nước từ đáp ứng pH sau mỗi lần bơm, thay cho việc phải đo bằng bộ thử mỗi lần.
+
+[746] Nâng cấp thuật toán điều khiển. Dùng đường cong thực nghiệm và dữ liệu lịch sử để tự chọn liều mỗi xung và thời gian chờ hòa trộn theo đáp ứng thực tế của từng bể. Ở mức cao hơn, có thể tham khảo các phương pháp điều khiển phi tuyến và thích nghi đã được nghiên cứu cho quá trình trung hòa pH [23].
+
+[747] Hoàn thiện phần cứng. Ở phiên bản mạch tiếp theo, toàn bộ thư viện linh kiện cần được rà soát bằng danh mục kiểm tra trước khi xuất Gerber, đặc biệt là sơ đồ chân của MOSFET, transistor và IC nguồn, để tránh lặp lại lỗi nhầm chân D và S; bổ sung điểm đo tại các chân G, D, S và các đường nguồn để thuận tiện kiểm tra. Khối đo pH cần được tách nguồn hoặc cách ly điện, và mọi thiết bị tiếp xúc với nước cần được đánh giá dòng rò trước khi lắp chung. Về cơ khí, cần thêm gá giữ bơm và bảo vệ đầu nối ống để giảm hư hỏng khi vận chuyển. Việc kiểm thử nên theo danh mục từng bước: thử riêng từng khối, ghép hai khối, sau đó mới thử toàn hệ thống.
+
+[748] Ngoài bốn hướng trên, chương trình nên bổ sung bù nhiệt cho phép đo pH bằng cảm biến DS18B20 đã lắp sẵn. Hệ thống cũng có thể mở rộng thêm cảm biến clo hoặc thế oxy hóa khử để giám sát đồng thời hiệu quả khử trùng, và dùng ADC ngoài qua đầu nối I2C đã chừa sẵn trên mạch nếu cần độ phân giải đo cao hơn.
+
+[473] Chương này trình bày phần mềm chạy trên ESP32-S3: môi trường lập trình, cấu trúc chương trình, cách đọc và xử lý tín hiệu pH, thuật toán điều khiển bơm, hai chế độ hoạt động, web server, quản lý Wi-Fi và các cơ chế bảo vệ. Thuật toán được mô tả bằng lưu đồ và mã giả; mã nguồn đầy đủ được đưa vào Phụ lục D. Các giá trị tham số trong chương lấy từ chương trình thực tế; chỗ nào cần đối chiếu với mã nguồn được đánh dấu.
+
+[121] trong đó aH là hoạt độ tương đối của ion hiđro. IUPAC gọi đây là định nghĩa danh nghĩa, vì hoạt độ của một ion đơn lẻ không đo trực tiếp được; giá trị pH thực tế được xác định thông qua các dung dịch chuẩn và phép đo điện thế [12]. Trong dung dịch loãng như nước bể bơi, hoạt độ gần bằng nồng độ, nên pH thường được viết gần đúng theo nồng độ ion hiđroni [17]:
+
+[122] 		(2.2)
+

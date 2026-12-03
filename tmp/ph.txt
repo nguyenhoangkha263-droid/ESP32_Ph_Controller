@@ -1,0 +1,63 @@
+P325: Thể tích của từng ngăn: [T3.16: thể tích ngăn trộn và hai ngăn hóa chất]. Dung dịch hóa chất
+P389:  dòng gợn [34]; diode 5 A trong mạch thỏa điều kiện về dòng [T3.13: mã và điện áp ngược của diode D1 trên mạch thật]. Tụ ra trong mạch l
+P409: SI2300DS (MF4 – MF6) dịch mức điều khiển từ chân GPIO 3,3 V [T3.06: mã MOSFET kênh P lắp thật trên mạch, APM4015PUC hay STD10PF06T4].
+P413: ]; vì vậy cần kiểm tra SI2300 dẫn đủ ở mức điều khiển 3,3 V [T3.06: RDS(on) của SI2300 tại VGS = 2,5 V hoặc 4,5 V theo datasheet]. Do SI2300 chỉ kéo 
+P442: Nguồn: nhóm thực hiện, ghi theo màn hình thật [T4.05: liệt kê đúng các màn hình]
+P470:  hình TFT, đèn và còi. Tình trạng của mạch in sau gia công: [T3.14: mạch đã chạy ổn định chưa, các khối nào đã kiểm tra].
+P778: u bị nổ cầu chì và làm nhảy cầu dao điện lưới. Nguyên nhân: [T5.11: nguyên nhân đã xác định (bơm kẹt, nước lọt vào dây, nguồn kém chất lượng…) hoặc ghi rõ chưa xác định]. Nhóm thay bằng bộ 
+P779: SFET kênh P đều không bật, tắt bơm theo tín hiệu điều khiển [T5.15: ghi rõ bơm luôn chạy hay không chạy được]. Lỗi xuất hiện cùng
+P781:  cảm biến mức khỏi nước đo và chuyển nó sang chức năng khác [T5.16: chức năng mới của cảm biến mức]; kiểm tra lại trong
+P782: Các lỗi khác: [T5.12: các lỗi khác đã gặp khi lắp ráp, lập trình và cách khắc phục].
+P798: Cách làm. Sau khi hiệu chuẩn, đo dung dịch chuẩn [T5.23: dung dịch dùng để kiểm tra sai số, ví dụ 6,86] năm lần như một mẫu
+P806: pH là kết quả đo của toàn bộ nước trong bể sau mỗi lần thêm [T5.17: ngày đo; đo bằng cảm biến của hệ thống hay máy đo khác, đã hiệu chuẩn chưa; thời gian khuấy hoặc tuần hoàn và thời gian chờ trước khi đọc; nhiệt độ nước; nguồn nước].
+P810: ol axit chưa tính được vì chưa biết nồng độ dung dịch H3PO4 [T5.19].
+P823: O3 và một mẫu nước 10 L khác có pH ban đầu khoảng 6,5 – 7,0 [T5.22: cách tạo mẫu nước có pH 6,5 – 7,0]. Thêm Na2CO3 theo t
+P884: Cách làm. Mở giao diện web trên [T5.14: tên thiết bị và trình duyệt đã thử]; thử lần lượt từng 
+P911: cấp nguồn và nút dừng khẩn cấp. Tình trạng thực tế: mô hình [T6.01: đã hoàn chỉnh chưa, dẫn ảnh ở mục 3.10]; mạch in [T6.02: đã
+P911: nh [T6.01: đã hoàn chỉnh chưa, dẫn ảnh ở mục 3.10]; mạch in [T6.02: đã chạy được chưa, dẫn kết quả mục 5.2].
+P983: hẩm hoặc datasheet, cần đối chiếu với vật tư thực tế đã lắp [T6.04: đối chiếu số lượng, mã thực tế].
+T0 r3 c1: D22CQDTDT01-N, ngành Điện – Điện tử, hệ đại học chính quy [T0.02: ghi đúng tên ngành theo phiếu]
+T0 r5 c1: Tìm hiểu chỉ tiêu pH của nước bể bơi; nguyên lý đo pH bằng điện cực; hóa chất và phương pháp điều chỉnh pH; vi điều khiể
+T0 r6 c1: Thiết kế, thi công mạch in và mô hình bể; lập trình đo pH, điều khiển bơm định lượng ở chế độ tự động và thủ công; giám 
+T2 r1 c3: [T0.04: thời hạn hoàn thành từng việc]
+T2 r2 c3: [T0.04]
+T2 r3 c3: [T0.04]
+T2 r4 c3: [T0.04]
+T2 r5 c3: [T0.04]
+T2 r6 c3: [T0.04]
+T2 r7 c3: [T0.04]
+T2 r8 c3: [T0.04]
+T2 r9 c3: [T0.04]
+T2 r10 c3: [T0.04]
+T2 r11 c3: [T0.04]
+T2 r12 c3: [T0.04]
+T2 r13 c3: [T0.04]
+T2 r15 c3: [T0.04]
+T20 r1 c1: [T3.19: mã bơm nhu động]
+T20 r1 c2: [T3.19: mã bơm tuần hoàn]
+T20 r4 c1: [T3.19]
+T20 r4 c2: [T3.19]
+T28 r2 c1: [T3.15: ___ × ___ mm]
+T28 r4 c1: 0,3 – 10 mm; đường nguồn bơm [T3.10: ___ mm]
+T45 r1 c3: [T5.13: ngày]
+T45 r2 c3: [T5.13]
+T45 r3 c3: [T5.13]
+T45 r4 c3: [T5.13]
+T45 r5 c3: [T5.13]
+T45 r6 c3: [T5.13]
+T45 r7 c3: [T5.13]
+T45 r8 c3: [T5.13]
+T47 r1 c2: [T5.11]
+T51 r3 c1: 7 g dung dịch H3PO4 [T5.19: nồng độ dung dịch H3PO4 ghi trên chai]
+T52 r2 c1: [T5.20: nước máy, nước tinh khiết hay nguồn khác]
+T52 r6 c1: [T5.21]
+T52 r7 c1: [T5.21]
+T60 r1 c3: [T5.02: màn hình hiển thị gì, đèn nào sáng, bơm có chạy không]
+T60 r2 c3: [T5.03]
+T60 r3 c3: [T5.04]
+T60 r4 c3: [T5.05]
+T60 r5 c3: [T5.06]
+T60 r6 c3: [T5.07]
+T60 r7 c3: [T5.08]
+T60 r8 c3: [T5.09]
+T60 r9 c3: [T5.10]

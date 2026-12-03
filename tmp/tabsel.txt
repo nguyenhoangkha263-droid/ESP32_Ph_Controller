@@ -1,0 +1,143 @@
+﻿===== T14
+rows=10 cols=3 style=Normal Table
+M├ú | Y├¬u cß║ºu | Khß╗æi/ch╞░╞íng thß╗▒c hiß╗çn
+F1 | ─Éo pH cß╗ºa n╞░ß╗¢c trong bß╗â ch├¡nh, hiß╗çu chuß║⌐n ─æ╞░ß╗úc bß║▒ng dung dß╗ïch chuß║⌐n | Khß╗æi ─æo pH (3.4), mß╗Ñc 4.3, 4.4
+F2 | B╞ím dung dß╗ïch giß║úm pH hoß║╖c t─âng pH v├áo ng─ân trß╗Ön vß╗¢i thß╗¥i gian b╞ím ─æiß╗üu khiß╗ân ─æ╞░ß╗úc | Khß╗æi ─æiß╗üu khiß╗ân b╞ím (3.6), mß╗Ñc 4.5
+F3 | Chß║┐ ─æß╗Ö tß╗▒ ─æß╗Öng: ─æ╞░a pH vß╗ü gi├í trß╗ï ─æß║╖t theo chu tr├¼nh ─æo, b╞ím, chß╗¥ h├▓a trß╗Ön, ─æo lß║íi | Mß╗Ñc 4.6
+F4 | Chß║┐ ─æß╗Ö thß╗º c├┤ng: bß║¡t, tß║»t tß╗½ng b╞ím ─æß╗â kiß╗âm tra v├á gß╗í lß╗ùi | Mß╗Ñc 4.7
+F5 | Tuß║ºn ho├án n╞░ß╗¢c giß╗»a bß╗â ch├¡nh v├á ng─ân trß╗Ön | B╞ím tuß║ºn ho├án, khß╗æi ─æiß╗üu khiß╗ân b╞ím
+F6 | Theo d├╡i mß╗⌐c chß║Ñt lß╗Ång ß╗ƒ ba ng─ân cß╗ºa th├╣ng ba ng─ân | Cß║úm biß║┐n mß╗⌐c (3.3.3)
+F7 | Hiß╗ân thß╗ï pH v├á trß║íng th├íi tß║íi chß╗ù; b├ío hiß╗çu bß║▒ng ─æ├¿n v├á c├▓i | Khß╗æi hiß╗ân thß╗ï (3.8.2)
+F8 | Gi├ím s├ít, ─æiß╗üu khiß╗ân, c├ái gi├í trß╗ï ─æß║╖t qua tr├¼nh duyß╗çt web | Wi-Fi, web server (3.7, 3.8.1, 4.8)
+F9 | ESP32-S3 ph├ít mß║íng Wi-Fi ri├¬ng ─æß╗â ─æiß╗çn thoß║íi kß║┐t nß╗æi trß╗▒c tiß║┐p, kh├┤ng cß║ºn router | Mß╗Ñc 3.7, 4.9
+
+===== T15
+rows=8 cols=2 style=Normal Table
+M├ú | Y├¬u cß║ºu
+N1 | D├╣ng mß╗Öt nguß╗ôn 12 V mß╗Öt chiß╗üu; c├íc mß╗⌐c 5 V v├á 3,3 V tß║ío tr├¬n mß║ích in
+N2 | B╞ím lu├┤n ß╗ƒ trß║íng th├íi tß║»t khi vi ─æiß╗üu khiß╗ân khß╗ƒi ─æß╗Öng, khß╗ƒi ─æß╗Öng lß║íi hoß║╖c ch╞░a ─æ╞░ß╗úc lß║¡p tr
+N3 | Kh├┤ng chß║íy ─æß╗ông thß╗¥i hai b╞ím h├│a chß║Ñt; giß╗¢i hß║ín thß╗¥i gian mß╗ùi lß║ºn b╞ím
+N4 | Phß║ºn ─æiß╗çn ─æß║╖t cao h╞ín phß║ºn n╞░ß╗¢c; d├óy t├¡n hiß╗çu cß╗ºa ─æß║ºu ─æo pH t├ích khß╗Åi d├óy c├┤ng suß║Ñt cß╗ºa b╞í
+N5 | C├│ n├║t cß║Ñp nguß╗ôn v├á n├║t dß╗½ng khß║⌐n cß║Ñp tr├¬n hß╗Öp ─æiß╗üu khiß╗ân
+N6 | Thao t├íc ─æ╞ín giß║ún: ng╞░ß╗¥i vß║¡n h├ánh chß╗ë cß║ºn chß╗ìn gi├í trß╗ï ─æß║╖t v├á chß║┐ ─æß╗Ö
+N7 | Mß║ích in tß╗▒ thiß║┐t kß║┐, c├│ ─æß║ºu nß╗æi th├ío lß║»p ─æ╞░ß╗úc cho cß║úm biß║┐n, b╞ím v├á ─æ├¿n
+
+===== T17
+rows=15 cols=2 style=Normal Table
+Chß╗⌐c n─âng | Ch├ón GPIO
+K├¬nh b╞ím 1 / 2 / 3 | 15 / 16 / 17
+─É├¿n b├ío 1 / 2 / 3 | 18 / 1 / 2
+C├▓i | 7
+T├¡n hiß╗çu pH (ADC1, k├¬nh 3) | 4
+Cß║úm biß║┐n mß╗⌐c ng─ân h├│a chß║Ñt 1 / 2 | 5 / 6
+Cß║úm biß║┐n mß╗⌐c ng─ân trß╗Ön (b╞ím tuß║ºn ho├án) | 36
+M├án h├¼nh TFT: CS / MOSI / CLK / MISO / DC / RST | 10 / 11 / 12 / 13 / 14 / 21
+Cß║úm ß╗⌐ng: T_CS / T_IRQ | 41 / 42
+Cß║úm biß║┐n nhiß╗çt ─æß╗Ö DS18B20 (1-Wire) | 47
+Cß║úm biß║┐n l╞░u l╞░ß╗úng | 40
+─Éß║ºu nß╗æi I2C dß╗▒ ph├▓ng: SDA / SCL | 8 / 9
+UART0 nß╗æi CH340G: RX / TX | 44 / 43
+N├║t BOOT | 0
+Kh├┤ng sß╗¡ dß╗Ñng | 3, 45, 46 (strapping); 19, 20 (USB)
+
+===== T22
+rows=6 cols=2 style=Normal Table
+Th├┤ng sß╗æ | Gi├í trß╗ï
+Chß║┐ ─æß╗Ö Wi-Fi cß╗ºa ESP32-S3 | ─Éiß╗âm truy cß║¡p (AP)
+T├¬n mß║íng (SSID) | [T4.11: t├¬n mß║íng, mß║¡t khß║⌐u v├á ─æß╗ïa chß╗ë IP khai b├ío trong code]
+Mß║¡t khß║⌐u | [T4.11]
+─Éß╗ïa chß╗ë IP ─æß╗â mß╗ƒ giao diß╗çn web | [T4.11]
+Thiß║┐t bß╗ï ─æiß╗üu khiß╗ân | ─Éiß╗çn thoß║íi kß║┐t nß╗æi v├áo mß║íng tr├¬n, mß╗ƒ tr├¼nh duyß╗çt
+
+===== T25
+rows=6 cols=3 style=Normal Table
+M├án h├¼nh | Th├┤ng tin hiß╗ân thß╗ï | Thao t├íc
+M├án h├¼nh ch├¡nh | pH hiß╗çn tß║íi, chß║┐ ─æß╗Ö, trß║íng th├íi b╞ím | [T4.05]
+C├ái ─æß║╖t | Gi├í trß╗ï pH ─æß║╖t, tham sß╗æ chß║┐ ─æß╗Ö tß╗▒ ─æß╗Öng | [T4.05]
+─Éiß╗üu khiß╗ân thß╗º c├┤ng | Trß║íng th├íi tß╗½ng b╞ím | [T4.05]
+Hiß╗çu chuß║⌐n | ─Éiß╗çn ├íp ─æo, b╞░ß╗¢c hiß╗çu chuß║⌐n | [T4.05]
+Cß║únh b├ío, th├┤ng tin Wi-Fi | Lß╗ùi, mß╗⌐c c├íc ng─ân, ─æß╗ïa chß╗ë web | [T4.07]
+
+===== T45
+rows=5 cols=3 style=Normal Table
+─Éß║íi l╞░ß╗úng | Dung dß╗ïch pH 4,01 | Dung dß╗ïch pH 9,18
+Nhiß╗çt ─æß╗Ö dung dß╗ïch | [G5.03: ___ ┬░C] | 
+Gi├í trß╗ï pH khai b├ío trong ch╞░╞íng tr├¼nh | 4,01 | 9,18
+─Éiß╗çn ├íp khai b├ío trong ch╞░╞íng tr├¼nh | 1570,5 mV | 1987,5 mV
+─Éß╗Ö dß╗æc S t├¡nh theo (4.2) | ΓêÆ80,66 mV/pH (─æiß╗çn ├íp t─âng khi pH t─âng) | 
+
+===== T55
+rows=4 cols=4 style=Normal Table
+Thß╗¥i gian ─æß║╖t (s) | Thß╗â t├¡ch t├¡nh theo Q (mL) | Thß╗â t├¡ch ─æo ─æ╞░ß╗úc (mL) | Sai lß╗çch (%)
+5 |  | [G5.47] | 
+10 |  |  | 
+20 |  |  | 
+
+===== T56
+rows=10 cols=4 style=Normal Table
+TT | B╞░ß╗¢c | Ng╞░ß╗¥i vß║¡n h├ánh l├ám | Hß╗ç thß╗æng phß║ún hß╗ôi
+1 | Khß╗ƒi ─æß╗Öng | Nhß║Ñn n├║t ON | [T5.02: m├án h├¼nh hiß╗ân thß╗ï g├¼, ─æ├¿n n├áo s├íng, b╞ím c├│ chß║íy kh├┤ng]
+2 | Chuß║⌐n bß╗ï bß╗â | ─Éß╗ò n╞░ß╗¢c thß╗¡ v├áo bß╗â ch├¡nh; kiß╗âm tra dung dß╗ïch trong hai ng─ân h├│a chß║Ñt; bß║¡t b╞ím tuß║ºn ho├án | [T5.03]
+3 | Kiß╗âm tra ─æß║ºu ─æo | Kiß╗âm tra ─æß║ºu ─æo ─æ├ú ß╗ƒ trong bß╗â ch├¡nh; nß║┐u ─æß║ºu ─æo ─æang cß║Ñt trong nß║»p bß║úo vß╗ç th├¼ th├ío nß║»p, rß╗¡ | [T5.04]
+4 | Kß║┐t nß╗æi web | Mß╗ƒ tr├¼nh duyß╗çt tr├¬n ─æiß╗çn thoß║íi hoß║╖c m├íy t├¡nh, truy cß║¡p ─æß╗ïa chß╗ë cß╗ºa thiß║┐t bß╗ï | [T5.05]
+5 | C├ái ─æß║╖t | Nhß║¡p pH ─æß║╖t, chß╗ìn chß║┐ ─æß╗Ö tß╗▒ ─æß╗Öng | [T5.06]
+6 | Chß║íy tß╗▒ ─æß╗Öng | Quan s├ít: ─æß╗ìc pH 60 s, b╞ím, chß╗¥ h├▓a trß╗Ön, ─æß╗ìc lß║íi | [T5.07]
+7 | Kß║┐t th├║c ─æo | Hß╗ç thß╗æng b├ío ─æß║ít hoß║╖c b├ío lß╗ùi | [T5.08]
+8 | Bß║úo quß║ún ─æß║ºu ─æo | Nß║┐u ngß╗½ng sß╗¡ dß╗Ñng m├┤ h├¼nh nhiß╗üu ng├áy: th├ío ─æß║ºu ─æo, rß╗¡a bß║▒ng n╞░ß╗¢c cß║Ñt, cß║Ñt v├áo nß║»p bß║úo vß╗ç c | [T5.09]
+9 | Kß║┐t th├║c mß║╗ | Tß║»t chß║┐ ─æß╗Ö tß╗▒ ─æß╗Öng, tß║»t b╞ím tuß║ºn ho├án, xß║ú n╞░ß╗¢c | [T5.10]
+
+===== T60
+rows=9 cols=3 style=Normal Table
+T├¼nh huß╗æng thß╗¡ | Kß╗│ vß╗ìng | Kß║┐t quß║ú
+Nhß║¡p thß╗¥i gian b╞ím thß╗º c├┤ng lß╗¢n h╞ín tmax | B╞ím tß╗▒ tß║»t sau tmax | [G5.36]
+Bß║¡t b╞ím thß╗⌐ hai khi mß╗Öt b╞ím h├│a chß║Ñt ─æang chß║íy | Lß╗çnh bß╗ï tß╗½ chß╗æi | [G5.36]
+R├║t ─æß║ºu nß╗æi cß║úm biß║┐n pH khi ─æang chß║íy tß╗▒ ─æß╗Öng | Dß╗½ng b╞ím, b├ío lß╗ùi | [G5.36]
+Nh├║ng ─æß║ºu ─æo v├áo dung dß╗ïch chuß║⌐n pH 4 khi ─æang chß║íy tß╗▒ ─æß╗Öng (pH d╞░ß╗¢i 6,5) | Dß╗½ng tß╗▒ ─æß╗Öng, tß║»t b╞ím, cß║únh b├ío | [G5.36]
+R├║t cß║úm biß║┐n mß╗⌐c cß╗ºa mß╗Öt ng─ân h├│a chß║Ñt (giß║ú lß║¡p cß║ín) | Kh├│a b╞ím t╞░╞íng ß╗⌐ng, b├ío ─æ├¿n | [G5.36]
+Tß║»t Wi-Fi tr├¬n ─æiß╗çn thoß║íi khi b╞ím ─æang chß║íy theo lß╗çnh web | B╞ím tß╗▒ tß║»t theo giß╗¢i hß║ín thß╗¥i gian | [G5.36]
+Nhß║Ñn n├║t dß╗½ng khß║⌐n cß║Ñp khi b╞ím ─æang chß║íy | To├án hß╗ç thß╗æng mß║Ñt nguß╗ôn, b╞ím dß╗½ng ngay | [G5.36]
+Nhß║Ñn n├║t ON sau khi dß╗½ng khß║⌐n | Khß╗ƒi ─æß╗Öng lß║íi vß╗¢i b╞ím ß╗ƒ trß║íng th├íi tß║»t | [G5.36]
+
+===== T63
+rows=9 cols=4 style=Normal Table
+M├ú | Chß╗ë ti├¬u | Kß║┐t quß║ú (mß╗Ñc) | ─É├ính gi├í
+S2 | ─Éß╗Ö ch├¡nh x├íc ┬▒0,1 pH | Sai sß╗æ 0,1 pH (mß╗Ñc 5.3) | ─Éß║ít
+S3 | Gi├í trß╗ï ─æß║╖t 7,4, v├╣ng 7,2 ΓÇô 7,6 | Mß╗Ñc 5.4 | 
+S4 | Thß╗¥i gian v├áo v├╣ng Γëñ 20 ph├║t | Khoß║úng 2 ph├║t (mß╗Ñc 5.4) | ─Éß║ít
+S5 | Vß╗ìt lß╗æ Γëñ 0,15 pH | 0,05 ΓÇô 0,1 pH (mß╗Ñc 5.4) | ─Éß║ít
+S6 | 5 mß║╗ li├¬n tiß║┐p ─æß║ít | Mß╗Ñc 5.6.3 | 
+S7 | C├íc c╞í chß║┐ bß║úo vß╗ç | Mß╗Ñc 5.6.4 | 
+S8 | Kß║┐t nß╗æi Wi-Fi | Mß╗Ñc 5.7 | 
+S9 | Gi├ím s├ít tß╗½ xa | Mß╗Ñc 5.8 | 
+
+===== T66
+rows=24 cols=4 style=Normal Table
+TT | Linh kiß╗çn / thiß║┐t bß╗ï | Th├┤ng sß╗æ ch├¡nh | Chß╗⌐c n─âng
+1 | ESP32-S3-WROOM-1-N8R2 | Hai nh├ón 240 MHz, Wi-Fi, BLE, 3,0 ΓÇô 3,6 V | Bß╗Ö ─æiß╗üu khiß╗ân trung t├óm
+2 | Bß╗Ö ─æo pH DFRobot Gravity Analog V2 | Nguß╗ôn 3,3 ΓÇô 5,5 V, ng├╡ ra 0 ΓÇô 3,0 V, ┬▒0,1 pH ß╗ƒ 25 ┬░C | ─Éo pH
+3 | Dung dß╗ïch chuß║⌐n pH 4,01 / 6,86 / 9,18; dung dß╗ïch bß║úo quß║ún ─æiß╗çn cß╗▒c | ΓÇô | Hiß╗çu chuß║⌐n, bß║úo quß║ún ─æß║ºu ─æo
+4 | Cß║úm biß║┐n nhiß╗çt ─æß╗Ö DS18B20 chß╗æng n╞░ß╗¢c, d├óy 1 m | ΓêÆ55 ─æß║┐n +125 ┬░C, 1-Wire | ─Éo nhiß╗çt ─æß╗Ö n╞░ß╗¢c
+5 | Cß║úm biß║┐n mß╗⌐c n╞░ß╗¢c (3 c├íi) | ─Éß║ºu ra sß╗æ | B├ío mß╗⌐c ba ng─ân
+6 | Cß║úm biß║┐n l╞░u l╞░ß╗úng YF-S201 | ─Éß║ºu ra xung, 1 ΓÇô 30 L/ph├║t theo trang sß║ún phß║⌐m | Gi├ím s├ít d├▓ng tuß║ºn ho├án
+7 | B╞ím tuß║ºn ho├án DC kh├┤ng chß╗òi than | 12 V | Tuß║ºn ho├án n╞░ß╗¢c
+8 | B╞ím nhu ─æß╗Öng mini (2 c├íi) | 12 V DC | Ch├óm dung dß╗ïch t─âng/giß║úm pH
+9 | M├án h├¼nh TFT 3,2 inch ILI9341, cß║úm ß╗⌐ng ─æiß╗çn trß╗ƒ | 320 ├ù 240, SPI | Hiß╗ân thß╗ï, thao t├íc tß║íi chß╗ù
+10 | ─É├¿n b├ío AD16-22DS (3 c├íi) | 12 V | B├ío hiß╗çu
+11 | N├║t dß╗½ng khß║⌐n LA38-11ZS; n├║t ON | 1NO + 1NC | Dß╗½ng khß║⌐n, cß║Ñp nguß╗ôn
+12 | Nguß╗ôn tß╗ò ong c├│ bß║úo vß╗ç | 12 V, 5 A, 60 W | Nguß╗ôn ch├¡nh
+13 | TPS5430DDAR | V├áo 5,5 ΓÇô 36 V, 3 A, 500 kHz | Hß║í ├íp 12 V ΓåÆ 5 V
+14 | AMS1117-3.3 | 1 A, sß╗Ñt ├íp tß╗æi ─æa 1,3 V | ß╗ön ├íp 3,3 V
+15 | CH340G, thß║ích anh 12 MHz, cß╗òng USB-B | USB ΓÇô UART | Nß║íp ch╞░╞íng tr├¼nh
+16 | MOSFET k├¬nh P TO-252 (3 c├íi) | APM4015PUC hoß║╖c STD10PF06T4 | ─É├│ng cß║»t b╞ím
+17 | MOSFET k├¬nh N SI2300DS (7 c├íi) | SOT-23 | K├¡ch cß╗òng, kh├│a ph├¡a thß║Ñp ─æ├¿n v├á c├▓i
+18 | Diode Schottky 5 A, diode 1 A, SS110 | ΓÇô | Bß║úo vß╗ç tß║úi cß║úm, nguß╗ôn USB
+19 | ─Éß║┐ cß║ºu ch├¼ BLX-B 5 ├ù 20 mm, varistor 33 V | ΓÇô | Bß║úo vß╗ç ─æß║ºu v├áo
+20 | Cß║ºu ─æß║Ñu UL-3.81, ─æß║ºu nß╗æi XH 2,54 mm | ΓÇô | Kß║┐t nß╗æi b╞ím, ─æ├¿n, cß║úm biß║┐n
+21 | Nh├┤m ─æß╗ïnh h├¼nh 20 ├ù 20, ke g├│c, b├ính xe c├│ kh├│a | ΓÇô | Khung m├┤ h├¼nh
+22 | Th├╣ng nhß╗▒a 17 L, th├╣ng nhß╗▒a chia ba ng─ân | ΓÇô | C├íc bß╗â cß╗ºa m├┤ h├¼nh
+23 | ß╗Éng mß╗üm trong suß╗æt, ─æß║ºu nß╗æi nhanh | ΓÇô | ─É╞░ß╗¥ng n╞░ß╗¢c
+
+===== T67
+rows=1 cols=1 style=Normal Table
+[T4.09: d├ín m├ú nguß╗ôn ch├¡nh, font Courier New 9 ΓÇô 10: h├ám ─æß╗ìc pH 60 s, h├ám hiß╗çu chuß║⌐n, h├ám 
+

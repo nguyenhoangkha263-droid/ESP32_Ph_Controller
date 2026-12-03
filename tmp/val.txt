@@ -1,0 +1,70 @@
+﻿zip test: None
+green runs 636 red runs 327
+inline pics 33
+paras 999 tables 74
+43 xung | Kß╗╣ n─âng hß╗úp t├íc: ─É├ính gi├í ─æiß╗âm khß║ú n─âng hß╗úp t├íc, hß╗ù trß╗ú lß║½n nhau, giß║úi quyß║┐t m├óu thuß║½n, xung ─æß╗Öt.
+268 xung | B╞ím nhu ─æß╗Öng trong ─æß╗ü t├ái c┼⌐ng chß╗ë c├│ hai trß║íng th├íi chß║íy v├á dß╗½ng, n├¬n vß╗ü bß║ún chß║Ñt hß╗ç thß╗æng l├á mß╗Öt bß╗Ö ─æiß╗üu khiß╗ân ON/OFF. Kh├íc ß╗ƒ chß╗ù, thay v├¼ bß║¡t b╞ím cho tß╗¢i khi pH v╞░ß╗út n
+275 xung | Tß╗½ ph├ón t├¡ch tr├¬n, thiß║┐t kß║┐ cß╗ºa ─æß╗ü t├ái ├íp dß╗Ñng bß╗æn biß╗çn ph├íp: c├│ ng╞░ß╗íng ─æiß╗üu khiß╗ân ─æß╗â kh├┤ng b╞ím khi sai lß╗çch nhß╗Å; ch├óm theo xung ngß║»n cß╗æ ─æß╗ïnh 4 gi├óy thay v├¼ b╞ím li├¬n tß╗Ñc;
+299 H├¼nh 2.9 | ─Éß╗ü t├ái d├╣ng chß║┐ ─æß╗Ö AP kß║┐t hß╗úp station (AP+STA), trong ─æ├│ phß║ºn AP l├á ch├¡nh. ESP32-S3 ph├ít mß║íng Wi-Fi cß╗ºa hß╗ç thß╗æng, ─æiß╗çn thoß║íi kß║┐t nß╗æi thß║│ng v├áo mß║íng n├áy rß╗ôi mß╗ƒ giao diß╗çn w
+301 H├¼nh 2.9 | H├¼nh 2.9. ESP32-S3 ph├ít Wi-Fi ß╗ƒ chß║┐ ─æß╗Ö ─æiß╗âm truy cß║¡p, ─æiß╗çn thoß║íi kß║┐t nß╗æi trß╗▒c tiß║┐p ─æß╗â ─æiß╗üu khiß╗ân
+325 T3.16 | Thß╗â t├¡ch cß╗ºa tß╗½ng ng─ân: [T3.16: thß╗â t├¡ch ng─ân trß╗Ön v├á hai ng─ân h├│a chß║Ñt]. Dung dß╗ïch h├│a chß║Ñt ─æ╞░ß╗úc pha lo├úng tr╞░ß╗¢c khi ─æß╗ò v├áo ng─ân, v├¼ dung dß╗ïch c├áng lo├úng th├¼ mß╗ùi gi├óy b╞í
+356 xung | M├án h├¼nh TFT nß╗æi vß╗¢i ESP32-S3 qua SPI bß╗æn d├óy (CLK, MOSI, MISO, CS) c├╣ng hai ch├ón DC v├á RST cß╗ºa bß╗Ö ─æiß╗üu khiß╗ân m├án h├¼nh [27]; phß║ºn cß║úm ß╗⌐ng d├╣ng th├¬m ch├ón chß╗ìn chip T_CS v├á
+370 xung | Biß╗âu thß╗⌐c (3.1) t╞░╞íng ─æ╞░╞íng vß╗¢i c├┤ng thß╗⌐c chß╗ìn tß╗Ñ C = 1/(2╧Çf R) d├╣ng trong t├ái liß╗çu thiß║┐t kß║┐ mß║ích lß╗ìc tr╞░ß╗¢c ADC cß╗ºa Texas Instruments [33]. Thay R = 1 k╬⌐, C = 100 nF, nh├│
+374 xung | To├án hß╗ç thß╗æng d├╣ng mß╗Öt nguß╗ôn xung tß╗ò ong 12 V ΓÇô 5 A ΓÇô 60 W, loß║íi c├│ mß║ích bß║úo vß╗ç; ─æ├óy l├á h├áng OEM, kh├┤ng ghi m├ú sß║ún phß║⌐m. Nguß╗ôn 12 V v├áo mß║ích in qua cß║ºu ─æß║Ñu J3, ─æi qua cß║ºu
+380 xung | Tß╗½ 12 V xuß╗æng 5 V, ch├¬nh lß╗çch ─æiß╗çn ├íp lß╗¢n n├¬n nh├│m d├╣ng bß╗Ö chuyß╗ân ─æß╗òi xung hß║í ├íp thay cho ß╗òn ├íp tuyß║┐n t├¡nh ─æß╗â giß║úm tß╗òn hao nhiß╗çt. TPS5430 cß╗ºa Texas Instruments c├│ dß║úi ─æiß╗ç
+389 T3.13 | C├íc linh kiß╗çn c├▓n lß║íi. Bß║úng 3.5 so s├ính linh kiß╗çn trong mß║ích cß╗ºa nh├│m vß╗¢i v├¡ dß╗Ñ ß╗⌐ng dß╗Ñng 12 V ra 5 V cß╗ºa datasheet. Diode bß║»t d├▓ng (catch diode) phß║úi l├á diode Schottky c├│
+409 T3.06 | Ba k├¬nh b╞ím d├╣ng c├╣ng mß╗Öt mß║ích (s╞í ─æß╗ô to├án mß║ích ß╗ƒ Phß╗Ñ lß╗Ñc A). Mß╗ùi k├¬nh gß╗ôm mß╗Öt MOSFET k├¬nh P c├┤ng suß║Ñt (MF1 ΓÇô MF3, m├ú STD10PF06T4 theo s╞í ─æß╗ô nguy├¬n l├╜, vß╗Å TO-252) ─æ├│ng cß║»
+413 T3.06 | ─Éiß╗çn trß╗ƒ R9 = 10 k╬⌐ k├⌐o cß╗òng SI2300 xuß╗æng ─æß║Ñt bß║úo ─æß║úm khi ESP32-S3 ─æang khß╗ƒi ─æß╗Öng, ch├ón GPIO ch╞░a ─æ╞░ß╗úc cß║Ñu h├¼nh, MOSFET k├¬nh N kh├│a, k├⌐o theo b╞ím kh├┤ng chß║íy. ─É├óy ch├¡nh l├á
+415 xung | B╞ím l├á tß║úi cß║úm. Khi kh├│a ph├¡a cao ngß║»t d├▓ng qua tß║úi cß║úm, tr├¬n ng├╡ ra xuß║Ñt hiß╗çn mß╗Öt xung ─æiß╗çn ├íp ├óm; n─âng l╞░ß╗úng t├¡ch trong cuß╗Ön d├óy W = ┬╜LI2 phß║úi ─æ╞░ß╗úc giß║úi ph├│ng qua mß╗Öt m
+422 H├¼nh 2.9 | Theo y├¬u cß║ºu F8 v├á F9, ng╞░ß╗¥i d├╣ng gi├ím s├ít v├á ─æiß╗üu khiß╗ân hß╗ç thß╗æng tß╗½ ─æiß╗çn thoß║íi qua tr├¼nh duyß╗çt. Nh├│m chß╗ìn chß║┐ ─æß╗Ö AP+STA cß╗ºa ESP32-S3 [31], trong ─æ├│ phß║ºn AP l├á ch├¡nh: ESP
+442 T4.05 | Nguß╗ôn: nh├│m thß╗▒c hiß╗çn, ghi theo m├án h├¼nh thß║¡t [T4.05: liß╗çt k├¬ ─æ├║ng c├íc m├án h├¼nh]
+453 xung | Mß║ích in ─æ╞░ß╗úc thiß║┐t kß║┐ theo tr├¼nh tß╗▒: vß║╜ s╞í ─æß╗ô nguy├¬n l├╜, kiß╗âm tra luß║¡t ─æiß╗çn (ERC), cß║¡p nhß║¡t sang mß║ích in, ─æß║╖t linh kiß╗çn, ─æi d├óy, ─æß╗ò ─æß╗ông, kiß╗âm tra luß║¡t thiß║┐t kß║┐ (DRC) v├á 
+470 T3.14 | Ch╞░╞íng 3 ─æ├ú tr├¼nh b├áy thiß║┐t kß║┐ phß║ºn cß╗⌐ng cß╗ºa hß╗ç thß╗æng. Khß╗æi ─æiß╗üu khiß╗ân d├╣ng ESP32-S3-WROOM-1 vß╗¢i mß║ích nß║íp CH340G v├á bß║úng ph├ón bß╗ò ch├ón tr├ính c├íc ch├ón strapping, ch├ón USB v
+487 60 s | Sau khi khß╗ƒi tß║ío, ch╞░╞íng tr├¼nh chß║íy v├▓ng lß║╖p ch├¡nh trong t├íc vß╗Ñ app_main vß╗¢i chu kß╗│ 20 ms. Mß╗ùi v├▓ng lß║╖p lß║ºn l╞░ß╗út: (1) ─æß╗ìc cß║úm ß╗⌐ng v├á xß╗¡ l├╜ thao t├íc chß║ím; (2) cß║¡p nhß║¡t bß╗Ö 
+488 Bß║úng 4.8 | Ch╞░╞íng tr├¼nh gß╗ôm mß╗Öt t├íc vß╗Ñ ch├¡nh v├á ba th├ánh phß║ºn chß║íy nß╗ün: t├íc vß╗Ñ m├íy chß╗º HTTP cß╗ºa esp_http_server, t├íc vß╗Ñ DNS (UDP cß╗òng 53, mß╗⌐c ╞░u ti├¬n 2, ng─ân xß║┐p 4096 byte) v├á bß╗Ö hß║╣
+561 (4.1) | (4.1)
+562 cß╗¡a sß╗ò 60 | Lß║Ñy trung b├¼nh nhiß╗üu mß║½u l├á c├ích giß║úm nhiß╗àu ─æ╞░ß╗úc Espressif gß╗úi ├╜ cho ADC cß╗ºa ESP32-S3 [26]. Vß╗¢i nhiß╗àu ngß║½u nhi├¬n, trung b├¼nh cß╗ºa N mß║½u dao ─æß╗Öng ├¡t h╞ín tß╗½ng mß║½u ri├¬ng lß║╗, 
+563 xung | Cß║»t bß╗Å c├íc mß║½u ß╗ƒ hai ─æß║ºu gi├║p loß║íi c├íc xung gai nhiß╗àu m├á trung b├¼nh th├┤ng th╞░ß╗¥ng kh├┤ng loß║íi ─æ╞░ß╗úc; nhß╗¥ lß║Ñy mß║½u trong 25,6 ms (d├ái h╞ín mß╗Öt chu kß╗│ 20 ms cß╗ºa l╞░ß╗¢i ─æiß╗çn), phß║ºn
+565 (4.2) | (4.2)
+587 xung | Liß╗üu mß╗ùi xung n├¬n nhß╗Å so vß╗¢i l╞░ß╗úng h├│a chß║Ñt ─æ├ú thß║Ñy c├│ t├íc dß╗Ñng trong khß║úo s├ít. ß╗₧ khß║úo s├ít ban ─æß║ºu tr├¬n bß╗â 10 L (mß╗Ñc 5.4), mß╗ùi lß║ºn nh├│m th├¬m 6 ΓÇô 8 g h├│a chß║Ñt v├á pH thay ─æ
+697 Bß║úng 4.5 | Chß║┐ ─æß╗Ö thß╗º c├┤ng cho ph├⌐p ng╞░ß╗¥i vß║¡n h├ánh bß║¡t, tß║»t trß╗▒c tiß║┐p tß╗½ng thiß║┐t bß╗ï, chß╗º yß║┐u phß╗Ñc vß╗Ñ viß╗çc kiß╗âm tra v├á gß╗í lß╗ùi. C├│ hai ─æ╞░ß╗¥ng ─æiß╗üu khiß╗ân: c├íc c├┤ng tß║»c tr├¬n ba trang MAN
+698 Bß║úng 4.5 | Bß║úng 4.5. C├íc lß╗çnh cß╗ºa chß║┐ ─æß╗Ö thß╗º c├┤ng
+701 kh├┤ng cho hai b╞ím | Khi chuyß╗ân sang chß║┐ ─æß╗Ö thß╗º c├┤ng, chß║┐ ─æß╗Ö tß╗▒ ─æß╗Öng bß╗ï dß╗½ng (auto_ph_enable(false)) ─æß╗â hai nguß╗ôn lß╗çnh kh├┤ng c├╣ng ─æiß╗üu khiß╗ân mß╗Öt b╞ím. Theo m├ú nguß╗ôn, c├íc lß╗çnh thß╗º c├┤ng kh├┤ng c├│
+703 Bß║úng 4.6 | Web server chß║íy ngay tr├¬n ESP32-S3 v├á giao tiß║┐p vß╗¢i tr├¼nh duyß╗çt theo m├┤ h├¼nh y├¬u cß║ºu/phß║ún hß╗ôi cß╗ºa HTTP [32] (H├¼nh 2.10). Trang giao diß╗çn, gß╗ôm m├ú HTML, CSS v├á JavaScript, 
+704 Bß║úng 4.6 | Bß║úng 4.6. C├íc ─æß╗ïa chß╗ë web server xß╗¡ l├╜
+708 H├¼nh 4.8 | H├ám h_set kh├┤ng ─æiß╗üu khiß╗ân b╞ím trß╗▒c tiß║┐p: sau khi kiß╗âm tra tham sß╗æ, n├│ chß╗ë ─æ╞░a lß╗çnh v├áo h├áng ─æß╗úi (net_post_cmd) rß╗ôi trß║ú vß╗ü {"ok":true}; lß╗çnh sai tham sß╗æ bß╗ï trß║ú vß╗ü 400 v├á 
+710 H├¼nh 4.8 | H├¼nh 4.8. Luß╗ông xß╗¡ l├╜ lß╗çnh tß╗½ web tß╗¢i t├íc vß╗Ñ ch├¡nh
+714 60 s | Wi-Fi hoß║ít ─æß╗Öng ß╗ƒ chß║┐ ─æß╗Ö APSTA (tß╗çp wifi_mgr.c). Phß║ºn AP lu├┤n ph├ít mß║íng c├│ t├¬n PoolCtrl-XXXX (XXXX l├á hai byte cuß╗æi cß╗ºa ─æß╗ïa chß╗ë MAC), bß║úo mß║¡t WPA2, k├¬nh 1, tß╗æi ─æa 4 thiß║┐t
+716 H├¼nh 4.9 | Phß║ºn STA d├╣ng th├┤ng tin l╞░u trong NVS (namespace wifi); ß╗ƒ lß║ºn khß╗ƒi ─æß╗Öng ─æß║ºu ti├¬n, gi├í trß╗ï mß║╖c ─æß╗ïnh trong net_config.h ─æ╞░ß╗úc ghi v├áo NVS, sau ─æ├│ ─æß╗òi ─æ╞░ß╗úc tß╗½ trang /wifi (qu
+718 H├¼nh 4.9 | H├¼nh 4.9. Khß╗ƒi tß║ío Wi-Fi AP+STA v├á xß╗¡ l├╜ sß╗▒ kiß╗çn kß║┐t nß╗æi
+721 Bß║úng 4.7 | Phß║ºn mß╗üm c├│ n─âm c╞í chß║┐ bß║úo vß╗ç ch├¡nh, bß╗ò sung cho c├íc biß╗çn ph├íp phß║ºn cß╗⌐ng ß╗ƒ mß╗Ñc 3.6 (─æiß╗çn trß╗ƒ k├⌐o giß╗» b╞ím tß║»t khi khß╗ƒi ─æß╗Öng, diode bß║úo vß╗ç tß║úi cß║úm, cß║ºu ch├¼, n├║t dß╗½ng khß║⌐n c
+722 Bß║úng 4.7 | Bß║úng 4.7. C├íc c╞í chß║┐ bß║úo vß╗ç cß╗ºa phß║ºn mß╗üm
+736 H├¼nh 4.10 | H├¼nh 4.10. L╞░u ─æß╗ô c├íc ─æiß╗üu kiß╗çn bß║úo vß╗ç trong auto_ph_loop
+740 Bß║úng 4.8 | M├ú nguß╗ôn nß║▒m trong th╞░ mß╗Ñc src, viß║┐t bß║▒ng C (ri├¬ng bß╗Ö ─æiß╗üu khiß╗ân tß╗▒ ─æß╗Öng viß║┐t bß║▒ng C++) tr├¬n ESP-IDF v├á gß╗ôm c├íc m├┤-─æun ß╗ƒ Bß║úng 4.8.
+741 Bß║úng 4.8 | Bß║úng 4.8. C├íc m├┤-─æun cß╗ºa m├ú nguß╗ôn
+744 Bß║úng 4.9 | M├án h├¼nh TFT hiß╗ân thß╗ï 16 trang ß║únh dß╗▒ng sß║╡n l╞░u trong flash (Bß║úng 4.9); khi chß║ím, ch╞░╞íng tr├¼nh x├íc ─æß╗ïnh th├ánh phß║ºn ─æ╞░ß╗úc chß║ím v├á cß║¡p nhß║¡t c├íc tr╞░ß╗¥ng sß╗æ liß╗çu tr├¬n trang. Qu
+746 H├¼nh 4.11 | H├¼nh 4.11. L╞░u ─æß╗ô ─æß╗ìc v├á xß╗¡ l├╜ thao t├íc cß║úm ß╗⌐ng
+748 60 s | Sau khi khß╗ƒi ─æß╗Öng, m├án h├¼nh v├áo trang SETUP; khi sß║╡n s├áng, ch╞░╞íng tr├¼nh chuyß╗ân sang trang chß╗º P0, chß║ím v├áo m├án h├¼nh ─æß╗â sang trang chß╗ìn chß║┐ ─æß╗Ö P1, tß╗½ ─æ├│ ─æi tß╗¢i chß║┐ ─æß╗Ö tß╗▒ ─æ
+749 Bß║úng 4.9 | Bß║úng 4.9. C├íc trang cß╗ºa giao diß╗çn cß║úm ß╗⌐ng TFT
+752 Bß║úng 4.10 | H├ám alert_active() kiß╗âm tra s├íu ─æiß╗üu kiß╗çn ß╗ƒ Bß║úng 4.10 tr├¬n sß╗æ liß╗çu cß║úm biß║┐n ─æ├ú l╞░u ─æß╗çm. Khi c├│ cß║únh b├ío, home_cycle() lu├ón phi├¬n trang chß╗º v├á trang cß║únh b├ío, mß╗ùi trang 5 
+753 Bß║úng 4.10 | Bß║úng 4.10. C├íc cß║únh b├ío tr├¬n giao diß╗çn
+756 Bß║úng 4.11 | C├íc th├┤ng tin cß║ºn giß╗» lß║íi khi mß║Ñt ─æiß╗çn ─æ╞░ß╗úc l╞░u trong ph├ón v├╣ng nvs cß╗ºa flash (Bß║úng 4.11). L╞░u ├╜ rß║▒ng tham sß╗æ cß╗ºa chß║┐ ─æß╗Ö tß╗▒ ─æß╗Öng trong namespace auto_ph c├│ thß╗â ─æ╞░ß╗úc ─æß╗ìc/g
+757 Bß║úng 4.11 | Bß║úng 4.11. Dß╗» liß╗çu l╞░u trong NVS
+781 xung | Cß║úm biß║┐n pH b├ío 0 khi ─æo trong bß╗â. Cß║úm biß║┐n pH ─æo ─æ╞░ß╗úc khi thß╗¡ ri├¬ng, nh╞░ng khi ─æß║ºu ─æo ─æ╞░ß╗úc cß║»m v├áo bß╗â trong cß║Ñu h├¼nh ─æß║ºy ─æß╗º th├¼ gi├í trß╗ï hiß╗ân thß╗ï bß║▒ng 0. C├íc nguy├¬n nh├ón 
+791 (4.2) | Mß╗Ñc ─æ├¡ch. X├íc ─æß╗ïnh ─æ╞░ß╗¥ng ─æß║╖c t├¡nh cß╗ºa chuß╗ùi ─æo pH theo (4.2).
+816 xung | Mß╗Ñc ─æ├¡ch. X├óy dß╗▒ng ─æ╞░ß╗¥ng cong thß╗▒c nghiß╗çm pH theo khß╗æi l╞░ß╗úng h├│a chß║Ñt t├¡ch l┼⌐y cho bß╗â 10 L, l├ám c╞í sß╗ƒ chß╗ìn liß╗üu mß╗ùi xung cß╗ºa b╞ím (mß╗Ñc 4.5).
+826 xung | Nhß║¡n x├⌐t. [G5.65: tß╗½ hai bß║úng, n├¬u khß╗æi l╞░ß╗úng h├│a chß║Ñt cß║ºn ─æß╗â ─æ╞░a pH v├áo 7,2 ΓÇô 7,4; ─æ╞░ß╗¥ng cong c├│ dß╗æc h╞ín khi gß║ºn pH 7 kh├┤ng; tß╗½ ─æ├│ chß╗ìn liß╗üu mß╗ùi xung cß╗ºa b╞ím].
+845 60 gi├óy | C├ích l├ám. ß╗₧ chß║┐ ─æß╗Ö thß╗º c├┤ng, bß║¡t b╞ím bß║▒ng c├┤ng tß║»c rß╗ôi tß║»t sau ─æ├║ng 60 gi├óy (bß║Ñm ─æß╗ông hß╗ô), ─æß║ºu ra cß╗ºa b╞ím xß║ú v├áo ß╗æng ─æong; ─æß╗ìc thß╗â t├¡ch; lß║╖p lß║íi ba lß║ºn cho mß╗ùi b╞ím. L╞░u l
+846 60 gi├óy | Bß║úng 5.11. Kß║┐t quß║ú ─æo l╞░u l╞░ß╗úng b╞ím nhu ─æß╗Öng trong 60 gi├óy
+873 Bß║úng 4.7 | Mß╗ùi c╞í chß║┐ bß║úo vß╗ç ß╗ƒ Bß║úng 4.7 ─æ╞░ß╗úc thß╗¡ bß║▒ng c├ích tß║ío ra ─æ├║ng t├¼nh huß╗æng k├¡ch hoß║ít (Bß║úng 5.16).
+920 xung | N├óng cß║Ñp thuß║¡t to├ín ─æiß╗üu khiß╗ân. D├╣ng ─æ╞░ß╗¥ng cong thß╗▒c nghiß╗çm v├á dß╗» liß╗çu lß╗ïch sß╗¡ ─æß╗â tß╗▒ chß╗ìn liß╗üu mß╗ùi xung v├á thß╗¥i gian chß╗¥ h├▓a trß╗Ön theo ─æ├íp ß╗⌐ng thß╗▒c tß║┐ cß╗ºa tß╗½ng bß╗â. ß╗₧ mß╗⌐c 
+--- table cells
+T4 r31 c1 xung | ─É╞░ß╗¥ng xung nhß╗ïp cß╗ºa I┬▓C
+T20 r1 c1 T3.19 | [T3.19: m├ú b╞ím nhu ─æß╗Öng]
+T20 r1 c2 T3.19 | [T3.19: m├ú b╞ím tuß║ºn ho├án]
+T20 r4 c1 T3.19 | [T3.19]
+T20 r4 c2 T3.19 | [T3.19]
+T25 r1 c2 60 s | Chß║ím m├án h├¼nh ─æß╗â v├áo trang chß╗ìn chß║┐ ─æß╗Ö; tß╗▒ quay vß╗ü sau 60 s kh├┤ng thao t├íc
+T28 r2 c1 T3.15 | [T3.15: ___ ├ù ___ mm]
+T28 r4 c1 T3.10 | 0,3 ΓÇô 10 mm; ─æ╞░ß╗¥ng nguß╗ôn b╞ím [T3.10: ___ mm]
+T70 r6 c2 xung | ─Éß║ºu ra xung, 1 ΓÇô 30 L/ph├║t theo trang sß║ún phß║⌐m
